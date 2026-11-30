@@ -7811,6 +7811,7 @@
 ||solana-gk.netlify.app^$all
 ||solana-gt.netlify.app^$all
 ||solana-ho.netlify.app^$all
+||solana-holders-checker.netlify.app^$all
 ||solana-ia.netlify.app^$all
 ||solana-ih.netlify.app^$all
 ||solana-jn.netlify.app^$all
@@ -11521,6 +11522,7 @@
 ||vvs-finance.app^$all
 ||vvvvw-lladgar-app.app^$all
 ||vvvvw-lladgar-live.app^$all
+||wallet-account.app^$all
 ||wallet-bitget.app^$all
 ||wallet-cards.app^$all
 ||wallet-connectweb.app^$all
@@ -14406,6 +14408,7 @@
 ||mytrustvisa.cards^$all
 ||phantompay.cards^$all
 ||thetrust.cards^$all
+||trust-card.cards^$all
 ||trustalpha.cards^$all
 ||trustchain.cards^$all
 ||trustdebit.cards^$all
@@ -21366,6 +21369,7 @@
 ||137283apple.com^$all
 ||137617.com^$all
 ||137657.com^$all
+||137658.com^$all
 ||138402-crypto.com^$all
 ||138492coinbase.com^$all
 ||138592-crypto.com^$all
@@ -25142,6 +25146,7 @@
 ||attach-x.com^$all
 ||attachment-gmail.com^$all
 ||attachment-google.com^$all
+||attachment-outlook.com^$all
 ||attachment-x.com^$all
 ||attempts-coinbase.com^$all
 ||atvbuyer.com^$all
@@ -25977,6 +25982,7 @@
 ||bitbridgeeu.com^$all
 ||bitbridgeua.com^$all
 ||bitbridgeuk.com^$all
+||bitbrowser-client.com^$all
 ||bitbry.com^$all
 ||bitbuy-help.com^$all
 ||bitbuydesktop.com^$all
@@ -28745,6 +28751,8 @@
 ||com-cr-gift-cards-eth.com^$all
 ||com-cr-gift-cards-eth6.com^$all
 ||com-cr-gift-cards-fil.com^$all
+||com-cr-gift-cards-imx.com^$all
+||com-cr-gift-cards-inj.com^$all
 ||com-cr-gift-cards-link.com^$all
 ||com-cr-gift-cards-ltc.com^$all
 ||com-cr-gift-cards-op.com^$all
@@ -28757,6 +28765,7 @@
 ||com-cr-gift-cards-trx.com^$all
 ||com-cr-gift-cards-usdc.com^$all
 ||com-cr-gift-cards-usdt.com^$all
+||com-cr-gift-cards-wif.com^$all
 ||com-cr-gift-cards-xlm.com^$all
 ||com-cr-gift-cards-xrp.com^$all
 ||com-cr01-esim-gift.com^$all
@@ -28820,7 +28829,7 @@
 ||com-gift-cards-ada1.com^$all
 ||com-gift-cards-aero.com^$all
 ||bitrefill.com-gift-cards-algo.com^$all
-||bitreflll.com-gift-cards-algo1.com^$all
+||com-gift-cards-algo1.com^$all
 ||com-gift-cards-ankr.com^$all
 ||bitrefill.com-gift-cards-ape.com^$all
 ||com-gift-cards-apt.com^$all
@@ -28832,7 +28841,7 @@
 ||com-gift-cards-atom1.com^$all
 ||com-gift-cards-avax.com^$all
 ||com-gift-cards-avax1.com^$all
-||bitreflll.com-gift-cards-axs1.com^$all
+||com-gift-cards-axs1.com^$all
 ||com-gift-cards-bat.com^$all
 ||com-gift-cards-bch.com^$all
 ||com-gift-cards-bch1.com^$all
@@ -28850,7 +28859,7 @@
 ||com-gift-cards-crv.com^$all
 ||com-gift-cards-dai.com^$all
 ||bitrefill.com-gift-cards-dash.com^$all
-||bitreflll.com-gift-cards-dash1.com^$all
+||com-gift-cards-dash1.com^$all
 ||com-gift-cards-doge.com^$all
 ||com-gift-cards-doge1.com^$all
 ||com-gift-cards-dot.com^$all
@@ -28859,7 +28868,7 @@
 ||com-gift-cards-ena.com^$all
 ||bitrefill.com-gift-cards-enj.com^$all
 ||bitrefill.com-gift-cards-eos.com^$all
-||bitreflll.com-gift-cards-eos1.com^$all
+||com-gift-cards-eos1.com^$all
 ||com-gift-cards-eth.com^$all
 ||com-gift-cards-eth1.com^$all
 ||com-gift-cards-fdusd.com^$all
@@ -28873,7 +28882,7 @@
 ||bitrefill.com-gift-cards-gala.com^$all
 ||com-gift-cards-grt.com^$all
 ||bitrefill.com-gift-cards-hbar.com^$all
-||bitreflll.com-gift-cards-hbar1.com^$all
+||com-gift-cards-hbar1.com^$all
 ||com-gift-cards-hype.com^$all
 ||bitrefill.com-gift-cards-icp.com^$all
 ||bitreflll.com-gift-cards-icp1.com^$all
@@ -28894,7 +28903,7 @@
 ||com-gift-cards-ltc.com^$all
 ||com-gift-cards-ltc1.com^$all
 ||bitrefill.com-gift-cards-mana.com^$all
-||bitreflll.com-gift-cards-mana1.com^$all
+||com-gift-cards-mana1.com^$all
 ||com-gift-cards-mask.com^$all
 ||com-gift-cards-matic.com^$all
 ||com-gift-cards-mina.com^$all
@@ -28917,7 +28926,7 @@
 ||com-gift-cards-render.com^$all
 ||bitrefill.com-gift-cards-rune.com^$all
 ||bitrefill.com-gift-cards-sand.com^$all
-||bitreflll.com-gift-cards-sand1.com^$all
+||com-gift-cards-sand1.com^$all
 ||com-gift-cards-sei.com^$all
 ||com-gift-cards-sei1.com^$all
 ||com-gift-cards-shib.com^$all
@@ -28928,7 +28937,7 @@
 ||com-gift-cards-steth.com^$all
 ||com-gift-cards-strk.com^$all
 ||bitrefill.com-gift-cards-stx.com^$all
-||bitreflll.com-gift-cards-stx1.com^$all
+||com-gift-cards-stx1.com^$all
 ||com-gift-cards-sui.com^$all
 ||com-gift-cards-sui1.com^$all
 ||com-gift-cards-sushi.com^$all
@@ -28947,7 +28956,7 @@
 ||com-gift-cards-usdt.com^$all
 ||com-gift-cards-usdt1.com^$all
 ||bitrefill.com-gift-cards-vet.com^$all
-||bitreflll.com-gift-cards-vet1.com^$all
+||com-gift-cards-vet1.com^$all
 ||com-gift-cards-wbtc.com^$all
 ||com-gift-cards-weth.com^$all
 ||bitrefill.com-gift-cards-wif.com^$all
@@ -28956,13 +28965,13 @@
 ||com-gift-cards-xlm.com^$all
 ||com-gift-cards-xlm1.com^$all
 ||bitrefill.com-gift-cards-xmr.com^$all
-||bitreflll.com-gift-cards-xmr1.com^$all
+||com-gift-cards-xmr1.com^$all
 ||com-gift-cards-xrp.com^$all
 ||com-gift-cards-xrp1.com^$all
 ||bitrefill.com-gift-cards-xtz.com^$all
-||bitreflll.com-gift-cards-xtz1.com^$all
+||com-gift-cards-xtz1.com^$all
 ||bitrefill.com-gift-cards-zec.com^$all
-||bitreflll.com-gift-cards-zec1.com^$all
+||com-gift-cards-zec1.com^$all
 ||com-gift-cards-zil.com^$all
 ||com-gift-cards-zrx.com^$all
 ||com-gift-esim-a04.com^$all
@@ -29287,6 +29296,7 @@
 ||com-polybet-q99.com^$all
 ||com-polybets-a1.com^$all
 ||com-q01-esim-gift.com^$all
+||com-q01-evm-aml.com^$all
 ||com-q04-gift-esim.com^$all
 ||com-r01-esim-gift.com^$all
 ||com-r04-gift-esim.com^$all
@@ -30764,7 +30774,9 @@
 ||doc-esign-request.com^$all
 ||doc0194584903423478.com^$all
 ||doccupdateed.com^$all
+||dock-node.com^$all
 ||dock-pay.com^$all
+||dock-tap.com^$all
 ||dock-wallet.com^$all
 ||docsend-app.com^$all
 ||docsend-e-signature.com^$all
@@ -34240,6 +34252,7 @@
 ||hook-gain.com^$all
 ||hook-latchpay.com^$all
 ||hook-net.com^$all
+||hook-pay.com^$all
 ||hookrfun.com^$all
 ||hoopoe-inc.com^$all
 ||hopegamb.com^$all
@@ -34950,6 +34963,7 @@
 ||io-in-ab01-omni.com^$all
 ||io-in-ac01-omni.com^$all
 ||io-in-ad01-omni.com^$all
+||io-in-ae01-omni.com^$all
 ||io-in-b01-omni.com^$all
 ||omni-variational.io-in-c01-omni.com^$all
 ||io-in-d01-omni.com^$all
@@ -35909,12 +35923,17 @@
 ||lasvsi.com^$all
 ||latch-wallet.com^$all
 ||latchpay-bind.com^$all
+||latchpay-core.com^$all
 ||latchpay-flow.com^$all
 ||latchpay-hook.com^$all
 ||latchpay-hub.com^$all
+||latchpay-node.com^$all
 ||latchpay-plug.com^$all
+||latchpay-relay.com^$all
+||latchpay-seed.com^$all
 ||latchpay-sign.com^$all
 ||latchpay-tap.com^$all
+||latchpay-token.com^$all
 ||latchpay-wallet.com^$all
 ||latest-krak.com^$all
 ||latest-ledger.com^$all
@@ -39339,6 +39358,7 @@
 ||pll356.com^$all
 ||plotygamb.com^$all
 ||plug-latchpay.com^$all
+||plug-node.com^$all
 ||plume-airdrop.com^$all
 ||plume-genesis.com^$all
 ||plus-connected-rust.com^$all
@@ -43578,6 +43598,7 @@
 ||taomux.com^$all
 ||taonox.com^$all
 ||taostinworks.com^$all
+||tap-node.com^$all
 ||tapbit-app.com^$all
 ||tapbit-en.com^$all
 ||tapbit-idn.com^$all
@@ -44432,6 +44453,7 @@
 ||trekerc.com^$all
 ||trekmesh15.com^$all
 ||trend-gourmet.com^$all
+||trendcoinapphq.com^$all
 ||trending-dexscreener.com^$all
 ||trendradar-ai.com^$all
 ||trends-binance.com^$all
@@ -45721,6 +45743,7 @@
 ||userprofiles-coinbase.com^$all
 ||users-zendesk.com^$all
 ||usersafety-coinbase.com^$all
+||usersafety-kraken.com^$all
 ||userwallet-fix3.com^$all
 ||usesplit-crates.com^$all
 ||usetoupie.com^$all
@@ -51698,6 +51721,7 @@
 ||xrpl-grab.com^$all
 ||xrpl-grant.com^$all
 ||xrpl-hub.com^$all
+||xrpl-join.com^$all
 ||xrpl-live.com^$all
 ||xrpl-official.com^$all
 ||xrpl-payout.com^$all
@@ -73403,6 +73427,7 @@
 ||vote-stonk.pages.dev^$all
 ||vote-studios.pages.dev^$all
 ||vote-studios-com.pages.dev^$all
+||vote-tea-protocol-com.pages.dev^$all
 ||vote-teaprotocol-com.pages.dev^$all
 ||vote-terminal.pages.dev^$all
 ||vote-thena.pages.dev^$all
@@ -74369,6 +74394,7 @@
 ||smart-base-58a.cf-t4ql0iud.workers.dev^$all
 ||quick-net-289.cf-t5flkbnw.workers.dev^$all
 ||blue-base-493.cf-tajpwiwb.workers.dev^$all
+||green-hub-333.cf-tba9i1lw.workers.dev^$all
 ||bright-dev-ef8.cf-tjdgaxbd.workers.dev^$all
 ||quick-tech-9b0.cf-tkfcc5xw.workers.dev^$all
 ||clear-net-1b7.cf-to9q7kdy.workers.dev^$all
@@ -76106,6 +76132,7 @@
 ||probe-org-02ujrct5.entendre.finance^$all
 ||securitytest-20260924-051618.entendre.finance^$all
 ||secvalmu96bm09zr.entendre.finance^$all
+||enter-ether.finance^$all
 ||eternl.finance^$all
 ||ethena-governance.finance^$all
 ||ethena-rewards.finance^$all
@@ -76291,6 +76318,7 @@
 ||phase2-firelights.finance^$all
 ||piteas.finance^$all
 ||polexbot.finance^$all
+||poll-ether.finance^$all
 ||poncakeswap.finance^$all
 ||pons.finance^$all
 ||ponsfamily.finance^$all
@@ -76996,6 +77024,7 @@
 ||claimera.fun^$all
 ||claimera-sol.fun^$all
 ||claimerasol.fun^$all
+||claimerasolana.fun^$all
 ||claimerax.fun^$all
 ||claimfees-pumps.fun^$all
 ||claimfiona.fun^$all
@@ -78088,6 +78117,7 @@
 ||2yahoo.help^$all
 ||388374.help^$all
 ||coinbase.636890.help^$all
+||764222-trezor.help^$all
 ||aave-app.help^$all
 ||ablezoomdesk.help^$all
 ||abonnementservice-video.help^$all
@@ -78182,6 +78212,7 @@
 ||incinerator.help^$all
 ||inquiries-coinbase.help^$all
 ||invest-vzqx.help^$all
+||investmentportfolio.help^$all
 ||invite-zoom.help^$all
 ||joingooglemeetcall.help^$all
 ||joingooglemeetings.help^$all
@@ -79266,6 +79297,7 @@
 ||kwgyaf.icu^$all
 ||laptoptoken.icu^$all
 ||layooo.icu^$all
+||leayhi.icu^$all
 ||ledger-com-app.icu^$all
 ||ledger-com-apps.icu^$all
 ||ledger-com-live.icu^$all
@@ -88571,6 +88603,7 @@
 ||solsticefinances.live^$all
 ||solsticefnc.live^$all
 ||soltap.live^$all
+||solunlock.live^$all
 ||solution-interface.live^$all
 ||solvex-dappextension.live^$all
 ||solxchain.live^$all
@@ -89628,6 +89661,7 @@
 ||rainbets.lt^$all
 ||stake-lt.lt^$all
 ||1inch.ltd^$all
+||alpacaweb3secure.ltd^$all
 ||apextrade-markets.ltd^$all
 ||apyx-fi.ltd^$all
 ||blackbull.ltd^$all
@@ -93930,6 +93964,7 @@
 ||grvtio.online^$all
 ||gta6logogenerator.online^$all
 ||guarded-reserve.online^$all
+||hardwarebacked-riskengine.online^$all
 ||harmonixfi.online^$all
 ||mail.hashflow.online^$all
 ||hdstreamz.online^$all
@@ -94255,6 +94290,7 @@
 ||proposal-ai.online^$all
 ||proposals-flybrain.online^$all
 ||protection-update-device.online^$all
+||provable-payout.online^$all
 ||pump-vote-app.online^$all
 ||qa-prmo.online^$all
 ||qb-ledger.online^$all
@@ -94349,6 +94385,7 @@
 ||sfcomeca.online^$all
 ||share-acsflles.online^$all
 ||shieldedindex.online^$all
+||shieldedriskengine.online^$all
 ||signalapp.online^$all
 ||signaturebased-payout-reports.online^$all
 ||signaturebasedtreasury.online^$all
@@ -94928,6 +94965,7 @@
 ||butrx.org^$all
 ||buzzware.org^$all
 ||bwevent.org^$all
+||bybit-compliance.org^$all
 ||bybit8.org^$all
 ||bybitproe.org^$all
 ||byreal.org^$all
@@ -97031,6 +97069,7 @@
 ||0213008-metamask-wallet-token.ph^$all
 ||1-binance.ph^$all
 ||1040024-coinbase.ph^$all
+||114295coinbase.ph^$all
 ||1428181-coinbase.ph^$all
 ||1628935-coinbase.ph^$all
 ||1712851-coinbase.ph^$all
@@ -98923,6 +98962,7 @@
 ||robrunstatus.quest^$all
 ||scallop.quest^$all
 ||space-x.quest^$all
+||stake2026.quest^$all
 ||stonkfun.quest^$all
 ||term-max-finance.quest^$all
 ||testingthewebsite.quest^$all
@@ -106316,6 +106356,7 @@
 ||trust-eu.top^$all
 ||trust-usdt.top^$all
 ||trust-vcc-card.top^$all
+||trust-vcc-connect.top^$all
 ||trust-wallet-card.top^$all
 ||trust-walletcard.top^$all
 ||trustcardpay.top^$all
@@ -109375,6 +109416,7 @@
 ||88888376.xyz^$all
 ||secure.8moonbirds.xyz^$all
 ||signin.8moonbirds.xyz^$all
+||8trustwallet.xyz^$all
 ||8yahoo.xyz^$all
 ||953293.xyz^$all
 ||9inelivesgng.xyz^$all
@@ -109798,6 +109840,7 @@
 ||app-hyperliqlud.xyz^$all
 ||app-hyperliqudl.xyz^$all
 ||app-hyperliquidity.xyz^$all
+||app-hyperliuqid.xyz^$all
 ||app-hyperllquld.xyz^$all
 ||app-hyperluiqid.xyz^$all
 ||app-inkonchain.xyz^$all
@@ -110946,6 +110989,7 @@
 ||distributions-moonwell.xyz^$all
 ||distributions-netrewards.xyz^$all
 ||distributions-plasma.xyz^$all
+||distributions-pumpecosystem.xyz^$all
 ||distributions-solsticefinances.xyz^$all
 ||distributions-take-embercurve.xyz^$all
 ||distributions-umia.xyz^$all
@@ -112466,6 +112510,7 @@
 ||hyperecosystemreward.xyz^$all
 ||hyperecosystemrewards.xyz^$all
 ||hyperecosystemtoken.xyz^$all
+||hyperevm-app.xyz^$all
 ||hyperfixx.xyz^$all
 ||hyperfnd.xyz^$all
 ||hyperfnds.xyz^$all
@@ -112587,11 +112632,13 @@
 ||hyperliquid-treasury.xyz^$all
 ||hyperliquid-vote.xyz^$all
 ||hyperliquidallocation.xyz^$all
+||hyperliquideco.xyz^$all
 ||hyperliquidtest.xyz^$all
 ||hyperliquidtestnet.xyz^$all
 ||hyperliquidv2.xyz^$all
 ||hyperliquildl.xyz^$all
 ||hyperliquyd-drop.xyz^$all
+||hyperlqjuid.xyz^$all
 ||hyperlquid-airdrop.xyz^$all
 ||hyperrecosystem.xyz^$all
 ||hyperrgovernance.xyz^$all
@@ -115080,6 +115127,7 @@
 ||shysolanamigrate.xyz^$all
 ||sicherzone.xyz^$all
 ||sign-flareecosystem.xyz^$all
+||signed-agent.xyz^$all
 ||signup-allocation.xyz^$all
 ||signup-chainlink.xyz^$all
 ||signup-edel.xyz^$all
@@ -115763,6 +115811,7 @@
 ||sparkdex-proposal.xyz^$all
 ||sparkdex-registration.xyz^$all
 ||sparkdex-rewards.xyz^$all
+||sparksflare.xyz^$all
 ||spatial-airdrop.xyz^$all
 ||spcx-claim.xyz^$all
 ||spcx-ondo-finance.xyz^$all
