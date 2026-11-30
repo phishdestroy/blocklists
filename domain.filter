@@ -1896,6 +1896,7 @@
 ||chainlink-clone.netlify.app^$all
 ||checker-evm-drop.netlify.app^$all
 ||checker-meme-onsol.netlify.app^$all
+||checker-pumpfun.netlify.app^$all
 ||checker-robinhood-allocations.netlify.app^$all
 ||checknewlistvote-ui.netlify.app^$all
 ||checkunicommunitypull-gg.netlify.app^$all
@@ -7518,12 +7519,15 @@
 ||pumpcommunitypointsdashboard-kmwsd-jzfsdj58.netlify.app^$all
 ||pumpcommunityviewpointstatus-redxfsj7.netlify.app^$all
 ||pumpfun-airdrop-claim.netlify.app^$all
+||pumpfun-claim-airdrop.netlify.app^$all
+||pumpfun-livestreamer.netlify.app^$all
 ||pumpfunlivestreamers.netlify.app^$all
 ||pumpfunrewards.netlify.app^$all
 ||pumpfunstream.netlify.app^$all
 ||pumpfunstreaming.netlify.app^$all
 ||pumpfunstreamslive.netlify.app^$all
 ||pumpfunwallet.netlify.app^$all
+||pumpgiveaway-checkwallet.netlify.app^$all
 ||r5w4o-aga8n-b4l8q-bdl4a-yger7-w4t8r.netlify.app^$all
 ||rabbywallett.netlify.app^$all
 ||rabbywalllet.netlify.app^$all
@@ -11676,6 +11680,11 @@
 ||ponsfamily-co.web.app^$all
 ||ponsfamily-io.web.app^$all
 ||pudgypenguinsclaim.web.app^$all
+||pump-chain.web.app^$all
+||pumpfun-claimnow.web.app^$all
+||pumpfun-dao.web.app^$all
+||pumpfun-rugsol.web.app^$all
+||pumptokenrewards.web.app^$all
 ||qubetics-net.web.app^$all
 ||rabbywallet.web.app^$all
 ||rabbywallet-evm.web.app^$all
@@ -15625,6 +15634,7 @@
 ||sofware-update-cc.cc^$all
 ||sofware-update-dc.cc^$all
 ||soi-incinerator.cc^$all
+||pump-rewards.sol-livestream.cc^$all
 ||sol-stream.cc^$all
 ||sol-streams.cc^$all
 ||soladrop.cc^$all
@@ -17310,6 +17320,7 @@
 ||onyx.claims^$all
 ||plasmafoundation.claims^$all
 ||portal-flare.claims^$all
+||pumpfun.claims^$all
 ||q3-openserv.claims^$all
 ||ramses.claims^$all
 ||safepal.claims^$all
@@ -18842,6 +18853,7 @@
 ||gateswp.club^$all
 ||godrainer.club^$all
 ||governance-slippy.club^$all
+||grabboss.club^$all
 ||gravia-polymarket.club^$all
 ||huntingairdrop.club^$all
 ||hypest.club^$all
@@ -40074,11 +40086,14 @@
 ||pump-start.com^$all
 ||pumpfun-airdrop.com^$all
 ||pumpfun-alert.com^$all
+||pumpfun-createcoin.com^$all
 ||pumpfun-meme.com^$all
 ||pumpfun-pump-fun.com^$all
+||pumpfun-wallet.com^$all
 ||pumpfunairdrop.com^$all
 ||pumpfunauction.com^$all
 ||pumpfundrop.com^$all
+||pumpfunfoundation.com^$all
 ||pumpfuninsol.com^$all
 ||pumpfunonsol.com^$all
 ||pumpfunpromocode.com^$all
@@ -68011,6 +68026,7 @@
 ||get-start-ledgr-io.pages.dev^$all
 ||get-start-ledgr-us.pages.dev^$all
 ||get-started-metmaskio.pages.dev^$all
+||get-started-pumpswap.pages.dev^$all
 ||get-started-trezor-bridge.pages.dev^$all
 ||get-started-trezor-io-start.pages.dev^$all
 ||get-starts-ledger.pages.dev^$all
@@ -68720,6 +68736,7 @@
 ||insert-trust-wallet.pages.dev^$all
 ||install-ledger-lives.pages.dev^$all
 ||install-ledgerlive.pages.dev^$all
+||install-pumpswap-net.pages.dev^$all
 ||instaswap.pages.dev^$all
 ||integratewebdebug.pages.dev^$all
 ||interact-io-ledgrlive.pages.dev^$all
@@ -71264,14 +71281,22 @@
 ||pump-ledger.pages.dev^$all
 ||pumpfun-auth.pages.dev^$all
 ||pumpfun-claim.pages.dev^$all
+||pumpfun-claim-swap.pages.dev^$all
 ||pumpfun-claimyoutoken-sol-zr41n3r.pages.dev^$all
+||pumpfun-launch-sm.pages.dev^$all
 ||pumpfun-livechat.pages.dev^$all
 ||pumpfun-presale.pages.dev^$all
+||pumpfunairdrop.pages.dev^$all
+||pumpfunairdrop-9ph.pages.dev^$all
+||pumpfundrop.pages.dev^$all
 ||pumpfunlive-258po41a.pages.dev^$all
+||pumpfunlive-terminal.pages.dev^$all
 ||pumpfunloss.pages.dev^$all
 ||pumpfuntokenapp.pages.dev^$all
 ||pumpfuntrendingbot.pages.dev^$all
+||pumpfuntrendingbotlatest.pages.dev^$all
 ||pumptoken-claim.pages.dev^$all
+||pumptokendrop.pages.dev^$all
 ||push--ledgr.pages.dev^$all
 ||push-ledgr-start.pages.dev^$all
 ||push-ledgrr.pages.dev^$all
@@ -71778,6 +71803,7 @@
 ||secure-wallet-trezor-auth.pages.dev^$all
 ||secure-web3-exoduss.pages.dev^$all
 ||secured-portal.pages.dev^$all
+||see-pumpswap-io.pages.dev^$all
 ||see-walet-ledgr.pages.dev^$all
 ||seed-trezor-io.pages.dev^$all
 ||sei-votes.pages.dev^$all
@@ -72518,6 +72544,7 @@
 ||tr-u-stwallet.pages.dev^$all
 ||tracer-renderer-144.pages.dev^$all
 ||track-ledgerlive.pages.dev^$all
+||tradable-pumpfun.pages.dev^$all
 ||trade-bluefin.pages.dev^$all
 ||trade-ledger-5ak.pages.dev^$all
 ||trade-ledger-app.pages.dev^$all
@@ -76969,6 +76996,7 @@
 ||0pump.fun^$all
 ||12pump.fun^$all
 ||1gem.fun^$all
+||2024pump.fun^$all
 ||app.3jane.fun^$all
 ||5mtbot.fun^$all
 ||aavegovernance.fun^$all
@@ -76976,6 +77004,7 @@
 ||access8497.fun^$all
 ||acessportal-robinhood00-live.fun^$all
 ||aeroecosystem.fun^$all
+||afunpump.fun^$all
 ||aidrops.fun^$all
 ||airdlrop.fun^$all
 ||airdrop-embercurve.fun^$all
@@ -77113,6 +77142,7 @@
 ||cashbulldrop.fun^$all
 ||casinorainbet.fun^$all
 ||cb-pump.fun^$all
+||cbpump.fun^$all
 ||plasma.cex1.fun^$all
 ||cfg-genesis.fun^$all
 ||chad-pro.fun^$all
@@ -77171,6 +77201,7 @@
 ||coin-world.fun^$all
 ||coinmarketcap-vote.fun^$all
 ||coinomize.fun^$all
+||pump.fun.coins-stream.fun^$all
 ||paid.coinsbase.fun^$all
 ||com-account-wallet-12ff.fun^$all
 ||confidentialcat.fun^$all
@@ -77617,6 +77648,7 @@
 ||pump-viewstreams.fun^$all
 ||pump-wiki.fun^$all
 ||pump67.fun^$all
+||pumpadmin.fun^$all
 ||pumpana.fun^$all
 ||pumpanakin.fun^$all
 ||pumpbroadcast.fun^$all
@@ -77634,6 +77666,8 @@
 ||pumpfp.fun^$all
 ||pumpfun-treasure.fun^$all
 ||pumpfun-webstream.fun^$all
+||pumpfunfaucet.fun^$all
+||pumpfunlive-stream.fun^$all
 ||pumpfunlivechat.fun^$all
 ||pumpfunpair.fun^$all
 ||pumpfuns-live.fun^$all
@@ -77725,6 +77759,7 @@
 ||rugpull-pumps.fun^$all
 ||rugrefunds-pump.fun^$all
 ||rugsback-pumps.fun^$all
+||rugscan-pump.fun^$all
 ||rugscans-pump.fun^$all
 ||rupeeo.fun^$all
 ||s1-embercurve.fun^$all
@@ -77770,6 +77805,8 @@
 ||sollana.fun^$all
 ||sollivepump.fun^$all
 ||sollroll.fun^$all
+||live.solmemepump.fun^$all
+||stream.solmemepump.fun^$all
 ||solmigrate.fun^$all
 ||solmysterybox.fun^$all
 ||solnow.fun^$all
@@ -77798,8 +77835,11 @@
 ||stonkfoundation.fun^$all
 ||stonksfun.fun^$all
 ||stonksucks.fun^$all
+||stream-live-pump.fun^$all
+||streamer-pump.fun^$all
 ||streamlive-pump.fun^$all
 ||streammemepump.fun^$all
+||streamx-pump.fun^$all
 ||suicleaner.fun^$all
 ||suncurve.fun^$all
 ||sunpump-meme.fun^$all
@@ -77854,6 +77894,7 @@
 ||usdcfaucet.fun^$all
 ||usecash.fun^$all
 ||users-pump.fun^$all
+||useshortpump.fun^$all
 ||uwumigrate.fun^$all
 ||v1-fwa.fun^$all
 ||v10.fun^$all
@@ -77890,6 +77931,7 @@
 ||vote-uselaunch.fun^$all
 ||vote-yieldfields.fun^$all
 ||votemoonshot.fun^$all
+||votenow-pump.fun^$all
 ||beam.votepump.fun^$all
 ||voters-moonshot.fun^$all
 ||votes-fwa.fun^$all
@@ -77899,6 +77941,7 @@
 ||voting-hookr.fun^$all
 ||voting-moonshots.fun^$all
 ||voting-nukes.fun^$all
+||voting-pump.fun^$all
 ||voting-torchpad.fun^$all
 ||votting-pump.fun^$all
 ||waitlist-bliss.fun^$all
@@ -77958,6 +78001,7 @@
 ||northgate-ledger.fyi^$all
 ||pls.fyi^$all
 ||pumpsnipe.fyi^$all
+||pumpsniper.fyi^$all
 ||rain-bet.fyi^$all
 ||rainbet.fyi^$all
 ||roaringkitty.fyi^$all
@@ -83471,6 +83515,7 @@
 ||app-cetus.github.io^$all
 ||app-chainlink.github.io^$all
 ||app-debridge.github.io^$all
+||app-pumpswap.github.io^$all
 ||aptos-network.github.io^$all
 ||arb-iscan.github.io^$all
 ||arbicsan.github.io^$all
@@ -84196,6 +84241,7 @@
 ||metamaskq.v.proposals.io^$all
 ||protections-metamask.io^$all
 ||pulsechainapp.io^$all
+||pumpfan.io^$all
 ||pumpfuns.io^$all
 ||punching.io^$all
 ||purecoder.io^$all
@@ -85382,6 +85428,7 @@
 ||phatttomwallet.webflow.io^$all
 ||phnttom-wallet-extension.webflow.io^$all
 ||phnttom-walletextension.webflow.io^$all
+||pmup-fun.webflow.io^$all
 ||portal---auth-ndax--io--cdn.webflow.io^$all
 ||portal---ndax--ca-io-cdn---auth.webflow.io^$all
 ||portal--ndax-io-cdn---auth.webflow.io^$all
@@ -88481,7 +88528,9 @@
 ||pumpfdn.live^$all
 ||pumpfun-tv.live^$all
 ||pumpfunlaunch.live^$all
+||pumpfunlive-stream.live^$all
 ||pumpfunlivestream.live^$all
+||pumpfunlivestreamer.live^$all
 ||pumpfunmemevc.live^$all
 ||pumpfunsol.live^$all
 ||pumpfunsolana.live^$all
@@ -89621,6 +89670,7 @@
 ||pumpbase.lol^$all
 ||pumpgo.lol^$all
 ||pumpkit.lol^$all
+||pumppad.lol^$all
 ||quant-network.lol^$all
 ||quantus.lol^$all
 ||racoonzillabsc.lol^$all
@@ -96563,6 +96613,7 @@
 ||stratiswallet.org^$all
 ||strendus-casino.org^$all
 ||strenduscasino.org^$all
+||pump.fun.stubarchive.org^$all
 ||stuseamandesilt.org^$all
 ||stvaults.org^$all
 ||d43ik5x4ml.hadi.successhacker.org^$all
@@ -98656,6 +98707,7 @@
 ||proton-vpn.pro^$all
 ||pufferfiapp.pro^$all
 ||pulsechainbridge.pro^$all
+||appcapi.pumpfun.pro^$all
 ||get.pumpfun.pro^$all
 ||pumpfunlivestream.pro^$all
 ||pumpfunlivestreams.pro^$all
@@ -104977,6 +105029,7 @@
 ||com1978441.top^$all
 ||com19784571.top^$all
 ||com19875461.top^$all
+||comms-stream.top^$all
 ||community-airdrop.top^$all
 ||community.community-arc.top^$all
 ||community-firelight.top^$all
@@ -114120,6 +114173,7 @@
 ||pluggable-warden.xyz^$all
 ||plumenetwork-join.xyz^$all
 ||pluss-500.xyz^$all
+||pmupfun.xyz^$all
 ||points-hyperfoundation.xyz^$all
 ||points-nado.xyz^$all
 ||points-variational.xyz^$all
@@ -114489,6 +114543,7 @@
 ||pumpsolstreamings.xyz^$all
 ||pumpspinz.xyz^$all
 ||pumpstreamers.xyz^$all
+||pumpupfun.xyz^$all
 ||purplesmp.xyz^$all
 ||q3-based.xyz^$all
 ||q3-hyperfoundation.xyz^$all
@@ -116103,6 +116158,7 @@
 ||pumpsfun.streamingsol.xyz^$all
 ||streamingupdate.xyz^$all
 ||streamlivesol.xyz^$all
+||pumpfun.streammemesol.xyz^$all
 ||stripfoundation.xyz^$all
 ||strkbtc-starknet.xyz^$all
 ||strkfaucet.xyz^$all
