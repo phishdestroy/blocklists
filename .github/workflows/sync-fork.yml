@@ -14,4 +14,4 @@ concurrency:
 
 jobs:
   sync:
-    uses: phishdestroy/phishdestroy/.github/workflows/sync-fork-reusable.yml@4e1a20b98116fb5da504bad0f0f2b182c9562d20
+    uses: phishdestroy/phishdestroy/.github/workflows/sync-fork-reusable.yml@4cae9675d4429ddbffa6070098e8c710b914bd1e
