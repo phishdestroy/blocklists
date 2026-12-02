@@ -88,7 +88,6 @@ uniswap.ag
 bestoptionvest.agency
 cryptomarter.agency
 netrunner.agency
-origindefi.agency
 pollymarketing.agency
 quanti-max.agency
 support-security.agency
@@ -760,6 +759,7 @@ atlasdao.app
 au-rippercasino.app
 auth-google.app
 auth-trezor.app
+auth-verification.app
 auth-web.app
 auth01-ledger.app
 auth03-ledger.app
@@ -825,7 +825,6 @@ blokchain.app
 bonus-arcium.app
 bonus-flap.app
 bonus-flare.app
-bonus-flaresnetwork.app
 bonus-fluid.app
 bonus-usepaid.app
 boughtfrom.app
@@ -1029,7 +1028,6 @@ login-uphold-web-io.created.app
 metamsk-logi.created.app
 nettcoins.created.app
 page-up-huld-io-cdn.created.app
-phantmwallt.created.app
 portal-enterprise-uphold-com.created.app
 procoinbasesignin.created.app
 ra-bby.created.app
@@ -1078,7 +1076,6 @@ uphold-logine.created.app
 uphold-loginese.created.app
 uphold-loginm.created.app
 uphold-logio-web.created.app
-uphold-loin.created.app
 upholddns.created.app
 upholde-logiin.created.app
 upholdloginn.created.app
@@ -1435,7 +1432,6 @@ governance-hyperfoundation.app
 governance-morpho.app
 governance-octra.app
 governance-riverinc.app
-governance-umbraprivacy.app
 governance-xaman.app
 governance-zebec.app
 governances-hyperfoundation.app
@@ -1735,24 +1731,7 @@ mavstoken.app
 mcrosft.app
 meet-us.app
 mefex.app
-access-uphold.meku.app
-en-sso-uphld.meku.app
-en-sso-uphold-com-auth.meku.app
-en-upheld-io.meku.app
-holdup-nav-en.meku.app
 my-uphold-cdn.meku.app
-nav-upheld.meku.app
-sso-uphold.meku.app
-ssouphold-en.meku.app
-upheld-login.meku.app
-uphold-ai.meku.app
-uphold-io.meku.app
-uphold-logi-enus.meku.app
-uphold-login.meku.app
-uphold-login-secure.meku.app
-uphold-login-web.meku.app
-uphood-enus.meku.app
-uphuld-logen.meku.app
 mieru.meownet.app
 merax.app
 merkl-morpho.app
@@ -2996,7 +2975,6 @@ eigenlayerfund.netlify.app
 en-start-faqs.netlify.app
 en-start-trezor.netlify.app
 en-yoroi.netlify.app
-enchanting-bonbon-da7e7f.netlify.app
 eng-trezoo-bridge.netlify.app
 eng-trezor-start.netlify.app
 ethcheckers.netlify.app
@@ -3198,7 +3176,6 @@ familyfinances-ledger.netlify.app
 faq-cloud-uphold.netlify.app
 firelightfi42.netlify.app
 firelightfinance.netlify.app
-fnct.netlify.app
 fomo-family-026.netlify.app
 fomo-family-09d.netlify.app
 fomo-family-0m6.netlify.app
@@ -7251,7 +7228,6 @@ project-io-suites.netlify.app
 projectlistingverification-io.netlify.app
 projectlistingvote-io.netlify.app
 projectsignalhub-ui.netlify.app
-psyop.netlify.app
 public-trezo-en-cdn.netlify.app
 publiclistingcommunityscore-io.netlify.app
 publicvotingroom-ux.netlify.app
@@ -7847,7 +7823,6 @@ solcommunityplacevoting-io.netlify.app
 solradarchecker.netlify.app
 solvotelistingscore-io.netlify.app
 squeeth-uniswap.netlify.app
-sso-uphold-com-auth-t-cdn.netlify.app
 sso-uphold-com-auth-x-auth.netlify.app
 stake-lidofi.netlify.app
 start-io-terzor.netlify.app
@@ -7895,6 +7870,7 @@ trustwallebep20.netlify.app
 trustwallet-bep-20-pay.netlify.app
 trustwallet-gaufre-7d87ec.netlify.app
 trustwallet-usdt-transfer.netlify.app
+trustwallet-web3.netlify.app
 trustwallet321.netlify.app
 trustwalletapps.netlify.app
 trustwalletcom.netlify.app
@@ -8397,6 +8373,7 @@ secureredirect.app
 security-ledger.app
 seed-ledger.app
 video.seedance2-5.app
+sentfrommypumpfun.app
 sepaid.app
 service-cb.app
 service-xaman.app
@@ -9125,7 +9102,6 @@ sso--robimhood-auth-com.typedream.app
 sso--trezor-io-logn.typedream.app
 sso--trezor-io-logn-en.typedream.app
 sso-auth-support-robinhhoode-logi-x-auth.typedream.app
-sso-auth-trust--walet-auth.typedream.app
 sso-coinbase-com-cdn-x--auth.typedream.app
 sso-en-trezer-cdn-en-io.typedream.app
 sso-en-trezer-login-us.typedream.app
@@ -9439,19 +9415,13 @@ welcome-trezor-io-x-auth.typedream.app
 welcome-trust-auth.typedream.app
 welcomefaqtrezr.typedream.app
 windows-ledger-live.typedream.app
-u-i-connect.app
-u-x-connect.app
 uepaid.app
 uespaid.app
-un-i-connect.app
 un-wallet-v3.app
-un-x-connect.app
-uni-i-connect.app
 uni-swaped.app
 uni-swapp.app
 uni-swaps.app
 unijoin.app
-unipeg-proposal.app
 unisport-phantom.app
 uniswap-swap.app
 uniswap-swap-app.app
@@ -10939,7 +10909,6 @@ solicitud-de-creditowesay.vercel.app
 solicitudescomercialesubiipagos.vercel.app
 solicitudesde-web-finanza.vercel.app
 solidity-compiler.vercel.app
-soliditycompile.vercel.app
 soliditycompiler-v1-3.vercel.app
 soliditycompiler-v2-1.vercel.app
 soliditycompilerdev.vercel.app
@@ -11499,7 +11468,6 @@ vote-threews.app
 vote-umbra.app
 vote-umbraprivacy.app
 vote-upeg.app
-vote-usdd.app
 vote-worldlibertyfinance.app
 vote-xamam.app
 vote-xamon.app
@@ -11788,7 +11756,6 @@ wirexltd.app
 wirexltds.app
 wlfi-claim.app
 wlfi-distribution.app
-worid.app
 worldlibertyflnanclal.app
 worldwse.app
 wvvw-laedger.app
@@ -12658,7 +12625,6 @@ cdn-speed.beer
 cdn-yethounds.beer
 check-codes-antibot.beer
 chocolate65.beer
-clainasns.beer
 claudjaframework.beer
 claudverification-id.beer
 claufancdn.beer
@@ -12733,7 +12699,6 @@ help-coinbase.beer
 herti9hye.beer
 hftplcnsns.beer
 hinow3.beer
-hpscdn.beer
 hrvdjx.beer
 hxryyd.beer
 i52a53o.beer
@@ -12770,7 +12735,6 @@ jt0x2sc.beer
 k3etkzt.beer
 l2csg5i.beer
 las-js-claud.beer
-lnfcdnclad.beer
 lskannsserv.beer
 memescandata.beer
 msn00273.beer
@@ -12781,10 +12745,8 @@ mw9e3te.beer
 n7598j.beer
 ns-claude-js.beer
 ns-server-jscdn.beer
-nshtjscdn.beer
 nstdcs.beer
 nugmvg.beer
-nvbfcdnclaud.beer
 nvc-info.beer
 o057qq.beer
 o34kbp.beer
@@ -12837,7 +12799,6 @@ artificialinu.best
 auroom.best
 barbados-exchange.best
 barbados-exchanger.best
-buytrx.best
 chiliz.best
 chog.best
 claim-binance.best
@@ -12948,7 +12909,6 @@ yesgame.bet
 exodusdownload.blogspot.bg
 metamaskextensuon.blogspot.bg
 phantom.bh
-coinbase.bi
 trustwallet.bi
 trx.bi
 commodites.bid
@@ -12985,7 +12945,6 @@ avantisfl.biz
 avenuecapitaltrades.biz
 basisex.biz
 bd163.biz
-behargintza-be.biz
 bifrost-hub.biz
 bifrost-vault.biz
 bitcoin2.biz
@@ -13192,6 +13151,7 @@ addressgeeewx.bond
 addresswxts.bond
 adoeupib.bond
 adultjavcq.bond
+aetherai.bond
 afterhjuuu.bond
 afterprsknq.bond
 aheadsgtbng.bond
@@ -13675,7 +13635,6 @@ ouugqhsoldier.bond
 ovddpzjq.bond
 owanofriend.bond
 oyvqlszn.bond
-page-verify.bond
 pairledger.bond
 parentkhslw.bond
 participantwissxw.bond
@@ -13865,6 +13824,7 @@ yieldbasis-allocation.bond
 zeralabs.bond
 coinbase.boston
 aml.bot
+bitget.bot
 coinmarketcap.bot
 getrugged.bot
 trust-aml.bot
@@ -14119,6 +14079,7 @@ rainbetcasinoonline.ca
 rainbetcasinos.ca
 rainbetgame.ca
 rainbetgames.ca
+casino.rainbetgaming.ca
 rainbetofficial.ca
 rainbetofficialwebsite.ca
 rainbetonline.ca
@@ -14165,26 +14126,6 @@ orca.spressman.ca
 stakescasino.ca
 strendus.ca
 strenduscasino.ca
-2s5ifja92s5ifja9.mmk.supplyu.ca
-2s5ifja92s5ifja92s5ifja9.mmk.supplyu.ca
-2s5ifja92s5ifja92s5ifja92s5ifja9.mmk.supplyu.ca
-58uzzb7gq1d58uzzb7gq1d.mmk.supplyu.ca
-58uzzb7gq1d58uzzb7gq1d58uzzb7gq1d.mmk.supplyu.ca
-58uzzb7gq1d58uzzb7gq1d58uzzb7gq1d58uzzb7gq1d.mmk.supplyu.ca
-7lmfwui57lmfwui5.mmk.supplyu.ca
-7lmfwui57lmfwui57lmfwui5.mmk.supplyu.ca
-7lmfwui57lmfwui57lmfwui57lmfwui5.mmk.supplyu.ca
-kxswa4yrt8ckxswa4yrt8c.mmk.supplyu.ca
-kxswa4yrt8ckxswa4yrt8ckxswa4yrt8c.mmk.supplyu.ca
-kxswa4yrt8ckxswa4yrt8ckxswa4yrt8ckxswa4yrt8c.mmk.supplyu.ca
-o9maodgdjvo9maodgdjv.mmk.supplyu.ca
-o9maodgdjvo9maodgdjvo9maodgdjv.mmk.supplyu.ca
-o9maodgdjvo9maodgdjvo9maodgdjvo9maodgdjv.mmk.supplyu.ca
-wmgov0ans37wmgov0ans37wmgov0ans37.mmk.supplyu.ca
-x2yrx4h1mx2yrx4h1m.mmk.supplyu.ca
-x2yrx4h1mx2yrx4h1mx2yrx4h1mx2yrx4h1m.mmk.supplyu.ca
-zqtscp3ybnszqtscp3ybns.mmk.supplyu.ca
-zqtscp3ybnszqtscp3ybnszqtscp3ybnszqtscp3ybns.mmk.supplyu.ca
 trcarbt.ca
 trn-rb.ca
 tron-casino.ca
@@ -14260,7 +14201,6 @@ joinopenstandard.cam
 kamino.cam
 keep822.cam
 keeta.cam
-app.kpkio.cam
 ktxjp.cam
 kxeg.cam
 3chs--.laxmihotels-us.cam
@@ -14293,7 +14233,6 @@ dashboard.optimism.cam
 ose-jp.cam
 p-endle-orabout.cam
 p-endleorabout.cam
-panel-poiymarket.cam
 panel-polymarket.cam
 pegasusjackpot.cam
 phantom-card.cam
@@ -14332,14 +14271,16 @@ trustfundapp.cam
 unicornspinsvip.cam
 unsikik.cam
 variaitonal.cam
-omni.variatlonal.cam
-omni.varlational.cam
+variatlonal.cam
+varlational.cam
+vartional.cam
 veboxem.cam
 vedas.cam
 ventracore.cam
 verify-account.cam
 vote-asterdex.cam
 w-across.cam
+rclay.w-link.cam
 winplay.cam
 wl3.cam
 dashboard.wormhole.cam
@@ -14374,7 +14315,6 @@ holder-netnet.capital
 hub-netnet.capital
 interest-netnet.capital
 keeta.capital
-kpk.capital
 kta.capital
 management-netnet.capital
 multicoins.capital
@@ -14990,7 +14930,6 @@ consensysns.cc
 consensysnx.cc
 cordinex.cc
 corelio.cc
-cosmicx-exchange.cc
 covesting-a.cc
 covesting-cc.cc
 v2.cowdao.cc
@@ -15148,6 +15087,7 @@ zoomw.eu.cc
 eu5-zoom.cc
 eugamb.cc
 evmgarden.cc
+evmhunt.cc
 evmplanet.cc
 air.evmverse.cc
 pc.ex1eevioaixcut2ep21.cc
@@ -15221,7 +15161,6 @@ gefegef.cc
 gengamb.cc
 gerpy.cc
 get-tw.cc
-getgrass.cc
 gettrustcard.cc
 gettw.cc
 ghtmeadow.cc
@@ -15278,7 +15217,6 @@ imagsss.cc
 infinitowallet.cc
 inmate.cc
 inwallet.cc
-io-exch.cc
 io-qr.cc
 io-z-eu.cc
 ios18.cc
@@ -15535,7 +15473,6 @@ pumpradar.cc
 pumpsnipes.cc
 qingfengxulai.cc
 qizaro.cc
-qrcode-ledger.cc
 qtradeai.cc
 quantumaistocksminingservices.cc
 quicknodeclient.cc
@@ -16051,7 +15988,6 @@ yqg88.cc
 yu1681.cc
 yzzq568.cc
 yzzq655.cc
-yzzq657.cc
 yzzq915.cc
 yzzq916.cc
 yzzq917.cc
@@ -16438,6 +16374,7 @@ genesis-dopplerfinance.cfd
 genesis-flarenetwork.cfd
 get-refunds.cfd
 get-verify.cfd
+givem.cfd
 go-to-unlock-your-account.cfd
 gokiteai.cfd
 googalagoogala.cfd
@@ -16496,7 +16433,6 @@ kamino.cfd
 kinetiqfnd.cfd
 l50731420-pment.cfd
 lanterne-v99.cfd
-cruceqskpk.levoro.cfd
 cow.lhypesushi.cfd
 liminalmoney.cfd
 lineraio.cfd
@@ -17042,7 +16978,6 @@ stockereum-governance.cfd
 stonkbrokers.cfd
 str152lgamz.cfd
 suddenwealth.cfd
-sunswap.cfd
 claim.superfluid.cfd
 superinteliigence.cfd
 1inch.sushi-bar.cfd
@@ -17076,8 +17011,6 @@ trustwallet-asia.cfd
 trustwallet-com.cfd
 trustwalletcards.cfd
 truswallet.cfd
-uas2-secureconnection.cfd
-uas3-secureconnection.cfd
 uas4-secureconnection.cfd
 uas5-secureconnection.cfd
 uas6-secureconnection.cfd
@@ -17147,6 +17080,7 @@ wallet-transfer-payout.cfd
 web-api-point.cfd
 web3-trustwallet.cfd
 web3-trx.cfd
+webcodex.cfd
 webjoin.cfd
 wideawake.cfd
 xstock.cfd
@@ -17181,7 +17115,6 @@ logincoinbasewallet.blogspot.ch
 metamsk-lgin.blogspot.ch
 metamssklogin.blogspot.ch
 trustwallet-secure.blogspot.ch
-buy-tron.ch
 casinorainbet.ch
 coingecko.ch
 cookiedao.ch
@@ -17218,7 +17151,6 @@ rainbetwetten.ch
 skinclub.ch
 stake-ch.ch
 think-markets.ch
-trxenergy.ch
 tc.uniswap.ch
 polymarket.charity
 trumpaccount.charity
@@ -17332,7 +17264,6 @@ zen.claims
 aave-dex.click
 aave-eth.click
 aave-swap.click
-aave-v2.click
 aavebase.click
 aavee.click
 aavefi.click
@@ -17518,7 +17449,6 @@ claim-market.click
 claim-metadrops-online.click
 claim-xmagnetic.click
 claim-your-bonus.click
-claude-gavno.click
 clearing-pig.click
 clearpathtrd.click
 clusterprotocol.click
@@ -17557,7 +17487,6 @@ concretegovernance.click
 confiirmpageidentiity.click
 cow-eth.click
 cow-eth-fi.click
-cow-exchange.click
 cow-finance.click
 cow-protocol.click
 cow-swap-exchange.click
@@ -17607,7 +17536,6 @@ drift-exchange.click
 drift-protocol.click
 drift-sol.click
 drift-swap.click
-drift-trade.click
 driftrade.click
 earpico.click
 eco-firelight.click
@@ -18351,6 +18279,7 @@ zoomtop.click
 zorex-bonusvault.click
 zorex-cashreward.click
 3jane.cloud
+99132.cloud
 aavefinance.cloud
 aavehq.cloud
 aerofinance.cloud
@@ -18957,7 +18886,7 @@ zbcn.club
 zebec-io.club
 zebecs.club
 zh-okx.club
-app.1inch.cm
+1inch.cm
 coinbase.cm
 asterdex.com.cm
 binance.com.cm
@@ -19068,6 +18997,9 @@ bh-binance.cn
 binance-binance.cn
 binance-download.cn
 binance-pc.cn
+binance-zhc.cn
+binance-zhn.cn
+binance-zhs.cn
 bitcoin-binance.cn
 bitcoin-htx.cn
 bitfinex-binance.cn
@@ -19311,6 +19243,7 @@ cnba-binance.com.cn
 cnbian-binance.com.cn
 cncc-binance.com.cn
 cncc-okx.com.cn
+cncn-okx.com.cn
 cnco-okx.com.cn
 cnd-okx.com.cn
 cndns-binance.com.cn
@@ -19335,9 +19268,11 @@ cnsweb-okx.com.cn
 cntw-okx.com.cn
 cnu-binance.com.cn
 cnv-okx.com.cn
+cnw-binance.com.cn
 cnw-okx.com.cn
 cnweb-binance.com.cn
 cnx-okx.com.cn
+cnze-okx.com.cn
 cobalt-okx.com.cn
 coc-binance.com.cn
 code-okx.com.cn
@@ -19477,7 +19412,6 @@ help-binance.com.cn
 his-okx.com.cn
 hj-okx.com.cn
 hk-imtoken.com.cn
-hk-zoom.com.cn
 horizen-binance.com.cn
 horizen-htx.com.cn
 horizen-okex.com.cn
@@ -19539,7 +19473,6 @@ jisubrowser.com.cn
 jjk-binance.com.cn
 joinoy-okx.com.cn
 jp-telegeram.com.cn
-jp-zoom.com.cn
 8254.jueipiary.com.cn
 kabaapp.com.cn
 kabachat.com.cn
@@ -19785,14 +19718,15 @@ qmh-yahoo.com.cn
 quartz-binance.com.cn
 question-okx.com.cn
 quick-okx.com.cn
+quill-okx.com.cn
 qyh-google.com.cn
 qyh-htx.com.cn
 qyh-yahoo.com.cn
 qyhvip-google.com.cn
 qyhvip-yahoo.com.cn
+qyqiuyouhui-google.com.cn
 qz-bybit.com.cn
 rb-coreldraw.com.cn
-rb-zoom.com.cn
 rb88-google.com.cn
 rb88-yahoo.com.cn
 rb88vip-google.com.cn
@@ -19889,6 +19823,7 @@ ter-binance.com.cn
 tesw-okx.com.cn
 text-binance.com.cn
 tgzhifeiji.com.cn
+thwj-google.com.cn
 thwj-yahoo.com.cn
 tld-okx.com.cn
 tls-okx.com.cn
@@ -19931,12 +19866,12 @@ trustwalltqianbao.com.cn
 trx-rent.com.cn
 try-binance.com.cn
 tvb-binance.com.cn
-tw-zoom.com.cn
 1b5sxm9kj.tyeegroup.com.cn
 onk7o.tyeegroup.com.cn
 ued-google.com.cn
 ued-htx.com.cn
 ued-yahoo.com.cn
+uedguanwang-yahoo.com.cn
 uedsports-google.com.cn
 uedsports-yahoo.com.cn
 ufo-okx.com.cn
@@ -19991,9 +19926,11 @@ webex-cn.com.cn
 webex-meeting.com.cn
 webex-pc.com.cn
 webex-setup.com.cn
+webg-okx.com.cn
 webget-okx.com.cn
 webnet-binance.com.cn
 webpc-okx.com.cn
+webq-okx.com.cn
 webw-okx.com.cn
 webx-okx.com.cn
 webz-binance.com.cn
@@ -20080,12 +20017,15 @@ zhorg-binance.com.cn
 zhoy-okx.com.cn
 zhpc-binance.com.cn
 zhpc-okx.com.cn
+zhrc-okx.com.cn
+zhsq-okx.com.cn
 zhuce-okx.com.cn
 zhw-binance.com.cn
 zhwb-okx.com.cn
 zhweb-binance.com.cn
 zhweb-okx.com.cn
 zhxz-binance.com.cn
+zhz-binance.com.cn
 zhz-okx.com.cn
 zhzh-okx.com.cn
 zkjx-okx.com.cn
@@ -20298,12 +20238,12 @@ net-huobi.cn
 7-zip.net.cn
 app-binance.net.cn
 app-okx.net.cn
+appxq-okx.net.cn
 bb-binance.net.cn
 bn-binance.net.cn
 bnb-binance.net.cn
 c2csafe-okx.net.cn
 cc-okx.net.cn
-coinbase.net.cn
 hyperliquid.net.cn
 insomnia.net.cn
 kk-binance.net.cn
@@ -20338,6 +20278,8 @@ okb-ouyi.cn
 oko-okx.cn
 okox-okex.cn
 okx-web.cn
+okx-zhn.cn
+okx-zhs.cn
 news.okxoejyszgs.cn
 openalternative.cn
 or-okx.cn
@@ -20348,6 +20290,7 @@ bn-binance.org.cn
 bnb-binance.org.cn
 ej01z.cgccsycx.org.cn
 chs-imtoken.org.cn
+cn-huobi.org.cn
 cn-okx.org.cn
 m.coinbase-wallet.org.cn
 crystaldiskinfo.org.cn
@@ -20371,6 +20314,8 @@ tronlink-web3.org.cn
 tronlinkwallet.org.cn
 uniswapguanwgappxiazai6e.org.cn
 uniswapjiayisuoxiazai9h.org.cn
+web-huobi.org.cn
+zhi-huobi.org.cn
 oxoexy.cn
 paxgold-binance.cn
 paxgold-htx.cn
@@ -20400,6 +20345,7 @@ sh-binance.cn
 app-binance.sh.cn
 app-okx.sh.cn
 cc-binance.sh.cn
+cc-okx.sh.cn
 cn-binance.sh.cn
 cn-okx.sh.cn
 web-binance.sh.cn
@@ -20461,9 +20407,15 @@ vole22.cn
 vv-binance.cn
 walmart-jp.cn
 web-binance-app.cn
+web-binance-bh.cn
+web-binance-cc.cn
 web-binance-cn.cn
 web-binance-h5.cn
+web-binance-official.cn
 web-bybit.cn
+web-okx-home.cn
+web-okx-zh.cn
+web-okx-zhs.cn
 webnet-binance.cn
 webs-okx.cn
 wep-line.cn
@@ -20481,7 +20433,10 @@ xrp-binance.cn
 xrp-htx.cn
 yy-binance.cn
 zcash-binance.cn
+zh-binance-web.cn
 zh-bybit.cn
+zh-okx-web.cn
+zhs-binance.cn
 kraoo.zuxizdo.cn
 krayb.zuxizdo.cn
 05meet.co
@@ -20495,6 +20450,7 @@ aegetpro.co
 aerovoting.co
 aidogechain.co
 aidogerelaunch.co
+variational.airdop.co
 airdrop-pump.co
 airdroparts-supply.co
 allocation-firelight.co
@@ -20516,7 +20472,6 @@ app-virtuals.co
 app-wefi.co
 apps-ladger.co
 aptoslabs.co
-apyxfi.co
 arbswap.co
 arcusbridge.co
 arcusxyz.co
@@ -21001,7 +20956,6 @@ trustwalletsafety.co
 trustwallett.co
 trustxx.co
 trusty-info.co
-trxon.co
 trythreews.co
 tv-tradingview.co
 tvgarden.co
@@ -21036,6 +20990,7 @@ validaciones-addi.co
 vanill.co
 vantage-tw.co
 var-io.co
+omni.variaitlional.co
 app.variaitonal.co
 dapp.variaitonal.co
 omni.variaitonal.co
@@ -21138,6 +21093,7 @@ melania.coffee
 017563-crypto.com
 018253-crypto.com
 018294-crypto.com
+0183571-ledger.com
 018392-crypto.com
 01895729-ledger.com
 0190-binance.com
@@ -21151,6 +21107,7 @@ melania.coffee
 02001gmail.com
 020expo.com
 022721coinbase.com
+0255793google.com
 026793-crypto.com
 027451-crypto.com
 027638-crypto.com
@@ -21220,6 +21177,7 @@ trwlnj.0756-hr.com
 0898zyt.com
 090310-crypto.com
 091865-crypto.com
+091920-trezor.com
 092375coinbase.com
 092741-crypto.com
 093201-google.com
@@ -21252,7 +21210,6 @@ y6.09na.com
 1-win-crypto.com
 10-trustwallet.com
 100925kraken.com
-100m-reward-ripple.com
 101931-coinbase.com
 1021yahoo.com
 102603-crypto.com
@@ -21323,6 +21280,7 @@ robinhood.114501.com
 127409-crypto.com
 127717.com
 127790.com
+128062kraken.com
 128370coinbase.com
 1283921-ledger.com
 128394-binance.com
@@ -21342,7 +21300,6 @@ robinhood.114501.com
 132685.com
 132832coinbase.com
 132857-crypto.com
-13442coinbase.com
 134826-crypto.com
 1353615coinbase.com
 137283apple.com
@@ -21431,7 +21388,6 @@ robinhood.114501.com
 164926coinbase.com
 164928coinbase.com
 165232google.com
-165365coinbase.com
 165980-cb.com
 165yahoo.com
 167523-coinbase.com
@@ -21447,7 +21403,6 @@ robinhood.114501.com
 172384coinbase.com
 172621-binance.com
 172623coinbase.com
-172632-coinspot.com
 172635-coinbase.com
 172849-crypto.com
 172849coinbase.com
@@ -21481,12 +21436,10 @@ robinhood.114501.com
 178372-crypto.com
 178924-coinbase.com
 18047265-coinbase.com
-181679coinbase.com
 1818phantom.com
 182139-binance.com
 18219coinbase.com
 182721-apple.com
-182721-binance.com
 182940-ledger.com
 182941-ledger.com
 183662.com
@@ -21588,8 +21541,11 @@ www.1edger.com
 1inch-swaptokens.com
 1inch-v2-static.com
 1inch-v4.com
+1inchc.com
 1inchcc.com
+1inchcom.com
 1inchdesktopapp.com
+1inchg.com
 1inchhub.com
 1inchswap-tokens.com
 admin.1inchweb.com
@@ -21620,6 +21576,7 @@ betingkahye.1shangkeji.com
 2-trustwallet.com
 20010926.com
 201389crypto.com
+201392-kraken.com
 2026104-coinbase.com
 2026gemini.com
 2026polymarket.com
@@ -21790,7 +21747,6 @@ a212.21chongwu.com
 2519042-apple.com
 2519746-apple.com
 252533-coinbase.com
-252533-google.com
 253133gemini.com
 253819-crypto.com
 2544-google.com
@@ -21805,7 +21761,6 @@ a212.21chongwu.com
 259041-crypto.com
 259903-gemini.com
 26-final.com
-260210coinbase.com
 260491-crypto.com
 260841-crypto.com
 261290coinbase.com
@@ -21853,7 +21808,6 @@ a212.21chongwu.com
 282127-binance.com
 282192-coinbase.com
 282460-ftx.com
-282715-pionex.com
 282721coinbase.com
 282758-gemini.com
 282912coinbase.com
@@ -21966,6 +21920,7 @@ login.2ccloud.com
 315983coinbase.com
 316825-crypto.com
 316880-crypto.com
+31719-coinbase.com
 317449coinbase.com
 3177550-coinbase.com
 317949coinbase.com
@@ -22034,6 +21989,7 @@ coinbase.324765.com
 336721uphold.com
 337271coinbase.com
 337434-crypto.com
+3374920-coinspot.com
 3384502-coinspot.com
 338483-coinspot.com
 3385240-coinspot.com
@@ -22057,7 +22013,6 @@ coinbase.324765.com
 340281-crypto.com
 340353coinbase.com
 340914coinbase.com
-341267coinbase.com
 341731coinbase.com
 3419828-coinbase.com
 342109coinbase.com
@@ -22076,7 +22031,6 @@ coinbase.324765.com
 346817-crypto.com
 347686-gemini.com
 347697-binance.com
-347995coinbase.com
 3481921-coinbase.com
 348283-swyftx.com
 348294-coinspot.com
@@ -22141,7 +22095,6 @@ ethereum2.360app.com
 371974-coinbase.com
 372091-crypto.com
 372121coinbase.com
-372392-trezor.com
 372512-crypto.com
 372612coinbase.com
 372653-crypto.com
@@ -22392,6 +22345,7 @@ trezor.46238a.com
 46354-frozen.com
 463819-crypto.com
 463829-celsius.com
+464434coinbase.com
 464528coinbase.com
 465067-binance.com
 465378-coinbase.com
@@ -22439,6 +22393,7 @@ client.475238-cb.com
 482932-coinbase.com
 482932-coinspot.com
 482942-log-coinbase.com
+4829492-ledger.com
 482992-coinspot.com
 483043-coinjar.com
 483103-cb.com
@@ -22452,6 +22407,7 @@ client.475238-cb.com
 483923-voyager.com
 484-acceweb-auth.com
 484332coinbase.com
+484419-ledger.com
 484743-crypto.com
 48493-case-admin.com
 484934coinbase.com
@@ -22490,7 +22446,6 @@ client.475238-cb.com
 492838gemini.com
 492859coinbase.com
 492944-coinspot.com
-49295-coinspot.com
 493018-crypto.com
 493024-coinbase.com
 493034coinbase.com
@@ -22538,7 +22493,6 @@ client.475238-cb.com
 513639coinbase.com
 513759-crypto.com
 513uh875415.com
-514096-coinbase.com
 514221-apple.com
 514904-cb.com
 516028-crypto.com
@@ -22570,6 +22524,7 @@ client.475238-cb.com
 528346-coinbase.com
 528422google.com
 52885-binance.com
+528943coinspot.com
 529174-crypto.com
 529184-crypto.com
 529194-coinspot.com
@@ -22894,6 +22849,7 @@ metamask-programs.66ghz.com
 672914-crypto.com
 673451coinbase.com
 673549-coinbase.com
+673589coinbase.com
 673804-crypto.com
 673812-binance.com
 673820-crypto.com
@@ -22915,7 +22871,6 @@ coinbase.675128.com
 679341-coinbase.com
 680220-ledger.com
 680235-crypto.com
-681359coinbase.com
 681419-binance.com
 681944-coinbase.com
 681957-crypto.com
@@ -22955,7 +22910,6 @@ coinbase.675128.com
 701884kraken.com
 70190-google.com
 70190trezor.com
-701922coinbase.com
 701990coinbase.com
 702727coinbase.com
 703189-crypto.com
@@ -23164,6 +23118,7 @@ client.758340-cb.com
 782632-cb.com
 782688-crypto.com
 782984-binance.com
+782991coinbase.com
 783145-ftx.com
 783213-binance.com
 783332coinbase.com
@@ -23311,7 +23266,6 @@ wap.81ex02.com
 827415-coinbase.com
 827423-crypto.com
 827491-crypto.com
-827491coinbase.com
 827592coinbase.com
 827659-binance.com
 8282usdt.com
@@ -23436,6 +23390,7 @@ support.847352-coinbase.com
 85326coinbase.com
 853291-coinbase.com
 853753-binance.com
+85411-crypto.com
 854213coinbase.com
 854322-binance.com
 854364-binance.com
@@ -23531,6 +23486,7 @@ ww11.admin.87985-coinbase.com
 882betorder.com
 883019-crypto.com
 883129-coinbase.com
+883190-ledger.com
 8842-ledger.com
 884271-binance.com
 884720coinbase.com
@@ -23615,6 +23571,7 @@ ww38.coinbaseverifier.8x8pnhv.com
 902991coinbase.com
 903451-coinbase.com
 903451-ticket.com
+904313-binance.com
 904623-crypto.com
 904631-crypto.com
 905214-crypto.com
@@ -23745,7 +23702,6 @@ ww38.coinbaseverifier.8x8pnhv.com
 937128-google.com
 937434-crypto.com
 937436coinbase.com
-937492-coinbase.com
 937683coinbase.com
 937853coinbase.com
 938204-crypto.com
@@ -23762,6 +23718,7 @@ ww38.coinbaseverifier.8x8pnhv.com
 938572-crypto.com
 939665-binance.com
 939673coinbase.com
+93okx.com
 940394-binance.com
 941296-apple.com
 941820-crypto.com
@@ -23878,7 +23835,6 @@ ww38.coinbaseverifier.8x8pnhv.com
 983270coinbase.com
 983287-crypto.com
 983344-crypto.com
-983574kraken.com
 983644crypto.com
 983689coinbase.com
 983713-ftx.com
@@ -24062,6 +24018,7 @@ accountsv3-gmail.com
 accountsz-verfy.com
 accountverificatie.com
 accountverify-immediateaction.com
+accountverify-ledger.com
 accountverify-x.com
 collab.accs-land.com
 accsessionsauth.com
@@ -24584,7 +24541,6 @@ amlcheckwallet.com
 amlcryptoguard.com
 amlcrystal.com
 amlexplorer-service.com
-amlgg.com
 amlonline-check.com
 amlprobot.com
 amlripple.com
@@ -25213,7 +25169,6 @@ autho-scrutiny.com
 authoffice356.com
 authorization-gate.com
 authorization-trezor.com
-authorization01-coinbase.com
 authorization1-ledger.com
 authorization10-ledger.com
 authorization16-ledger.com
@@ -25228,7 +25183,6 @@ authorizebase.com
 authorized-ledger.com
 authpanels.com
 authsafeurl.com
-authwallet-coinbase.com
 auto-journals.com
 auto-upgrade-analysis.com
 autoatendlmentobb.com
@@ -25258,8 +25212,8 @@ avennipro.com
 award-zoobit.com
 awgtm.com
 awoirencia.com
+aws-ec2-amazon.com
 aws-gemini.com
-aws-ipv4-google.com
 axbitech.com
 axcapitalfx.com
 axewrapz.com
@@ -25691,13 +25645,11 @@ beast555.com
 beastake.com
 beastnoxe.com
 beastroulette.com
-beastsino.com
 beastxdice.com
 beatpolymarket.com
 beatrisekidaux.com
 beautiful-phantom.com
 beawex.com
-beb20-webwallet.com
 bedofex.com
 claim.bedrerockdao.com
 beefyhelpdesk.com
@@ -25925,11 +25877,6 @@ bingxksm.com
 bingxwns.com
 binkwin.com
 binomofx.com
-bintfcp.com
-bintfdk.com
-bintflw.com
-bintfrx.com
-bintfxm.com
 biocktower.com
 biocleanmonte.com
 biocybernet.com
@@ -26523,7 +26470,6 @@ boostboost-whatsapp.com
 boostbrett.com
 boostforteo-ark.com
 boosts-aero.com
-boosts-dexscreener.com
 bordrsolana.com
 borrrowell.com
 borrwell.com
@@ -26670,6 +26616,7 @@ buexgamb.com
 buff-market.com
 bufrix.com
 build-trustwallet.com
+builtbyprospect.com
 bujereselling.com
 bukewex.com
 bukeys.com
@@ -26732,7 +26679,6 @@ buyer-interest.com
 buyer-offers.com
 buynay.com
 buyp2p-binance.com
-buypsatoken.com
 buytronenergy.com
 buyula.com
 buywhacked.com
@@ -26975,7 +26921,6 @@ case-38645.com
 case-394845-crypto.com
 case-compliance.com
 case-kraken.com
-case-portal-crypto.com
 case-reports-apple.com
 case-review-apple.com
 case-review-binance.com
@@ -27021,7 +26966,6 @@ casesreview-x.com
 casesupports-x.com
 caseupdate-binance.com
 caseupdate-coinbase.com
-casevault-coinbase.com
 casfox.com
 casgex.com
 casgow.com
@@ -27079,6 +27023,7 @@ casinorainbet-ca.com
 casinorainbet-canada.com
 casinorainbet-de.com
 casinorainbet-fr.com
+casinorainbet-france.com
 casinorainbet-gr.com
 casinorainbet-nl.com
 casinorainbet-no.com
@@ -27135,7 +27080,6 @@ i.cbancoswift.com
 cbase-commerce.com
 cbase-digitalverif.com
 cbasefxo.com
-cbkindustries.com
 cboe-akd.com
 download.cbot-site.com
 cbotebbve.com
@@ -27432,6 +27376,7 @@ chiliz-ai.com
 chilizblockchaincampus.com
 chilizstaking.com
 chilizwallet.com
+chilterngifts-gmail.com
 china-dogecoin.com
 china-shopify.com
 chinaseedagency.com
@@ -27451,6 +27396,7 @@ abpv.chongwu79.com
 polymarket.chozne.com
 chpolymarket.com
 coinbase.chriscunninghamonline.com
+christmascoinlab.com
 christopher-coinbase.com
 christopher-crypto.com
 chromcn.com
@@ -27477,6 +27423,7 @@ cibertechologies.com
 ciconxbdueisnsj.com
 ciconxjdnesnek.com
 cifuhao.com
+ciltccount.com
 cinderaya.com
 cintronmgt.com
 ciolax.com
@@ -27556,7 +27503,6 @@ claim-gush-ai.com
 claim-islandsgames.com
 claim-itnow.com
 claim-kai.com
-claim-kaio.com
 claim-kalshi.com
 claim-kintara.com
 claim-laptoptoken.com
@@ -27638,7 +27584,6 @@ claims-collectorcrypt.com
 claims-commonspirit.com
 claims-distributions14.com
 claims-fablesfi.com
-claims-firelight.com
 claims-flarenetwork.com
 claims-flarenetworks.com
 claims-ftx.com
@@ -27721,6 +27666,7 @@ clhdus75d.com
 clhdus76e.com
 clhdus77f.com
 clhdus78g.com
+click-fanzhendong.com
 clickandfixx.com
 clickfix-now.com
 clickzooms.com
@@ -27734,6 +27680,7 @@ clientsecurity-portal.com
 clientverification-online.com
 tradingview.clientversion.com
 climaxsignals.com
+clit-account.com
 clockersquad.com
 clojdflare.com
 clonksol.com
@@ -28048,7 +27995,6 @@ coinbase-192558.com
 coinbase-300212.com
 coinbase-362583.com
 coinbase-438027.com
-coinbase-542328.com
 coinbase-58893.com
 coinbase-628177.com
 coinbase-6373278.com
@@ -28093,12 +28039,10 @@ coinbase-notice.com
 coinbase-ops.com
 coinbase-payments.com
 ww19.coinbase-pportal.com
-coinbase-prevention.com
 coinbase-procedure.com
 coinbase-prodesktop.com
 coinbase-rafekxt.com
 coinbase-receive.com
-coinbase-recive.com
 mail.coinbase-recoveries.com
 coinbase-recovery-us.com
 coinbase-recoveryportal.com
@@ -28117,7 +28061,6 @@ coinbase-ticketaccess.com
 coinbase-ticketcase.com
 coinbase-ticketreview.com
 coinbase-uk.com
-coinbase-vaulting.com
 coinbase-verify.com
 coinbase-verify-us.com
 coinbase-view-session.com
@@ -28632,7 +28575,6 @@ com-av01-esim-gift.com
 com-av04-gift-esim.com
 com-aw01-esim-gift.com
 com-aw04-gift-esim.com
-com-aws-meeting.com
 com-ax01-esim-gift.com
 com-ax04-gift-esim.com
 com-ay01-esim-gift.com
@@ -28801,77 +28743,83 @@ bitrefill.com-gift-cards-aave.com
 com-gift-cards-aave1.com
 com-gift-cards-ada.com
 com-gift-cards-ada1.com
+com-gift-cards-ada2.com
 com-gift-cards-aero.com
-bitreflll.com-gift-cards-aero1.com
+com-gift-cards-aero1.com
 bitrefill.com-gift-cards-algo.com
 com-gift-cards-algo1.com
 com-gift-cards-ankr.com
-bitreflll.com-gift-cards-ankr1.com
+com-gift-cards-ankr1.com
 bitrefill.com-gift-cards-ape.com
 com-gift-cards-ape1.com
 com-gift-cards-apt.com
 com-gift-cards-apt1.com
 com-gift-cards-ar.com
-bitreflll.com-gift-cards-ar1.com
+com-gift-cards-ar1.com
 com-gift-cards-arb.com
 com-gift-cards-arb1.com
 com-gift-cards-atom.com
 com-gift-cards-atom1.com
 com-gift-cards-avax.com
 com-gift-cards-avax1.com
+bitreflll.com-gift-cards-avax2.com
 com-gift-cards-axs1.com
 com-gift-cards-bat.com
 com-gift-cards-bat1.com
 com-gift-cards-bch.com
 com-gift-cards-bch1.com
+bitreflll.com-gift-cards-bch2.com
 com-gift-cards-bnb.com
 com-gift-cards-bnb1.com
-bitreflll.com-gift-cards-bnb2.com
+com-gift-cards-bnb2.com
 com-gift-cards-bonk.com
 bitreflll.com-gift-cards-bonk1.com
 com-gift-cards-btc.com
 com-gift-cards-btc1.com
-bitreflll.com-gift-cards-btc2.com
+com-gift-cards-btc2.com
 com-gift-cards-busd.com
-bitreflll.com-gift-cards-busd1.com
+com-gift-cards-busd1.com
 bitrefill.com-gift-cards-cake.com
 com-gift-cards-cake1.com
 com-gift-cards-celo.com
-bitreflll.com-gift-cards-celo1.com
+com-gift-cards-celo1.com
 bitrefill.com-gift-cards-chz.com
 com-gift-cards-chz1.com
 com-gift-cards-comp.com
 com-gift-cards-comp1.com
 com-gift-cards-cro.com
-bitreflll.com-gift-cards-cro1.com
+com-gift-cards-cro1.com
 com-gift-cards-crv.com
-bitreflll.com-gift-cards-crv1.com
+com-gift-cards-crv1.com
 com-gift-cards-dai.com
 com-gift-cards-dai1.com
 bitrefill.com-gift-cards-dash.com
 com-gift-cards-dash1.com
 com-gift-cards-doge.com
 com-gift-cards-doge1.com
+bitreflll.com-gift-cards-doge2.com
 com-gift-cards-dot.com
 com-gift-cards-dot1.com
+bitreflll.com-gift-cards-dot2.com
 bitrefill.com-gift-cards-egld.com
 com-gift-cards-egld1.com
 com-gift-cards-ena.com
-bitreflll.com-gift-cards-ena1.com
+com-gift-cards-ena1.com
 bitrefill.com-gift-cards-enj.com
 com-gift-cards-enj1.com
 bitrefill.com-gift-cards-eos.com
 com-gift-cards-eos1.com
 com-gift-cards-eth.com
 com-gift-cards-eth1.com
-bitreflll.com-gift-cards-eth2.com
+com-gift-cards-eth2.com
 com-gift-cards-fdusd.com
 com-gift-cards-fdusd1.com
 com-gift-cards-fet.com
-bitreflll.com-gift-cards-fet1.com
+com-gift-cards-fet1.com
 com-gift-cards-fil.com
 com-gift-cards-fil1.com
 com-gift-cards-floki.com
+com-gift-cards-floki1.com
 bitrefill.com-gift-cards-flow.com
 bitreflll.com-gift-cards-flow1.com
 com-gift-cards-ftm.com
@@ -28879,10 +28827,11 @@ com-gift-cards-ftm1.com
 bitrefill.com-gift-cards-gala.com
 com-gift-cards-gala1.com
 com-gift-cards-grt.com
-bitreflll.com-gift-cards-grt1.com
+com-gift-cards-grt1.com
 bitrefill.com-gift-cards-hbar.com
 com-gift-cards-hbar1.com
 com-gift-cards-hype.com
+com-gift-cards-hype1.com
 bitrefill.com-gift-cards-icp.com
 com-gift-cards-icp1.com
 bitrefill.com-gift-cards-imx.com
@@ -28890,9 +28839,9 @@ com-gift-cards-imx1.com
 bitrefill.com-gift-cards-inj.com
 com-gift-cards-inj1.com
 com-gift-cards-jup.com
-bitreflll.com-gift-cards-jup1.com
+com-gift-cards-jup1.com
 com-gift-cards-kas.com
-bitreflll.com-gift-cards-kas1.com
+com-gift-cards-kas1.com
 bitrefill.com-gift-cards-kava.com
 com-gift-cards-kava1.com
 com-gift-cards-knc.com
@@ -28900,13 +28849,15 @@ com-gift-cards-knc1.com
 bitrefill.com-gift-cards-ldo.com
 com-gift-cards-ldo1.com
 com-gift-cards-leo.com
-bitreflll.com-gift-cards-leo1.com
+com-gift-cards-leo1.com
 com-gift-cards-link.com
 com-gift-cards-link1.com
+bitreflll.com-gift-cards-link2.com
 com-gift-cards-lrc.com
 com-gift-cards-lrc1.com
 com-gift-cards-ltc.com
 com-gift-cards-ltc1.com
+bitreflll.com-gift-cards-ltc2.com
 bitrefill.com-gift-cards-mana.com
 com-gift-cards-mana1.com
 com-gift-cards-mask.com
@@ -28920,14 +28871,15 @@ com-gift-cards-mkr1.com
 com-gift-cards-near.com
 com-gift-cards-near1.com
 com-gift-cards-okb.com
-bitreflll.com-gift-cards-okb1.com
+com-gift-cards-okb1.com
 com-gift-cards-ondo.com
-bitreflll.com-gift-cards-ondo1.com
+com-gift-cards-ondo1.com
 com-gift-cards-ont.com
 com-gift-cards-ont1.com
 com-gift-cards-op.com
 com-gift-cards-op1.com
 com-gift-cards-pendle.com
+com-gift-cards-pendle1.com
 com-gift-cards-pepe.com
 com-gift-cards-pepe1.com
 com-gift-cards-pol.com
@@ -28939,7 +28891,7 @@ com-gift-cards-qnt1.com
 com-gift-cards-qtum.com
 com-gift-cards-qtum1.com
 com-gift-cards-render.com
-bitreflll.com-gift-cards-render1.com
+com-gift-cards-render1.com
 bitrefill.com-gift-cards-rune.com
 com-gift-cards-rune1.com
 bitrefill.com-gift-cards-sand.com
@@ -28948,15 +28900,16 @@ com-gift-cards-sei.com
 com-gift-cards-sei1.com
 com-gift-cards-shib.com
 com-gift-cards-shib1.com
+bitreflll.com-gift-cards-shib2.com
 com-gift-cards-snx.com
 com-gift-cards-snx1.com
 com-gift-cards-sol.com
 com-gift-cards-sol1.com
-bitreflll.com-gift-cards-sol2.com
+com-gift-cards-sol2.com
 com-gift-cards-steth.com
-bitreflll.com-gift-cards-steth1.com
+com-gift-cards-steth1.com
 com-gift-cards-strk.com
-bitreflll.com-gift-cards-strk1.com
+com-gift-cards-strk1.com
 bitrefill.com-gift-cards-stx.com
 com-gift-cards-stx1.com
 com-gift-cards-sui.com
@@ -28964,40 +28917,44 @@ com-gift-cards-sui1.com
 com-gift-cards-sushi.com
 com-gift-cards-sushi1.com
 com-gift-cards-tao.com
-bitreflll.com-gift-cards-tao1.com
+com-gift-cards-tao1.com
 com-gift-cards-tia.com
+com-gift-cards-tia1.com
 com-gift-cards-ton.com
 com-gift-cards-ton1.com
+bitreflll.com-gift-cards-ton2.com
 com-gift-cards-trx.com
 com-gift-cards-trx1.com
+com-gift-cards-trx2.com
 com-gift-cards-tusd.com
 com-gift-cards-tusd1.com
 bitrefill.com-gift-cards-uni.com
 com-gift-cards-uni1.com
 com-gift-cards-usdc.com
 com-gift-cards-usdc1.com
-bitreflll.com-gift-cards-usdc2.com
+com-gift-cards-usdc2.com
 com-gift-cards-usde.com
 com-gift-cards-usde1.com
 com-gift-cards-usdt.com
 com-gift-cards-usdt1.com
-bitreflll.com-gift-cards-usdt2.com
+com-gift-cards-usdt2.com
 bitrefill.com-gift-cards-vet.com
 com-gift-cards-vet1.com
 com-gift-cards-wbtc.com
-bitreflll.com-gift-cards-wbtc1.com
+com-gift-cards-wbtc1.com
 com-gift-cards-weth.com
 com-gift-cards-weth1.com
 bitrefill.com-gift-cards-wif.com
 com-gift-cards-wif1.com
 com-gift-cards-wld.com
-bitreflll.com-gift-cards-wld1.com
+com-gift-cards-wld1.com
 com-gift-cards-xlm.com
 com-gift-cards-xlm1.com
 bitrefill.com-gift-cards-xmr.com
 com-gift-cards-xmr1.com
 com-gift-cards-xrp.com
 com-gift-cards-xrp1.com
+com-gift-cards-xrp2.com
 bitrefill.com-gift-cards-xtz.com
 com-gift-cards-xtz1.com
 bitrefill.com-gift-cards-zec.com
@@ -29240,6 +29197,7 @@ com-polybet-q129.com
 com-polybet-q13.com
 com-polybet-q130.com
 com-polybet-q131.com
+com-polybet-q132.com
 com-polybet-q14.com
 com-polybet-q15.com
 com-polybet-q16.com
@@ -29341,6 +29299,7 @@ com-reserve-id173.com
 com-reserve-id853.com
 com-restrictedlogin.com
 com-s01-esim-gift.com
+com-s01-evm-aml.com
 com-s04-gift-esim.com
 com-search-q-bitrefill-oq-bi-gslcrp-egzjahjvbwuq.com
 bitrefill.com-search-q-bitrefill-oq-bi-gslcrp-egzjahjvbwuqbggbeeuyozigca.com
@@ -30104,6 +30063,8 @@ cxmfmarkets.com
 cxzafqeeq.com
 cxzfasfq.com
 cyamike.com
+cybercrimes-investigations.com
+cybercrimes-notice.com
 cyberleek.com
 cybertrace-ledger.com
 cycle-flt.com
@@ -30527,6 +30488,7 @@ worldlibertyfinanceal.pages.devledger-api.com
 devon-coinbase.com
 gcpa2.devopsarcana.com
 japvf.devopsarcana.com
+fakeexodus-net-xgdj.staging.devoster.com
 devpiler.com
 coinbase-trader.devraa.com
 devs-flaremainnet.com
@@ -30817,7 +30779,6 @@ docsend-e-signature.com
 docshare-doc.com
 docsupdatesoffice.com
 document-cm.com
-document-id971534.com
 document-share-secure.com
 documentacces.com
 documentation-google.com
@@ -30908,7 +30869,6 @@ dramabets.com
 dramaxio.com
 dramayatv.com
 drapperrecoveryfirm.com
-drb-distribution.com
 dread-ledger.com
 dreadwin.com
 baseapp.dreamedservices.com
@@ -31025,6 +30985,8 @@ early-bnkr.com
 early-bnkr-dashboard.com
 early-jeffcoin.com
 early-xprl.com
+earlyaccess-ledger.com
+earlybullx.com
 earn-concrete.com
 earn-everstake.com
 earn-jeffcoin.com
@@ -31508,6 +31470,7 @@ ethfond.com
 ethgasprotocols.com
 ethguanfangweiyilianjie.com
 ethog.com
+ethpinball.com
 ethscn.com
 ethtake.com
 ethtaptap.com
@@ -32035,8 +31998,6 @@ finance-ambient.com
 finance-connection.com
 0jd6i.finance-firelight.com
 finance-frax.com
-finance-home-v3-wallet.com
-finance-home-wallet-v2.com
 finance-kamino.com
 finance-katana.com
 finance-keeta.com
@@ -32175,6 +32136,7 @@ firelightfiapp.com
 firelightfidistributions.com
 firelightfihub.com
 firelightfinance-app.com
+firelightfinance-dapp.com
 firelightfinance-launchpad.com
 firelightfinance-mainnet.com
 firelightfinance-phase2.com
@@ -32216,6 +32178,7 @@ fish44.com
 fiveapis.com
 fiverrsparkdynamics.com
 fiwivuni.com
+fix-coinsquare.com
 fix-float.com
 fixbet8080.com
 fixdappscam.com
@@ -32258,7 +32221,6 @@ flarefirelight.com
 flarefly-dapp.com
 flarefoundation-vote.com
 flarefoundation-votes.com
-flarefoundations.com
 flarefrogproject.com
 flaregovernances.com
 flarehubfxrp.com
@@ -32289,7 +32251,6 @@ flaretopnetworks.com
 flareviewonline.com
 flarevote.com
 flarewallets.com
-flarexrpfi.com
 flashethereum.com
 flashusdtapps.com
 flashusdtservices.com
@@ -32518,7 +32479,6 @@ fun-ember.com
 polymarket.fun-predict.com
 fund-allocation.com
 fund-xrpl.com
-ww16.funding-coinbase.com
 fundmyprop.com
 fundsinvltd.com
 fundsprynt.com
@@ -32856,14 +32816,12 @@ genesis-apyx.com
 tesla.genesis-collectible.com
 genesis-desk.com
 genesis-dopplerfinance.com
-genesis-dreamcash.com
 genesis-firelight.com
 genesis-flarenetwork.com
 genesis-flt.com
 genesis-galxe.com
 genesis-kinetiq.com
 genesis-robinhood.com
-genesis-saturn.com
 genesis-solsticefinance.com
 genesis-standx.com
 genesis-umbra.com
@@ -32919,7 +32877,6 @@ get-tea.com
 get-tollylabs.com
 get-trezor.com
 get-trustcards.com
-get-worldid.com
 get-xrpl.com
 get-xrplfoundation.com
 get-xverse.com
@@ -32972,7 +32929,6 @@ ggbet-game.com
 ggoldexchange.com
 gguarda.com
 coinbase.ghe.com
-trustwallet.ghe.com
 ghostgamb.com
 giavanghangngay.com
 gib34400-gmail.com
@@ -33018,6 +32974,7 @@ scvfj.globaleb5.com
 wildcard.globaleb5.com
 globalecostore.com
 globaletorotrade.com
+globalexpresship.com
 globalflipstrade.com
 globalhashkeys.com
 globalhashskey.com
@@ -33240,7 +33197,6 @@ kraken-login-us.godaddysites.com
 krakenflogin.godaddysites.com
 krakenloginoe.godaddysites.com
 krakienlogiz.godaddysites.com
-krakiusa-logi.godaddysites.com
 krakonlaoog.godaddysites.com
 krakyenloghi.godaddysites.com
 kranamlonm.godaddysites.com
@@ -33258,7 +33214,6 @@ loggin-metmaskl.godaddysites.com
 logi-mettamask-usa-in.godaddysites.com
 logikrakeaon.godaddysites.com
 login_metamask_acc.godaddysites.com
-loginu_uphioldx_us.godaddysites.com
 logmetimask90.godaddysites.com
 logx-inmetamsk.godaddysites.com
 matasmk_log.godaddysites.com
@@ -33431,12 +33386,10 @@ trezoroistart.godaddysites.com
 trezr-saf-loggin.godaddysites.com
 trezriostart.godaddysites.com
 unisvap.godaddysites.com
-upholld-xlog.godaddysites.com
 us-metamsika-loggi.godaddysites.com
 us-phantomwallet.godaddysites.com
 us_metamsika_-us.godaddysites.com
 us_mettaamasck_loggjin.godaddysites.com
-us_uphiold_loyin.godaddysites.com
 usa-cuiinbsepro.godaddysites.com
 usa-metaamassk-loggin.godaddysites.com
 usa_metamsika-logjin.godaddysites.com
@@ -33515,7 +33468,6 @@ google-join-meetnow.com
 google-lock.com
 google-meet-app.com
 google-meetlive.com
-google-static-1a1a4b54e838aa62859eaaf9d2b0b199.com
 google-verifynow.com
 google34589.com
 googleauditing.com
@@ -34325,12 +34277,6 @@ traderjeoxyz.hpage.com
 tronscan.hpage.com
 hpedbit.com
 hpliquid.com
-hqi18.com
-hqi19.com
-hqi22.com
-hqi23.com
-hqi38.com
-hqiex.com
 hrgft.com
 hropgamb.com
 hrugamb.com
@@ -34473,7 +34419,6 @@ hurowin.com
 crono.hurricaneresources.com
 kicaw.hurricaneresources.com
 hutewin.com
-hutsgamb.com
 huwux.com
 hvacrepairoakcliff.com
 hverifv-1.com
@@ -34654,7 +34599,6 @@ id86195.com
 id8965.com
 id92931.com
 id9834-mailjet-support.com
-idcase-coinbase.com
 idclient-claimsportal-celsiusnetwork.com
 idclient-support-twilio.com
 idcredqcgovmemo0402.com
@@ -34673,6 +34617,7 @@ ifcmctp-dapp.com
 quicknode.ifecn.com
 quicknode.ifegs.com
 ifscc2019.com
+ifserve.com
 ifxliteglobal.com
 igloo-enroll.com
 ignitioncasi.com
@@ -34817,9 +34762,6 @@ infringementdesk-x.com
 infuralabs.com
 ingram-google.com
 ingress-trustwallet.com
-kcgbhciutxtoqdxjcuabfxndmnkvgruk.inhandzone.com
-pjutqawydhbongjzpmhbdqjmndtjonbm.inhandzone.com
-voffxovolrdnizlwrnmfeblnakomixpk.inhandzone.com
 initia-cess.com
 inj-delegate.com
 inj-epoch.com
@@ -34853,6 +34795,7 @@ insstaswap.com
 instaaswap.com
 instaawap.com
 instagram-verify.com
+instagranlive.com
 installation-demo.com
 instant-coinbase.com
 instant-whatsapp.com
@@ -34892,6 +34835,7 @@ integritycontent-x.com
 integritynotice-x.com
 integrityzoomroom.com
 intent-lint-staging.com
+inter-investigation.com
 interac-cra.com
 interapexpips.com
 phantom.interbato.com
@@ -34954,7 +34898,6 @@ io-access-app.com
 io-backup.com
 io-bit.com
 io-callisto.com
-io-cargo.com
 io-changecrypto.com
 io-checkportfolio.com
 io-connect-defi.com
@@ -35183,6 +35126,7 @@ ivoci.com
 ivorygoldexperience.com
 ivreamontal.com
 iwsutdvb.com
+ix-binance.com
 jabawokers.com
 jack-coinbase.com
 jackcarlsoncuts.com
@@ -35314,8 +35258,6 @@ join-request-gmeet.com
 join-team-meet.com
 join-variational.com
 join-wfli.com
-join-worldid.com
-join-worldorb.com
 join-xrpl.com
 join-zoom-live.com
 joincoinzoom.com
@@ -35392,6 +35334,7 @@ jubileemonterrey.com
 judthai.com
 jugadonn.com
 jugando-online.com
+rahayu.juhaole.com
 juiceforlucy.com
 jujikuli.com
 julijafans.com
@@ -35454,6 +35397,7 @@ jxczgkj.com
 mutichain-user-wallet-interface-v3.jxhenan.com
 jysjysjpp.com
 k-litecodec.com
+k1inch.com
 k720529kraken.com
 ka08klm.com
 kabrevik.com
@@ -35517,7 +35461,6 @@ karkenqxu.com
 karkenvym.com
 karkiapps.com
 karma-exchanger.com
-test2.karpatkey.com
 karuwex.com
 karyso.com
 kashiren.com
@@ -35720,8 +35663,6 @@ kowau.com
 2.trustwallet.koywe.com
 kozawin.com
 kp1110.com
-kpkgg6.com
-kpkvisit.com
 kr-aken.com
 krabtc.com
 kracryptos.com
@@ -35939,6 +35880,7 @@ lasvegasweddingreception.com
 lasvsi.com
 latch-wallet.com
 latchpay-apex.com
+latchpay-atlas.com
 latchpay-bind.com
 latchpay-core.com
 latchpay-flow.com
@@ -36040,6 +35982,7 @@ ledger-love.com
 ledger-moon.com
 ledger-nano.com
 ledger-nano-guide.com
+ledger-portal-access.com
 ledger-recovery-secure.com
 ledger-recoverysecure.com
 ledger-removal.com
@@ -36332,6 +36275,7 @@ log-home-service-auth-portal.com
 log-in-poloniex.com
 log-into-online-portal.com
 log-verif.com
+loggin-coinbase.com
 logic-spend.com
 logicmen.com
 logicminers.com
@@ -36493,6 +36437,7 @@ lunacreatmeme.com
 lunacreatsol.com
 lunadegen.com
 lunafomo.com
+lunagets.com
 lunai-deployer.com
 lunai-launch.com
 lunai-node.com
@@ -36523,6 +36468,7 @@ lunofutures33.com
 lunomys.com
 lunopex.com
 lunova-deployer.com
+lunova-launch.com
 lupad-defi.com
 lurexc.com
 lurowin.com
@@ -36587,7 +36533,6 @@ maibex.com
 mail-figure.com
 mail-huobi.com
 mail-logins.com
-admin.mail-solana.com
 mail-swissborg.com
 mail22101-ripple.com
 mail27993-ripple.com
@@ -36623,6 +36568,7 @@ mails-metamask.com
 mailserver-00026.com
 mailserver-00074.com
 mailserver-00081.com
+mailserver-00095.com
 mailserver91-google.com
 main-reward.com
 main-superintg.com
@@ -36655,6 +36601,7 @@ makeruppro.com
 makiwex.com
 malaysiakkslot.com
 mallobet.com
+manage-bitbox.com
 manage-koinly.com
 manage-tangem.com
 manage-wallets-coinbase.com
@@ -36698,7 +36645,6 @@ marinadeliquids.com
 mariolueddemanntrade.com
 mark-coinbase.com
 market-elite.com
-market-offer.com
 market-room.com
 marketeage.com
 marketinglistandvote.com
@@ -36867,7 +36813,6 @@ meet-us-04.com
 meet-us-at-lakeleand.com
 meet05.com
 meet1753465628661-4245-webex.com
-meet3twarrioracademy.com
 meetaccesshq.com
 meetappliedintelligencecap.com
 meetawin.com
@@ -37158,7 +37103,6 @@ mexwqeqwe.com
 meyawin.com
 mezo-org.com
 mfa-options.com
-trustwallet.mfa-session.com
 mfawke.com
 mfimedicalinc.com
 mgbx-logins.com
@@ -37485,7 +37429,6 @@ moonit-dex.com
 moonlander-dex.com
 moono-protocol.com
 moonpay-alert.com
-moonpay-clarity-update.com
 moonpay-security.com
 moonpay-shop.com
 moonpay-us.com
@@ -37650,7 +37593,6 @@ my-boss96.com
 my-centercard.com
 my-codere.com
 my-curvefinance.com
-my-dapp-center.com
 my-defillama.com
 my-dextools.com
 my-evm-token.com
@@ -37750,7 +37692,6 @@ acrossprotocol.mystrikingly.com
 app----bitbuy-----ca---cdn.mystrikingly.com
 approbinhoodlogin.mystrikingly.com
 azure-coinsmrt-eng.mystrikingly.com
-candid-wolf-qfjkpk.mystrikingly.com
 coim-base-pro-log.mystrikingly.com
 coinbasebitcoin.mystrikingly.com
 coinbaseprologg2.mystrikingly.com
@@ -37908,6 +37849,7 @@ nesvex.com
 net-binance.com
 net-hook.com
 net-htx.com
+net-kraken.com
 net-page.com
 net07websecure.com
 netamask.com
@@ -38794,7 +38736,6 @@ org-clarity.com
 org-download.com
 org-fast-chain-v4.com
 org-ment.com
-org-updatesendgrid.com
 org-vaults.com
 orginfi.com
 orionelectricllc.com
@@ -38820,6 +38761,7 @@ oslplus.com
 osman-coinbase.com
 osmosis-foundation.com
 osmosisairtm.com
+oss-google.com
 osterdex.com
 figure.ostregister.com
 phantomwallet.osushiman.com
@@ -38860,6 +38802,7 @@ ozzythecorgi.com
 p2-kinetiq.com
 p7482-cb.com
 pa777.com
+pabrikrumputsoccer.com
 pacifica-dex.com
 pacifica-exchange.com
 rainbet.pacificariptide.com
@@ -38891,6 +38834,7 @@ paidpost-x.com
 paidreview-x.com
 paidsolana.com
 pair-latchpay.com
+pairdevice-ledger.com
 palidex1.com
 polymarketpredictionai.com.palmpayservices.com
 palonexa.com
@@ -39636,7 +39580,6 @@ ponsitoken.com
 robinhood.ponslaunchpad.com
 ponszfamily.com
 ponzobet.com
-pool-firelights.com
 pool-keeta.com
 pool-netnetcapital.com
 pool-quantnetwork.com
@@ -39966,7 +39909,6 @@ proposal-listadao.com
 proposal-loanmeme.com
 proposal-maplefinance.com
 proposal-metronome.com
-proposal-netrun.com
 proposal-ondofinance.com
 proposal-onyx.com
 proposal-orbio.com
@@ -40068,6 +40010,7 @@ pump-start.com
 pumpfun-airdrop.com
 pumpfun-alert.com
 pumpfun-createcoin.com
+pumpfun-live.com
 pumpfun-meme.com
 pumpfun-pump-fun.com
 pumpfun-wallet.com
@@ -40266,7 +40209,6 @@ rabby-v3.com
 rabby-wal.com
 rabby-wallet-chrome.com
 rabby-wallet-eu.com
-rabby-wallets.com
 rabbyadvisorytaxfile.com
 rabbychecker.com
 rabbyecosystem.com
@@ -40842,6 +40784,7 @@ rainbetpro.com
 rainbetpromocode.com
 rainbetpromotions.com
 rainbetq.com
+rainbetquebec.com
 rainbetr.com
 rainbetreferralcode.com
 rainbetreview.com
@@ -40863,6 +40806,7 @@ rainbets-nl.com
 rainbets-nz.com
 rainbetsafeorscam.com
 rainbetsapp.com
+rainbetsaskatchewan.com
 rainbetsau.com
 rainbetsaustralia.com
 rainbetscasinoaus.com
@@ -41298,6 +41242,7 @@ requestsdmca-x.com
 requirement-ledger.com
 requirements-ledger.com
 rerixa.com
+rescue-ledger.com
 researchregenix.com
 resellocircle.com
 resend-x.com
@@ -41342,7 +41287,6 @@ restrictions-coinbase.com
 restrictions-x.com
 restructuring-ra-block-fi-kroll.com
 retainintelligence.com
-retge.com
 retransfer.com
 retrieve-ledger.com
 retrobet.com
@@ -42111,6 +42055,7 @@ secondcontract-dapp.com
 secondfidesktop.com
 secret-coinbase.com
 secu-polymarket.com
+secuirtycenter-ledger.com
 secure--k4946.com
 secure-534945.com
 secure-account-notice.com
@@ -42235,6 +42180,7 @@ security-team-coinbase.com
 security-validation.com
 security85ms.com
 securitycase-x.com
+securitycenter-ledger.com
 securitycenter-x.com
 securitycheck-coinbase.com
 securitycheck-trezor.com
@@ -42407,8 +42353,6 @@ signal-spend.com
 signal-wire.com
 signalcontent-x.com
 signallx.com
-signalx-airdrop.com
-signalx-claim.com
 signature-ledger.com
 signdocsign.com
 signed-google.com
@@ -42596,6 +42540,7 @@ snapshots-ponsfamily.com
 snaptubego.com
 sneakerschromehearts.com
 sniglrepoint-ubsark.com
+snipe0x.com
 sniperdexbot.com
 sniperfun.com
 snipewin.com
@@ -42902,7 +42847,6 @@ spotifyymod.com
 spotiumapp.com
 sppro168.com
 spree-usa.com
-springs-virtuals.com
 sprotzino-us.com
 sproutinvualt.com
 sprtotect.com
@@ -42993,6 +42937,7 @@ stakerow.com
 stakes-australia.com
 stakewise-stake.com
 stakewisecasino.com
+staking-coinmena.com
 staking-firelight.com
 staking-hype.com
 staking-kntq.com
@@ -43279,7 +43224,6 @@ sugegamb.com
 sui-airdrops.com
 sui-sui-token.com
 sui36.com
-suidrops.com
 suigrab.com
 suiover.com
 suiregulation.com
@@ -43298,7 +43242,6 @@ suivi-de-votre-assistance-client.com
 suivirelai-mdlay.com
 suiwalletapp.com
 sujatha-coinbase.com
-sujlend.com
 sultantoto-promo.com
 sultantoto-terbaik.com
 sultantoto-vip.com
@@ -43372,7 +43315,6 @@ wallet.supportcoinbase.com
 ww5.supportcoinbase.com
 supportdesk-coinbase.com
 supportdesk-gmail.com
-supportdeskticket.com
 supportdetails-coinjar.com
 supportdmca-x.com
 supportfiles-x.com
@@ -43496,6 +43438,7 @@ syncappfinance.com
 synch-trustwallet.com
 synchro-ledger.com
 synchronisation-ledger.com
+synchronize-tangem.com
 syncid-coinbase.com
 syncid-kraken.com
 syncledgerwallet.com
@@ -43642,7 +43585,6 @@ tea-portal.com
 tea-protocol.com
 tea-protocols.com
 tea-snapshot.com
-tea-voting.com
 teacex.com
 link-matamask.teachable.com
 support-metamask-wallet.teachable.com
@@ -43859,10 +43801,6 @@ tezorvault.com
 tezosbox.com
 tezowin.com
 tfh-operator.com
-tfh-operators.com
-tfh-orb.com
-tfh-world.com
-tfh-worldcoin.com
 tfh-worldid.com
 tfhorb-operator.com
 tg17rm.com
@@ -43880,7 +43818,6 @@ tge-polymarket.com
 tge-prjx.com
 tge-rabby.com
 tge-rabbywallet.com
-tge-re.com
 tge-trade.com
 tge-tronlink.com
 tge-variational.com
@@ -44053,7 +43990,6 @@ tickets-ledger.com
 tickets-microsoft.com
 tickets-page.com
 trustwallet.tickets-pages.com
-ticketsystem-coinbase.com
 ticketupdate-x.com
 ticketupdates-x.com
 tidua-coinbase.com
@@ -44990,12 +44926,12 @@ trxet.com
 trxfees.com
 trxqrcodegenerator.com
 trxrocket.com
-trxue.com
 try-daas.com
 try-ledger.com
 wildcard.try-phantom.com
 try-whatsapp.com
 trybarberu.com
+trychoklit.com
 actually-during-bbs-minimize.trycloudflare.com
 columnists-satin-same-enquiries.trycloudflare.com
 goat-rolls-therapist-silver.trycloudflare.com
@@ -45004,15 +44940,17 @@ trydaas.com
 trydieleadboomgruppe.com
 tryest-link.com
 tryflubless.com
+tryfudj.com
 tryjas.com
 trykktjen.com
+trykrumbli.com
 trymeeting-scheduled.com
 trynixo.com
 tryslashfi.com
 account.trythebase.com
+trytoffi.com
 trytrezr.com
 trz-apps.com
-ts-serveis.com
 tsignalac.com
 tsnav.com
 ttkxbf.com
@@ -45204,6 +45142,7 @@ uk-exodus.com
 uk-rainbet.com
 uk-teams-invitation.com
 uk-teams-invite.com
+aerodrome.uk.com
 bcgamee.uk.com
 casino-rainbet.uk.com
 casinorainbet.uk.com
@@ -45277,6 +45216,7 @@ union-post.com
 union82.com
 unipints.com
 unique-finance.com
+uniquebroker-media.com
 unirockgestion.com
 unisatcrypto.com
 unisatwallet.com
@@ -45322,7 +45262,6 @@ uniswap-swa.com
 uniswap-test-m0dal.com
 uniswapbi.com
 uniswapchain.com
-dapp.uniswapdexes.com
 uniswapgo.com
 uniswaping.com
 dapp.uniswapll.com
@@ -45505,7 +45444,6 @@ discoverca.us.com
 ex0dus.us.com
 exodus-wallet.us.com
 fifth-third.us.com
-flare.us.com
 frax.us.com
 fusebox-appelavon.us.com
 fusebox-elavionportal.us.com
@@ -45542,7 +45480,6 @@ rainbetcasino.us.com
 rbfcu.us.com
 tickets.rodeo.us.com
 security-coinbase.us.com
-sparkdex.us.com
 suncoast.us.com
 tangem.us.com
 teamicrosft.us.com
@@ -45582,6 +45519,7 @@ web04.us.com
 web05.us.com
 web06.us.com
 web06n.us.com
+web06z.us.com
 www1bmoharris.us.com
 xtb.us.com
 us0-kalshi.com
@@ -46166,6 +46104,7 @@ verify-trustwallet.com
 verify-trustweb3.com
 verify-wallet-coinbase.com
 verify632715.com
+verifyaccount-ledger.com
 verifyaml-bot.com
 verifycase-apple.com
 verifychaincoinbase.com
@@ -46366,7 +46305,6 @@ vote-ethenafi.com
 vote-euler.com
 vote-event-ondo.com
 vote-firelightfi.com
-vote-firelightfinances.com
 vote-firelightfoundation.com
 vote-flarefoundation.com
 vote-flarefoundations.com
@@ -46488,7 +46426,6 @@ voting-flarefoundations.com
 voting-hyperlend.com
 voting-kamino.com
 voting-maple.com
-voting-monad.com
 voting-ondofinance.com
 voting-ondoperps.com
 voting-papertrade.com
@@ -46640,30 +46577,11 @@ wallet2qr.com
 walletadapter-cdn-cloud.com
 walletbridgeapp.com
 walletc0re.com
-walletcconnect.com
-walletcinnect.com
-walletcnnect.com
-walletcobnect.com
-walletcomnect.com
-walletconbect.com
 walletconmect.com
-walletconnct.com
-walletconnecct.com
-walletconnecr.com
 walletconnect---webapp.com
 walletconnect-verify.com
 walletconnectdapps.com
 walletconnectgate.com
-walletconnecy.com
-walletconneect.com
-walletconnetc.com
-walletconnevt.com
-walletconnext.com
-walletconnnect.com
-walletconnrct.com
-walletconnwct.com
-walletcoonnect.com
-walletcpnnect.com
 walletdisconnect-coinbase.com
 walletdisconnect-gemini.com
 walletelectrum.com
@@ -46826,6 +46744,7 @@ web01us.com
 web02teams.com
 web03eu.com
 web03us.com
+web04teams.com
 web05room.com
 web06meet.com
 web07eu.com
@@ -46920,7 +46839,6 @@ gsn9id0w.web3trustwallet.com
 meenc4r1.web3trustwallet.com
 q1mzynb9.web3trustwallet.com
 ze8s0uzc.web3trustwallet.com
-web3twarrioracademy.com
 web3unchained.com
 web3validation.com
 web3vaultconnect.com
@@ -47141,6 +47059,7 @@ wirexdapp.com
 wirexdigitalwallet.com
 wirexlimited.com
 wirexnode.com
+wirextd.com
 wisdompahome.com
 wisdompchome.com
 wisebeautyaesthetics.com
@@ -47477,7 +47396,6 @@ apps-metamask-cdn.wixstudio.com
 apps-metamask-hub.wixstudio.com
 apps-metamask-hubs.wixstudio.com
 apps-metamask-us.wixstudio.com
-apps-metamaskapp.wixstudio.com
 apps-metamaskext.wixstudio.com
 apps-metamaskhelp-io.wixstudio.com
 apps-metamaskiocdn.wixstudio.com
@@ -49503,7 +49421,6 @@ my-krken.wixstudio.com
 my-krkenn.wixstudio.com
 my-laciocdn.wixstudio.com
 my-ladgercdn.wixstudio.com
-my-metamaskapp.wixstudio.com
 my-netcoiinsapp.wixstudio.com
 my-netscoinsapp.wixstudio.com
 my-newrabbyy-io.wixstudio.com
@@ -50921,6 +50838,7 @@ woostevv-hk.com
 wordllibertyfinancial.com
 appenkrypt.wordpress.com
 caoinsmartlogin.wordpress.com
+chainlinklogiin.wordpress.com
 chainlinklugiin.wordpress.com
 coensmartlogyen.wordpress.com
 coensqrlogi.wordpress.com
@@ -51008,6 +50926,7 @@ worid-register.com
 woridilbertyfinanclai.com
 woridlibertyfinance.com
 work-stake.com
+workforce-coinbase.com
 workforce-google.com
 workmojito.com
 worknomadnet.com
@@ -51016,16 +50935,12 @@ workspace-activitylogskraken.com
 workspace-docs.com
 workspacegooglemeet.com
 workwithkraken.com
-world-operator.com
-world-operators.com
 worldable.com
 trustwallet.worldbankio.com
 worldcoin-operator.com
 worldcoingrants.com
 worldcup-rewards.com
 worldcup16teams.com
-worldid-operator.com
-worldid-operators.com
 worldilbertyfinance.com
 worldilbertyfinanclal.com
 worldlbertyfinancial.com
@@ -51070,7 +50985,6 @@ m.worldlibertyoffinancial.com
 worldliberyfinanciali.com
 worldlibrtyfinance.com
 worldoflibertyfinance.com
-worldorb-operators.com
 worldrealxyx.com
 worldslibartyfinance.com
 worldsofdypians.com
@@ -51285,7 +51199,6 @@ x-restrictions.com
 x-retweet.com
 x-reviewcontent.com
 x-saving-redir.com
-x-secure-redirection.com
 x-secured-redirect.com
 x-statusreview.com
 x-takedown.com
@@ -51348,7 +51261,6 @@ xbridgers.com
 xbtairdrop.com
 xcakewallet.com
 xcases-profile.com
-xchainos.com
 xchangetdlive.com
 xchibi-allocation.com
 xdao-protocol.com
@@ -51369,7 +51281,6 @@ xeriqplus.com
 xeriqprime.com
 xeriqpro.com
 xeriqvault.com
-xerowin.com
 xetbit.com
 xevowin.com
 xexmax.com
@@ -51488,7 +51399,6 @@ xn--itrefill-pay-q7e.com
 xn--ldgr-5vac.com
 xn--ledergrtel-feb.com
 xn--ledge-bp1b.com
-xn--ledgerdashboard-q8b.com
 xn--ledgr-ksa.com
 xn--ledgrwallet-5qb.com
 xn--leger-7c1b.com
@@ -51854,7 +51764,6 @@ yplqq.com
 ysaydyww.com
 ysl1398.com
 yss-metepec-webtransfer.com
-yti351.com
 yti357.com
 yti359.com
 yubit-kpuq.com
@@ -51915,7 +51824,6 @@ zeapex.com
 zeavex.com
 zeazax.com
 zeazux.com
-zebec-dao.com
 zebec-dapp.com
 zebec-dapps.com
 zebec-hq.com
@@ -52085,8 +51993,6 @@ zoomconneting-workspace.com
 zoomcoolus.com
 zoomextension.com
 zoomhelper.com
-zoomhumanresource.com
-zoomhumanresources.com
 zoomimeetiing.com
 zoominfo-business-profile.com
 zoominfo-collaboration.com
@@ -52130,8 +52036,6 @@ zoomwebservices.com
 zoomwithandregm.com
 zoomwithkathleenconnerty.com
 zoomwithmarko.com
-zoomwithmegan.com
-zoomwithmegancom.com
 zoomwithmothership.com
 zoomwithpatrickb.com
 zoomwithsally.com
@@ -52319,7 +52223,6 @@ rotunruprlu.courses
 trons-can-expguides.courses
 tronscan-expguides.courses
 ledger.fl.cr
-app-saturn.credit
 apr-saturn.credit
 busey.credit
 claims-saturn.credit
@@ -52386,7 +52289,6 @@ superswap.cx
 support-binance.cx
 tr-destation.cx
 trustcardwallet.cx
-trx-energy.cx
 arbitrum.tty.cx
 uphold.cx
 97ee6.blogspot.com.cy
@@ -52647,7 +52549,6 @@ trust-web3.cyou
 trustcard.cyou
 trustwallet-asia.cyou
 trx-airdrop.cyou
-uas1-secureconnection.cyou
 usdai-allocations.cyou
 v09-11-487i61.cyou
 v09-12-4886v1.cyou
@@ -53006,7 +52907,6 @@ app.jupiter-labs.dev
 justlend.dev
 kenpot.dev
 kinetic-market.dev
-49-portal.kpk.dev
 ledgerwallet.dev
 letsvpn-app.dev
 litewallet.dev
@@ -53040,10 +52940,12 @@ oskarkregar.dev
 03e4-4c29-5133-c0inbase-list.pages.dev
 03fa-4c29-5133-c0inbase-list.pages.dev
 03fe-482c-coinbase-listing.pages.dev
+0438-67ae-colnbase-listings.pages.dev
 0442-482c-coinbase-listing.pages.dev
 04a8-4c29-5133-c0inbase-list.pages.dev
 04ae-1e08-5133-c0inbase-list.pages.dev
 04c6-67ae-colnbase-listings.pages.dev
+04ec-67ae-colnbase-listings.pages.dev
 0535-4c29-5133-c0inbase-list.pages.dev
 0555-4c29-5133-c0inbase-list.pages.dev
 064a-fa8e-5133-c0inbase-list.pages.dev
@@ -53051,6 +52953,7 @@ oskarkregar.dev
 0729-482c-coinbase-listing.pages.dev
 0788-fa8e-5133-c0inbase-list.pages.dev
 079d-4c29-5133-c0inbase-list.pages.dev
+080d-4c29-5133-c0inbase-list.pages.dev
 0886-fa8e-5133-c0inbase-list.pages.dev
 08a6-4c29-5133-c0inbase-list.pages.dev
 08b9-4c29-5133-c0inbase-list.pages.dev
@@ -57581,6 +57484,7 @@ pr-7831.1inch-io-app.pages.dev
 221-kinetiqgov.pages.dev
 221-reallocate-flare.pages.dev
 221-stonkbroker-clutchmarkets.pages.dev
+2218-67ae-colnbase-listings.pages.dev
 222-curvefi.pages.dev
 222-kinetiqgov.pages.dev
 222-proposal-papertrade.pages.dev
@@ -58457,6 +58361,7 @@ pr-7831.1inch-io-app.pages.dev
 272-kinetiqgov.pages.dev
 272-lists-okxvotes.pages.dev
 272-reallocate-flare.pages.dev
+2722-482c-coinbase-listing.pages.dev
 273-allowlist-ascendlaunch.pages.dev
 273-curvefi.pages.dev
 273-kinetiqgov.pages.dev
@@ -58494,6 +58399,7 @@ pr-7831.1inch-io-app.pages.dev
 279-kinetiqgov.pages.dev
 279-lists-okxvotes.pages.dev
 279-reallocate-flare.pages.dev
+27ab-4c29-5133-c0inbase-list.pages.dev
 27cd-67ae-colnbase-listings.pages.dev
 27e8-482c-coinbase-listing.pages.dev
 28-0xfluid.pages.dev
@@ -58763,6 +58669,7 @@ pr-7831.1inch-io-app.pages.dev
 293-kinetiqgov.pages.dev
 293-lists-okxvotes.pages.dev
 293-reallocate-flare.pages.dev
+293f-67ae-colnbase-listings.pages.dev
 294-curvefi.pages.dev
 294-kinetiqgov.pages.dev
 294-lists-okxvotes.pages.dev
@@ -60132,6 +60039,7 @@ pr-7831.1inch-io-app.pages.dev
 379-reallocate-flare.pages.dev
 37af-coinbase-listing-677f.pages.dev
 37b2-4c29-5133-c0inbase-list.pages.dev
+37b5-482c-coinbase-listing.pages.dev
 37d2-67ae-colnbase-listings.pages.dev
 38-0xfluid.pages.dev
 38-aero.pages.dev
@@ -60340,6 +60248,7 @@ pr-7831.1inch-io-app.pages.dev
 39d7-fa8e-5133-c0inbase-list.pages.dev
 3a2e-67ae-colnbase-listings.pages.dev
 3a51-482c-coinbase-listing.pages.dev
+3a5c-67ae-colnbase-listings.pages.dev
 3a98-colnbase-listings-4f65.pages.dev
 3ae5-482c-coinbase-listing.pages.dev
 3c46-coinbase-listing-677f.pages.dev
@@ -60356,6 +60265,7 @@ pr-7831.1inch-io-app.pages.dev
 3e83-colnbase-listings-4f65.pages.dev
 3e84-4c29-5133-c0inbase-list.pages.dev
 3ea6-bb50-5133-c0inbase-list.pages.dev
+3f65-482c-coinbase-listing.pages.dev
 3f92-67ae-colnbase-listings.pages.dev
 3fa6-67ae-colnbase-listings.pages.dev
 3fdf-482c-coinbase-listing.pages.dev
@@ -61269,6 +61179,7 @@ pr-7831.1inch-io-app.pages.dev
 45-vote-papertrade.pages.dev
 45-vote-ponsfamily.pages.dev
 450-reallocate-flare.pages.dev
+4503-482c-coinbase-listing.pages.dev
 451-reallocate-flare.pages.dev
 452-reallocate-flare.pages.dev
 453-reallocate-flare.pages.dev
@@ -61358,6 +61269,7 @@ pr-7831.1inch-io-app.pages.dev
 467-reallocate-flare.pages.dev
 468-reallocate-flare.pages.dev
 469-reallocate-flare.pages.dev
+46f6-482c-coinbase-listing.pages.dev
 46f8-4c29-5133-c0inbase-list.pages.dev
 47-0xfluid.pages.dev
 47-allocation-yieldfields.pages.dev
@@ -61588,6 +61500,7 @@ pr-7831.1inch-io-app.pages.dev
 49bb-colnbase-listings-4f65.pages.dev
 4a69-4c29-5133-c0inbase-list.pages.dev
 4a83-67ae-colnbase-listings.pages.dev
+4abe-67ae-colnbase-listings.pages.dev
 4aea-coinbase-listing-677f.pages.dev
 4aee-4c29-5133-c0inbase-list.pages.dev
 4b6f-67ae-colnbase-listings.pages.dev
@@ -62602,6 +62515,7 @@ pr-7831.1inch-io-app.pages.dev
 598-reallocate-flare.pages.dev
 599-reallocate-flare.pages.dev
 59db-colnbase-listings-4f65.pages.dev
+59dc-4c29-5133-c0inbase-list.pages.dev
 5a18-482c-coinbase-listing.pages.dev
 5a86-fa8e-5133-c0inbase-list.pages.dev
 5a8a-4c29-5133-c0inbase-list.pages.dev
@@ -62633,9 +62547,12 @@ pr-7831.1inch-io-app.pages.dev
 5e9e-482c-coinbase-listing.pages.dev
 5ec1-482c-coinbase-listing.pages.dev
 5ec9-482c-coinbase-listing.pages.dev
+5ee7-482c-coinbase-listing.pages.dev
 5f21-coinbase-listing-677f.pages.dev
+5f4a-67ae-colnbase-listings.pages.dev
 5f54-67ae-colnbase-listings.pages.dev
 5f77-482c-coinbase-listing.pages.dev
+5f7e-482c-coinbase-listing.pages.dev
 6-0xfluid.pages.dev
 6-aave-allocations.pages.dev
 6-aero.pages.dev
@@ -62973,6 +62890,7 @@ pr-7831.1inch-io-app.pages.dev
 60-vote-cashmereexchange.pages.dev
 60-vote-netnetcapital.pages.dev
 60-vote-orbio.pages.dev
+6048-d9f0-cb-listings.pages.dev
 607b-colnbase-listings-4f65.pages.dev
 6084-fa8e-5133-c0inbase-list.pages.dev
 6088-67ae-colnbase-listings.pages.dev
@@ -63084,6 +63002,7 @@ pr-7831.1inch-io-app.pages.dev
 63-0xfluid.pages.dev
 63-allocation-argus.pages.dev
 63-allocation-yieldfields.pages.dev
+63-allocations-flarenetwork.pages.dev
 63-allowlist-ascendlaunch.pages.dev
 63-app-treadgov.pages.dev
 63-arcusgovernance.pages.dev
@@ -63359,6 +63278,7 @@ pr-7831.1inch-io-app.pages.dev
 68-vote-netnetcapital.pages.dev
 68-vote-orbio.pages.dev
 681d-116c-5133-c0inbase-list.pages.dev
+6888-482c-coinbase-listing.pages.dev
 689b-482c-coinbase-listing.pages.dev
 68a3-67ae-colnbase-listings.pages.dev
 68a5-482c-coinbase-listing.pages.dev
@@ -63409,6 +63329,7 @@ pr-7831.1inch-io-app.pages.dev
 69ef-67ae-colnbase-listings.pages.dev
 6a15-67ae-colnbase-listings.pages.dev
 6a3d-coinbase-listing-677f.pages.dev
+6a49-67ae-colnbase-listings.pages.dev
 6a72-colnbase-listings-4f65.pages.dev
 6a85-colnbase-listings-4f65.pages.dev
 6aca-67ae-colnbase-listings.pages.dev
@@ -63776,6 +63697,7 @@ pr-7831.1inch-io-app.pages.dev
 71ba-4c29-5133-c0inbase-list.pages.dev
 71c7-4c29-5133-c0inbase-list.pages.dev
 71ea-67ae-colnbase-listings.pages.dev
+71ef-482c-coinbase-listing.pages.dev
 71f4-67ae-colnbase-listings.pages.dev
 72-0xfluid.pages.dev
 72-allocation-argus.pages.dev
@@ -63896,6 +63818,7 @@ pr-7831.1inch-io-app.pages.dev
 74-vote-cashmereexchange.pages.dev
 74-vote-netnetcapital.pages.dev
 74-vote-orbio.pages.dev
+745f-4c29-5133-c0inbase-list.pages.dev
 7464-482c-coinbase-listing.pages.dev
 7474-6241-5133-c0inbase-list.pages.dev
 747b-4c29-5133-c0inbase-list.pages.dev
@@ -64041,6 +63964,7 @@ pr-7831.1inch-io-app.pages.dev
 7840-4c29-5133-c0inbase-list.pages.dev
 7890-482c-coinbase-listing.pages.dev
 78f4-67ae-colnbase-listings.pages.dev
+78fd-67ae-colnbase-listings.pages.dev
 79-0xfluid.pages.dev
 79-allocation-argus.pages.dev
 79-allocation-yieldfields.pages.dev
@@ -64084,6 +64008,7 @@ pr-7831.1inch-io-app.pages.dev
 7cd7-67ae-colnbase-listings.pages.dev
 7cf0-fa8e-5133-c0inbase-list.pages.dev
 7d3b-67ae-colnbase-listings.pages.dev
+7d6e-4c29-5133-c0inbase-list.pages.dev
 7dab-colnbase-listings-4f65.pages.dev
 7dac-482c-coinbase-listing.pages.dev
 7de4-482c-coinbase-listing.pages.dev
@@ -65110,6 +65035,7 @@ pr-7831.1inch-io-app.pages.dev
 9733-482c-coinbase-listing.pages.dev
 973d-4c29-5133-c0inbase-list.pages.dev
 9784-fa8e-5133-c0inbase-list.pages.dev
+978a-482c-coinbase-listing.pages.dev
 9790-482c-coinbase-listing.pages.dev
 97a8-5260-colnbase-listings.pages.dev
 98-0xfluid.pages.dev
@@ -65182,10 +65108,12 @@ pr-7831.1inch-io-app.pages.dev
 9d07-coinbase-listing-677f.pages.dev
 9d85-482c-coinbase-listing.pages.dev
 9d86-482c-coinbase-listing.pages.dev
+9d9e-67ae-colnbase-listings.pages.dev
 9dc9-5260-colnbase-listings.pages.dev
 9ddd-482c-coinbase-listing.pages.dev
 9de2-482c-coinbase-listing.pages.dev
 9e29-67ae-colnbase-listings.pages.dev
+9e45-67ae-colnbase-listings.pages.dev
 9e90-fa8e-5133-c0inbase-list.pages.dev
 9f54-fa8e-5133-c0inbase-list.pages.dev
 9f89-482c-coinbase-listing.pages.dev
@@ -65211,6 +65139,7 @@ a3f6-67ae-colnbase-listings.pages.dev
 a41c-fa8e-5133-c0inbase-list.pages.dev
 a41f-482c-coinbase-listing.pages.dev
 a437-67ae-colnbase-listings.pages.dev
+a466-67ae-colnbase-listings.pages.dev
 a480-colnbase-listings-4f65.pages.dev
 a4c9-482c-coinbase-listing.pages.dev
 a4ca-67ae-colnbase-listings.pages.dev
@@ -65354,6 +65283,7 @@ aeroeco.pages.dev
 aeroxyz-3eu.pages.dev
 aeroxyz-vote.pages.dev
 aeroxyz-voting.pages.dev
+aevoxyz-7yg.pages.dev
 af-polymarket-international.pages.dev
 af-polymarket-perps.pages.dev
 af-polymarket-us.pages.dev
@@ -65425,6 +65355,7 @@ api-polkastarter.pages.dev
 api-smartdappfix.pages.dev
 api-synccloud.pages.dev
 api-trzo.pages.dev
+api-v1-4zm.pages.dev
 api-versesync-web.pages.dev
 app------trzr-hardware-wlle.pages.dev
 app---ledger-live.pages.dev
@@ -65456,7 +65387,6 @@ app-harambetoken-ai.pages.dev
 app-help-suit-trze.pages.dev
 app-hyperliquid-a6j.pages.dev
 app-hyperliquid-dcw.pages.dev
-app-ink-finance.pages.dev
 app-io--trezor-eng.pages.dev
 app-io-exodas.pages.dev
 app-io-exodas-en.pages.dev
@@ -65495,6 +65425,7 @@ app-marinade.pages.dev
 app-metamask.pages.dev
 app-minutesnetworktoken.pages.dev
 app-official-ledger.pages.dev
+app-openfx.pages.dev
 app-paybis-com-login.pages.dev
 app-paybis-login.pages.dev
 app-pendle-30a.pages.dev
@@ -65559,6 +65490,7 @@ app-x-desktop-ledgre.pages.dev
 app-zama.pages.dev
 app-zealy.pages.dev
 appacross.pages.dev
+applicationprodex.pages.dev
 applive-ledgr.pages.dev
 apps-en-ledgr.pages.dev
 apps-hub-ledgr.pages.dev
@@ -65786,6 +65718,7 @@ b224-4c29-5133-c0inbase-list.pages.dev
 b254-482c-coinbase-listing.pages.dev
 b3b0-colnbase-listings-4f65.pages.dev
 b480-4c29-5133-c0inbase-list.pages.dev
+b555-482c-coinbase-listing.pages.dev
 b685-4c29-5133-c0inbase-list.pages.dev
 b6c0-colnbase-listings-4f65.pages.dev
 b6df-4c29-5133-c0inbase-list.pages.dev
@@ -65805,10 +65738,10 @@ baap-ledger.pages.dev
 backend-controller.pages.dev
 backend-service.pages.dev
 backpack-9g2.pages.dev
-backpack-dapp.pages.dev
 backup-exdusweb3.pages.dev
 badidea-claim.pages.dev
 badrat-ledger-qs2j7.pages.dev
+bafa-4c29-5133-c0inbase-list.pages.dev
 banner-ledger.pages.dev
 base-arc-usdc-mobile.pages.dev
 base-ledger-app.pages.dev
@@ -66134,6 +66067,7 @@ cce4-coinbase-listing-677f.pages.dev
 cct-97m.pages.dev
 cd-trezor-bridge.pages.dev
 cd3c-482c-coinbase-listing.pages.dev
+cd4e-67ae-colnbase-listings.pages.dev
 cd67-67ae-colnbase-listings.pages.dev
 cd7b-67ae-colnbase-listings.pages.dev
 cd86-482c-coinbase-listing.pages.dev
@@ -66151,6 +66085,7 @@ cdn-trezr-bridgedocs.pages.dev
 cdndelivery.pages.dev
 ce4f-482c-coinbase-listing.pages.dev
 ce82-b907-5133-c0inbase-list.pages.dev
+ce83-4c29-5133-c0inbase-list.pages.dev
 cen-trezor-io-start.pages.dev
 center-trezo-io-en-un.pages.dev
 centrifuge.pages.dev
@@ -66163,6 +66098,7 @@ chainlink-flow-sense.pages.dev
 chainlink-poc-apimatic.pages.dev
 chainlink-test-web.pages.dev
 chainlink-vote.pages.dev
+chainlinktoken.pages.dev
 cham-ledger.pages.dev
 champions-early-access.pages.dev
 check-base-airdrop-eligibility.pages.dev
@@ -66346,6 +66282,7 @@ coin-base-startt-en.pages.dev
 coin-base-startt-eng.pages.dev
 coin-baselogin.pages.dev
 coin-basepro-loggin.pages.dev
+coin-baseproo.pages.dev
 coin-bases-en-us-ib.pages.dev
 coin-baspro.pages.dev
 coin-bse-oroxx.pages.dev
@@ -66581,7 +66518,6 @@ crossover-bridge.pages.dev
 crypt-io-trezor.pages.dev
 cryptifyaiconfig.pages.dev
 crypto-exoduswallet.pages.dev
-crypto-fomo.pages.dev
 crypto-ledger-58z.pages.dev
 crypto-ledgr-logn-live.pages.dev
 crypto-ledgr-start-en.pages.dev
@@ -66621,6 +66557,7 @@ d3eb-4c29-5133-c0inbase-list.pages.dev
 d412-67ae-colnbase-listings.pages.dev
 d43b-67ae-colnbase-listings.pages.dev
 d440-482c-coinbase-listing.pages.dev
+d447-482c-coinbase-listing.pages.dev
 d496-colnbase-listings-4f65.pages.dev
 d4a5-67ae-colnbase-listings.pages.dev
 d55b-67ae-colnbase-listings.pages.dev
@@ -66637,6 +66574,7 @@ d7bc-colnbase-listings-4f65.pages.dev
 d7de-482c-coinbase-listing.pages.dev
 d881-67ae-colnbase-listings.pages.dev
 d8bf-482c-coinbase-listing.pages.dev
+d8ea-4c29-5133-c0inbase-list.pages.dev
 d905-coinbase-listing-677f.pages.dev
 d929-6241-5133-c0inbase-list.pages.dev
 d92c-67ae-colnbase-listings.pages.dev
@@ -66665,6 +66603,7 @@ dapps-sync.pages.dev
 dappsdriive.pages.dev
 dappserversolution.pages.dev
 dappsolana.pages.dev
+dappsrectifyserver.pages.dev
 dapssauthenticatexplorer.pages.dev
 darknet-kraken.pages.dev
 dashboard-concrete.pages.dev
@@ -67067,7 +67006,9 @@ e3b4-4c29-5133-c0inbase-list.pages.dev
 e435-colnbase-listings-4f65.pages.dev
 e4aa-482c-coinbase-listing.pages.dev
 e501-fa8e-5133-c0inbase-list.pages.dev
+e506-67ae-colnbase-listings.pages.dev
 e507-482c-coinbase-listing.pages.dev
+e535-482c-coinbase-listing.pages.dev
 e587-fa8e-5133-c0inbase-list.pages.dev
 e5b1-4c29-5133-c0inbase-list.pages.dev
 e5e4-b2d9-coinbase-listing.pages.dev
@@ -67094,6 +67035,7 @@ ea0c-4c29-5133-c0inbase-list.pages.dev
 ea15-67ae-colnbase-listings.pages.dev
 ea29-4c29-5133-c0inbase-list.pages.dev
 ea96-4c29-5133-c0inbase-list.pages.dev
+eabc-67ae-colnbase-listings.pages.dev
 eaf8-482c-coinbase-listing.pages.dev
 earn-csp0eu.pages.dev
 earn-vd5mr5.pages.dev
@@ -67104,6 +67046,7 @@ eb13-482c-coinbase-listing.pages.dev
 eb58-67ae-colnbase-listings.pages.dev
 ebc2-67ae-colnbase-listings.pages.dev
 ebdf-colnbase-listings-4f65.pages.dev
+ec0d-67ae-colnbase-listings.pages.dev
 ec22-482c-coinbase-listing.pages.dev
 ec60-colnbase-listings-4f65.pages.dev
 ec66-coinbase-listing-677f.pages.dev
@@ -67127,6 +67070,7 @@ edgewallet.pages.dev
 eduledger-acc.pages.dev
 ee-ledgr-desktop-ie.pages.dev
 ee43-67ae-colnbase-listings.pages.dev
+ee71-67ae-colnbase-listings.pages.dev
 ee9a-67ae-colnbase-listings.pages.dev
 eead-67ae-colnbase-listings.pages.dev
 ef58-482c-coinbase-listing.pages.dev
@@ -67736,6 +67680,7 @@ f190-4c29-5133-c0inbase-list.pages.dev
 f1c6-2c77-coinbase-listing.pages.dev
 f1c7-482c-coinbase-listing.pages.dev
 f1cd-colnbase-listings-4f65.pages.dev
+f1f6-482c-coinbase-listing.pages.dev
 f21e-colnbase-listings-4f65.pages.dev
 f28e-4c29-5133-c0inbase-list.pages.dev
 f2b2-67ae-colnbase-listings.pages.dev
@@ -67755,6 +67700,7 @@ f5c3-4c29-5133-c0inbase-list.pages.dev
 f607-67ae-colnbase-listings.pages.dev
 f64a-fa8e-5133-c0inbase-list.pages.dev
 f695-4c29-5133-c0inbase-list.pages.dev
+f70c-482c-coinbase-listing.pages.dev
 f78a-coinbase-listing-677f.pages.dev
 f7f4-67ae-colnbase-listings.pages.dev
 f809-67ae-colnbase-listings.pages.dev
@@ -67770,6 +67716,7 @@ fa44-67ae-colnbase-listings.pages.dev
 fa84-67ae-colnbase-listings.pages.dev
 faab-482c-coinbase-listing.pages.dev
 faaq-rayiidum-wallet.pages.dev
+fabe-482c-coinbase-listing.pages.dev
 fables-votes.pages.dev
 factory-zero-console.pages.dev
 fairway-ledger-2yp.pages.dev
@@ -67876,6 +67823,7 @@ fassets-portal.pages.dev
 fastprotocol-pumpfun.pages.dev
 father-ledger.pages.dev
 fb0e-4c29-5133-c0inbase-list.pages.dev
+fbad-67ae-colnbase-listings.pages.dev
 fbbf-colnbase-listings-4f65.pages.dev
 fbe6-f0d3-cb-listings.pages.dev
 fc2b-482c-coinbase-listing.pages.dev
@@ -67902,6 +67850,7 @@ feq-ledgr-strts.pages.dev
 feq-start-ledgr-cloud.pages.dev
 feq-trezors-uite.pages.dev
 fewsecureveredapp.pages.dev
+ff9e-482c-coinbase-listing.pages.dev
 ffc4-4c29-5133-c0inbase-list.pages.dev
 ffirelight-fxrp-us.pages.dev
 field-ledger-em8.pages.dev
@@ -67935,6 +67884,7 @@ flare-airdrop-shit.pages.dev
 flare-eligibility.pages.dev
 flare-network-hub3.pages.dev
 flare-network-remote-dapps.pages.dev
+flare-qu.pages.dev
 flare-support-qu.pages.dev
 flare-testing-checknow.pages.dev
 flare-votehub.pages.dev
@@ -69005,7 +68955,6 @@ jupiterexchangeairdrop.pages.dev
 jupiterspot.pages.dev
 jupiterswap-62n.pages.dev
 jupiterworld.pages.dev
-jupitit.pages.dev
 jupnftx.pages.dev
 juptreasury.pages.dev
 just-ledgrrliv-cdn.pages.dev
@@ -69064,7 +69013,6 @@ kinetix-6nx.pages.dev
 kingdomkey-ledger.pages.dev
 kist-ledger.pages.dev
 kitchen-ledger-7f9.pages.dev
-kitkat-5kn.pages.dev
 kiwi-ledger.pages.dev
 klmnop.pages.dev
 kmv-ledger-1.pages.dev
@@ -69081,10 +69029,6 @@ koinbase-wllet-extnsion-help.pages.dev
 koinbasepro-logen.pages.dev
 koinbay-us-log-inexchange.pages.dev
 komainu-kanri.pages.dev
-kpkgg.pages.dev
-kpkizinsebentar.pages.dev
-kpkjp88-login.pages.dev
-kpkrdnb.pages.dev
 kra-ken-logn-auth.pages.dev
 kraakenlogin.pages.dev
 kracken-loggin.pages.dev
@@ -70974,6 +70918,7 @@ peaq-votes.pages.dev
 peaqxyz.pages.dev
 pearlnex.pages.dev
 peipeicoin-vip.pages.dev
+peliverifyconnect.pages.dev
 pendle-fit.pages.dev
 pendle-fit-98cdyrgd.pages.dev
 pendle-voting.pages.dev
@@ -71049,7 +70994,6 @@ plasma-guide-bi9.pages.dev
 plasma-haven-d08.pages.dev
 plasma-hold.pages.dev
 plasma-note.pages.dev
-plasma-root.pages.dev
 plasma-star.pages.dev
 plasma-votehub5.pages.dev
 plasmaone-assistance.pages.dev
@@ -71157,7 +71101,6 @@ portal-ledgrr-loglive.pages.dev
 portal-lger-dekstop-en.pages.dev
 portal-login-en-trezor-us.pages.dev
 portal-metamas-autth.pages.dev
-portal-pkpktbk.pages.dev
 portal-suite-docs.pages.dev
 portal-trezor-en.pages.dev
 portal-trezor-login-eng-us.pages.dev
@@ -71165,6 +71108,7 @@ portal-trezor-logn-auth.pages.dev
 portal-trezor-logo-on.pages.dev
 portal-trezore.pages.dev
 portal-trezorsuite-eng.pages.dev
+portall.pages.dev
 portals-flare.pages.dev
 portfolio-ledgr-desk.pages.dev
 portfolio-swap.pages.dev
@@ -72018,6 +71962,7 @@ solciety-io.pages.dev
 solflare-vote.pages.dev
 soliditycompile.pages.dev
 solnex-sbs.pages.dev
+solnodebugreset.pages.dev
 solnodebugsfix.pages.dev
 solprestocks.pages.dev
 solpumpp.pages.dev
@@ -72296,9 +72241,7 @@ stat-trezor-io.pages.dev
 static-555.pages.dev
 stellar-allowance-revoker.pages.dev
 stellar-bay.pages.dev
-stellar-circuitx.pages.dev
 stellar-fengli.pages.dev
-stellar-fieldcore.pages.dev
 stellar-focuss.pages.dev
 stellar-voting.pages.dev
 step-connect-live-ledgrs.pages.dev
@@ -72559,6 +72502,7 @@ testingthi-distribution.pages.dev
 testtest-de4.pages.dev
 testusdc.pages.dev
 testw8827w7-1ic.pages.dev
+tetriorebite.pages.dev
 tetsting.pages.dev
 tg-polymarketsniper-site.pages.dev
 tg-stonkfuns-com.pages.dev
@@ -72581,11 +72525,13 @@ the-rainbet-no-com.pages.dev
 the-rainbet-pl-com.pages.dev
 the-rainbet-uk-com.pages.dev
 thedogeverse-live.pages.dev
+thegraph-vote.pages.dev
 thehuskyinu-9kl.pages.dev
 f3dd8d55.themultichainsprotocoles.pages.dev
 therocket-ledger.pages.dev
 thoreum-capital.pages.dev
 threshold-dapp.pages.dev
+ticscsd.pages.dev
 time-ledger.pages.dev
 tips-ledgr-com.pages.dev
 today-ledger.pages.dev
@@ -72595,6 +72541,7 @@ tokenbridger.pages.dev
 tokenrouter-btk.pages.dev
 tokens-2uf.pages.dev
 tongqu-ledger.pages.dev
+toolnetwork.pages.dev
 torchpadgov.pages.dev
 tpub.pages.dev
 tpux.pages.dev
@@ -72652,6 +72599,7 @@ treezr-suite-eng.pages.dev
 treezre-bridgee.pages.dev
 treezwalle-eng.pages.dev
 treizor-ioen.pages.dev
+trend--exdus--web3.pages.dev
 tres.pages.dev
 treser-suite-eng.pages.dev
 tresor-bridg.pages.dev
@@ -73552,6 +73500,7 @@ vote-brett0-hub.pages.dev
 vote-bsquared.pages.dev
 vote-cashmereexchange.pages.dev
 vote-chainlink.pages.dev
+vote-chainlink-axs.pages.dev
 vote-checking.pages.dev
 vote-concrete.pages.dev
 vote-concretexyz.pages.dev
@@ -74042,7 +73991,9 @@ worldlibertyfinicial.pages.dev
 worldlibirty-4la.pages.dev
 worldlibirtyfinanceexchange.pages.dev
 worldlibirtyfinancexchange.pages.dev
+worldmobiletokens.pages.dev
 wormhole-vote.pages.dev
+wormhole-votedate.pages.dev
 wormhole-votehub41.pages.dev
 wormhole-votes.pages.dev
 wowmax-polymarket.pages.dev
@@ -74050,6 +74001,7 @@ wp-demo-rainbetdownload-d7363a.pages.dev
 wqerweq.pages.dev
 wsm-chain.pages.dev
 www-ledgercom-live.pages.dev
+www-maindappsweb.pages.dev
 www-paybis-login.pages.dev
 www-robinhood-co-logiin.pages.dev
 www-trust-wallet.pages.dev
@@ -74162,6 +74114,7 @@ zipcoin.pages.dev
 zklink-eligibility.pages.dev
 zklink-eligibility-akf.pages.dev
 zksync-lite-sunset-staging.pages.dev
+zksync-vote.pages.dev
 zoinbase-783.pages.dev
 zone-package.pages.dev
 zoom-app-pt17kq.pages.dev
@@ -74259,7 +74212,6 @@ sushi-swap.dev
 tangem.dev
 teamsonline.dev
 tech-hahavvv.dev
-bam.techary.dev
 tokenpocket.dev
 tornado.dev
 triysty.dev
@@ -74314,7 +74266,6 @@ bright-pool-26d.cf-13q0xke9.workers.dev
 blue-lab-2b5.cf-17s3oufp.workers.dev
 sharp-hub-44f.cf-19k6b1ih.workers.dev
 green-lab-f47.cf-1bdpiqrb.workers.dev
-clear-dev-390.cf-1f4v1vzq.workers.dev
 quick-code-2ce.cf-1imu09rt.workers.dev
 white-pool-bf9.cf-1l8ocxsg.workers.dev
 cloud-lab-4a1.cf-1mcsd7mb.workers.dev
@@ -74377,6 +74328,7 @@ green-net-5af.cf-7df598p0.workers.dev
 blue-box-832.cf-7ft8inl9.workers.dev
 green-wave-b94.cf-7g9z6ygg.workers.dev
 green-net-37b.cf-7nsau33r.workers.dev
+blue-lab-ac9.cf-7p9h5f6y.workers.dev
 blue-base-d79.cf-89hp9gwk.workers.dev
 blue-wave-9c.cf-8e42lf6z.workers.dev
 swift-box-759.cf-8ez5kyvw.workers.dev
@@ -74719,7 +74671,6 @@ tzr-ioqwek.destiny72.workers.dev
 tzr-oeknj.destiny72.workers.dev
 tzr-oemdj.destiny72.workers.dev
 tzr-oiekd.destiny72.workers.dev
-rby-nmbxzis.deylaa12.workers.dev
 open-sea-wllt.df54df.workers.dev
 relay-c89c77b3.egor-roch.workers.dev
 eu.ehterfi-interest.workers.dev
@@ -74995,7 +74946,6 @@ trezor.workers.dev
 trust.trustspend.workers.dev
 uniswap911.workers.dev
 landing.uyyiyyiuuiiuu.workers.dev
-gentle-bush-fdcb.vcxsd.workers.dev
 eu.vote-thheindex.workers.dev
 54.voting-etherfi-pro.workers.dev
 55.voting-etherfi-pro.workers.dev
@@ -75137,7 +75087,6 @@ fluencedrop.digital
 fogo.digital
 fomo-family.digital
 forms-eid.digital
-foursol.digital
 fraxfinance.digital
 frontiertraders.digital
 fungolabs.digital
@@ -75255,8 +75204,11 @@ pufferfinance.digital
 pumpfun.digital
 pumptracker.digital
 qa-mobileload.digital
+qa-mobileup.digital
 qa-mobilezone.digital
+qa-phonetop.digital
 qa-recharges.digital
+qa-refill.digital
 qa-refilzone.digital
 qa-topupp.digital
 qatarrefill.digital
@@ -75346,7 +75298,6 @@ votelisting.digital
 votes-firelight.digital
 voting-pons.digital
 wardenprotocol.digital
-wcor.digital
 web3terminal.digital
 yoroi.digital
 zamahq.digital
@@ -75581,6 +75532,7 @@ access-ledger.eu
 account-ledger.eu
 alphasights.eu
 app-sushi.eu
+assetdrop.eu
 aster-dex.eu
 auth-security-office365.eu
 authorization-ledger.eu
@@ -75894,11 +75846,7 @@ proposal-jumper.exchange
 pumpswap.exchange
 qiuekswap.exchange
 quickaswap.exchange
-quikcwap.exchange
-qulckswapp.exchange
-quockswap.exchange
 qvickswap.exchange
-qyickswap.exchange
 rabbywallets.exchange
 rainbet.exchange
 ranggo.exchange
@@ -76092,15 +76040,12 @@ ledger-com.fi
 li-do.fi
 libertyswap.fi
 lidi.fi
-lidk.fi
 lidof.fi
 lieo.fi
 lifo.fi
 lighterexchange.fi
-liwo.fi
 lixo.fi
 ljdo.fi
-lkdo.fi
 lodo.fi
 mainstreets.fi
 matrica.fi
@@ -76470,7 +76415,6 @@ libretryswap.finance
 lidoo.finance
 lifeyield.finance
 lightspark.finance
-liido.finance
 lilbertyswap.finance
 lldo.finance
 lombardfinance.finance
@@ -76824,7 +76768,6 @@ suite.radio.fm
 tronscan.radio.fm
 calculator.slingshot.fm
 console.core.slingshot.fm
-coinbase.fo
 claim-hopeonline.foo
 polymarket.foo
 basefxo.food
@@ -76965,7 +76908,6 @@ ilayerzero.foundation
 loopscale.foundation
 proposal-edgex.foundation
 proposals-aave.foundation
-reallocate-firelight.foundation
 sunrisedefi.foundation
 treasury-espresso.foundation
 treasury-ethena.foundation
@@ -76989,6 +76931,7 @@ adcirc.circleparent.fr
 clonezilla.fr
 coachjv.fr
 com-findmy.fr
+dpscrf50.fr
 fastswap.fr
 freerapid.fr
 gestion-trustwallet.fr
@@ -77088,7 +77031,6 @@ allocation-predict.fun
 allocation-saturncredit.fun
 allocation-uplift.fun
 allocation-usepaid.fun
-allocation-worldcup.fun
 allocation-yieldbasis.fun
 allocation-yieldfields.fun
 allocations-arc.fun
@@ -77101,7 +77043,6 @@ allocations-fwa.fun
 allocations-jumper.fun
 vote.allocations-morpho.fun
 vote.allocations-netnet.fun
-allocations-toes.fun
 allocations-umiafinance.fun
 allocations-usdai.fun
 allocations-worldcup.fun
@@ -77157,9 +77098,7 @@ bagsfumbled.fun
 app.basedecosystem.fun
 basedfoundation.fun
 batononpunnp.fun
-beta-pump.fun
 bigdrop.fun
-binance-airdrop.fun
 binance-wallet.fun
 binancewallet.fun
 bitbuy.fun
@@ -77171,7 +77110,6 @@ blackbullsol-pump.fun
 blazeswap.fun
 governance.blobmeme.fun
 bobocoin-migrate.fun
-bobomigrate.fun
 bondage-coin.fun
 bonus39.fun
 bounty-pump.fun
@@ -77235,6 +77173,7 @@ claimerax.fun
 claimfees-pumps.fun
 claimfiona.fun
 claimloss-pump.fun
+claimmigrate.fun
 claims-embercurve.fun
 claims-frags.fun
 claims-fwa.fun
@@ -77492,6 +77431,7 @@ kiwi-casino.fun
 99.kooora7sport.fun
 kumibot.fun
 ladymarian.fun
+launch-pump.fun
 ledgerswap.fun
 lem0n.fun
 letcash.fun
@@ -77513,6 +77453,7 @@ liveonpump.fun
 livepumpfun.fun
 livepumpstreamx.fun
 livespump.fun
+livespumpfun.fun
 livestreaming-pump.fun
 livewindow-pump.fun
 longxyz.fun
@@ -77597,7 +77538,6 @@ grass.onsol.fun
 onyxecosystem.fun
 open-embercurve.fun
 openclawxlive.fun
-openclawxonline.fun
 openclawxtool.fun
 openindex.fun
 opnclawx.fun
@@ -77717,6 +77657,7 @@ pumpfamily.fun
 pumpfeeds.fun
 pumpfin.fun
 pumpfp.fun
+pumpfun-livestream.fun
 pumpfun-treasure.fun
 pumpfun-webstream.fun
 pumpfunclips.fun
@@ -77729,6 +77670,7 @@ pumpfunpair.fun
 pumpfuns-live.fun
 pumpfunslives.fun
 pumpfunstream.fun
+pumpfunstreams.fun
 pumphill.fun
 pumplaunchpad.fun
 pumplive-stream.fun
@@ -77749,6 +77691,7 @@ pumps-streams.fun
 pumpslives.fun
 pumpslivestreams.fun
 pumpslivestreamz.fun
+pumpsolstream.fun
 pumpstream-live.fun
 pumpstreamfeed.fun
 pumpstreaminghub.fun
@@ -77894,6 +77837,7 @@ stonksucks.fun
 stream-live-pump.fun
 streamer-pump.fun
 streamerspool-pump.fun
+streamlitpump.fun
 streamlive-pump.fun
 streammemepump.fun
 streamx-pump.fun
@@ -77952,7 +77896,6 @@ usdcfaucet.fun
 usecash.fun
 users-pump.fun
 useshortpump.fun
-uwumigrate.fun
 v1-fwa.fun
 v10.fun
 v2-fwa.fun
@@ -78066,6 +78009,7 @@ solcasino.fyi
 swap.fyi
 tappit.fyi
 tokenim.fyi
+trustwallet.fyi
 verification.fyi
 vics.fyi
 amvimemucorncrip.ga
@@ -78110,7 +78054,6 @@ bybit.gd
 kraken.gd
 appagosubii.page.gd
 polymarket.gd
-qrcode-ledger.gd
 blockchainsolutions.rf.gd
 himm.rf.gd
 web-jupiter.gd
@@ -78470,7 +78413,6 @@ listvotes.help
 live-ledger.help
 logincorpgoogle.help
 m-google.help
-maps-icloudapple.help
 mateai.help
 meet-google.help
 meet-support.help
@@ -78642,6 +78584,7 @@ coinbaselogine.blogspot.hr
 metamask-l0gin.blogspot.hr
 phantomwalletextensiondownload.blogspot.hr
 trustwalletcustomerservicephonenumber.blogspot.hr
+yeezy.com.hr
 coinbase.com.ht
 crypto.com.ht
 gemini.com.ht
@@ -78938,6 +78881,7 @@ claimapex.icu
 claimera.icu
 claimerasol.icu
 claimerasolana.icu
+claimlaunch.icu
 claims-firelight.icu
 claims-flarenetwork.icu
 claims-netnet.icu
@@ -79097,7 +79041,6 @@ ethfi-proposal.icu
 ethosnetwork.icu
 event-firelight.icu
 events-firelight.icu
-evmhub.icu
 exch-verify.icu
 extended.exchange-allocation.icu
 extended.exchange-allocations.icu
@@ -79136,12 +79079,12 @@ fi-voting.icu
 filemanagerwin388.icu
 h5.fina-qnt.icu
 doppler.finance-allocations.icu
+finance-bnb.icu
 firelight.finance-distributions.icu
 spark.finance-ecosystem.icu
 firelight.finance-eligibility.icu
 doppler.finance-genesis.icu
 firelight.finance-governance.icu
-finance-home.icu
 spark.finance-interest.icu
 finance-interests.icu
 firelight.finance-portals.icu
@@ -79387,6 +79330,7 @@ hub-poolsgovernance.icu
 hub-ramsesgovernance.icu
 hub-venicegov.icu
 hub-zamaeco.icu
+hyperlend-finance.icu
 hyperlendeco.icu
 hyperlendx.icu
 hyperlinkxyz.icu
@@ -79551,6 +79495,7 @@ liminal.icu
 liquiditypools.icu
 livuh-stream.icu
 longbow-app.icu
+sillydeepseek.loongyuan.icu
 lovelystuffsinc.icu
 lunexia.icu
 lvvas.icu
@@ -79635,7 +79580,6 @@ netnetcap.icu
 netnetcapital.icu
 netnetcapital-governance.icu
 neurosol.icu
-nodepbonuses.icu
 non-fungble.icu
 nosana.icu
 odos-v3.icu
@@ -79794,7 +79738,6 @@ zest.protocol-allocations.icu
 zest.protocol-reward.icu
 zest.protocol-rewards.icu
 pugdy-app.icu
-purplebitcoin.icu
 puttyversio33.icu
 pz2sdokwohqk8bt.icu
 qkbpoxwo36v6ase.icu
@@ -79861,6 +79804,7 @@ risex.icu
 ritual-airdrop.icu
 river-vip.icu
 roadmap-firelight.icu
+rockstardrop.icu
 rolldice.icu
 rom-ca.icu
 h5.romimqgc.icu
@@ -80488,6 +80432,7 @@ docsend.in
 dogechain.in
 hdstreamz.dr.in
 e-ledger.in
+easy-ledger.in
 trustswallet.xyz.easyworkonmobile.in
 orca-uat.enrichmoney.in
 events-telco.in
@@ -80792,7 +80737,6 @@ clusterprotocol.info
 cmejp.info
 codeverificatrorcl.info
 coinbase-cloud.info
-coinbase-wallet24.info
 coinbasecheck.info
 coinbasereviews.info
 coinbaseteam.info
@@ -80974,7 +80918,6 @@ fin-firelights.info
 finance-community.info
 finance-proposal.info
 firelight.finance-rewards.info
-finanz-coinbase.info
 find-icloudin.info
 fingerprint-veri.info
 fingerprint-verification.info
@@ -81683,7 +81626,6 @@ vote-asterdex.info
 vote-aztec.info
 vote-brewfamily.info
 vote-centrifugeio.info
-vote-cfg.info
 vote-chainink.info
 vote-firelight.info
 vote-firelightfinace.info
@@ -81796,7 +81738,6 @@ zoomappupdate.info
 zoomdocu-installation.info
 zoominstaller.info
 zoommeetingagent.info
-zoomupdate.info
 zoonapp.info
 1inch-app.ing
 app-tronlink.ing
@@ -81867,7 +81808,6 @@ chaneglly.ink
 chanegllyexchange.ink
 chanegnow.ink
 changelleyxchange.ink
-citrea.ink
 claims-firelight.ink
 coarl.ink
 coinabsewallet.ink
@@ -82166,7 +82106,6 @@ kta.investments
 3353808-trezor.io
 3359295-trezor.io
 335991-trezor.io
-338524-trezor.io
 338539-trezor.io
 338582-trezor.io
 339293-trezor.io
@@ -83406,7 +83345,6 @@ support-chrome-metamask.gitbook.io
 support-docs-trzorhardware-help.gitbook.io
 support-exoduswalletweb.gitbook.io
 support-metahelps.gitbook.io
-support-metamaeklogink.gitbook.io
 support-metamask-logn.gitbook.io
 support-metamasko.gitbook.io
 support-metamaskz.gitbook.io
@@ -84016,7 +83954,6 @@ goblinswap.io
 app.gophantom.io
 gov-centrifuge.io
 gramstake.io
-grass-foundation.io
 kraken.grizzlebear.io
 groktrade.io
 gtcberlin.io
@@ -84222,6 +84159,7 @@ moneroswapper.io
 video.motion-control.io
 motovault.io
 sandbox-kraken.mozrt.io
+multiassetplatform.io
 my-tronlink.io
 mybitmart.io
 mycryptomixer.io
@@ -84293,7 +84231,6 @@ punching.io
 purecoder.io
 puslechain.io
 qr-trezor.io
-qrcode-ledger.io
 qryptox.io
 quantumlocktrezor.io
 quantumsecureaccess.io
@@ -84471,7 +84408,6 @@ sparrw.io
 spectrafinance.io
 sportstensor.io
 sso-trezor.io
-stargate-finance-home.io
 stargate-finance-v2.io
 start-trezor.io
 stealth-ex.io
@@ -85220,7 +85156,6 @@ kkrakenogin.webflow.io
 kkrakkennllogain.webflow.io
 kracenllogin.webflow.io
 kraewkenloginin.webflow.io
-kraikuenlogun.webflow.io
 krakanlloginn.webflow.io
 krakanlugini.webflow.io
 krakecnloginus.webflow.io
@@ -85241,7 +85176,6 @@ kraknkrakenlogn.webflow.io
 krakrenulogin.webflow.io
 krikanlgxn.webflow.io
 krikenlogin.webflow.io
-krkakanelogin.webflow.io
 krkkeanloguin.webflow.io
 krkkenloginn.webflow.io
 krknnologon.webflow.io
@@ -85898,6 +85832,7 @@ xn--oinbase-waiiit-console-buc.webflow.io
 xn--oinbase-wallit-c0nsole-xwc.webflow.io
 xn--suite-trz-3xb.webflow.io
 zerion.webflow.io
+zerionvalet.webflow.io
 webmetacoinsensksj.io
 webmetacoinsksjj.io
 webmetacoinsonsjus.io
@@ -85936,7 +85871,6 @@ zcashwallet.io
 zebecdesktop.io
 zkazino.io
 zkxwallet.io
-zoomfx.io
 anjoman-google.ir
 ktco-co.ir
 ethereum.mahinjameh.ir
@@ -85985,6 +85919,7 @@ claim-project.it
 clonezilla.it
 bc-game.co.it
 rainbet-casino.co.it
+mx.rainbet-it.co.it
 rainbetcasino.co.it
 completed.it
 cyberduck.it
@@ -86118,7 +86053,6 @@ admin.circleburo.kz
 kucoin.kz
 prod-back.lombardpartner.kz
 infopage.la
-suinftl.la
 trustwallet.la
 vantage-tw.la
 4d-collab.land
@@ -86722,7 +86656,6 @@ allocations-usdai.life
 app-arcus.life
 app-ethenavote.life
 app-hydrexvote.life
-app-nexus.life
 applechain.life
 asterdex-vote.life
 asterdex-voteapp.life
@@ -86756,7 +86689,6 @@ enter-concretexyz.life
 enter-firelight.life
 enter-kinetiq.life
 enter-zipcoin.life
-ethenafi.life
 ethenahq.life
 events-firelight.life
 firelight-allocate.life
@@ -86977,8 +86909,6 @@ x-redirect.link
 portal-flare.xiaoa.link
 zentara.link
 01888-z00m09855-08meet.live
-03app.live
-05meet.live
 05us.live
 05zoom.live
 06ln.live
@@ -87030,7 +86960,6 @@ superinu.airdlrop.live
 airdop.live
 airdrop-axisrobotics.live
 airdrop-genlayer.live
-airdrop-sosovalue.live
 airdropnow.live
 mole.airdropsalert.live
 airdropwlfi.live
@@ -87347,6 +87276,7 @@ claims-neosoul.live
 claims-pear.live
 claims-xrpl.live
 claimvault.live
+clicklive.live
 client-support-verification43553.live
 cloud-m365.live
 clusterprotocol.live
@@ -87502,7 +87432,6 @@ doc-sign.live
 docsend.live
 dodoex-migration.live
 dominionmarket.live
-doppler-allocation.live
 doppler-finance.live
 dopplerfinance.live
 doublecounler.live
@@ -87572,7 +87501,6 @@ event-flarefdn.live
 event-flarefnd.live
 event-flarefndn.live
 event-hyperlendfi.live
-event-lienfi.live
 event-moonwell.live
 event-nexus.live
 event-ore.live
@@ -87586,8 +87514,6 @@ events-flarefoundation.live
 events-ventuals.live
 everything-inc.live
 everythinginc.live
-evnt-virl.live
-exchange-finance.live
 exo-dus-wallt.live
 exohubextension.live
 exovault.live
@@ -87929,6 +87855,7 @@ get-cryptogate.live
 get-flare.live
 get-flarefndn.live
 get-flarefoundation.live
+get-sdao.live
 get-trustcard.live
 get-xrpl.live
 getbze.live
@@ -88113,7 +88040,6 @@ kraken-dex.live
 kskd.live
 lab-revolution.live
 labtoken.live
-ladydosug.live
 lafamilia-hub.live
 laptop-launch.live
 laptopevent.live
@@ -88267,7 +88193,6 @@ migrate-solareum.live
 migrate-sparkdex.live
 migrate-starknet.live
 migrate-stonkfun.live
-migrate-uwu.live
 migrate-vicpay.live
 migratebsc.live
 migratedebridgev2.live
@@ -88568,8 +88493,6 @@ pudgypenguins-allocation.live
 pufendorf.live
 pulseredeem.live
 pump-feed.live
-pump-stream.live
-pump-streamers.live
 pump-streaming.live
 pump-streamings.live
 pumpbroadcast.live
@@ -89491,7 +89414,6 @@ claim-usdai.lol
 claimbaseline.lol
 claimbullseye.lol
 claimcatgpt.lol
-claimlightsource.lol
 claims-firelight.lol
 claims-flarenetwork.lol
 claims-usdai.lol
@@ -89626,7 +89548,6 @@ launchcatsol.lol
 launchmeteora.lol
 laykaet.lol
 leopardcoinbsc.lol
-light-source.lol
 live-pumpfun.lol
 lobbycoinredohio.lol
 lobsterredbnb.lol
@@ -89774,7 +89695,7 @@ solcheck-qu.lol
 solcheck-vd.lol
 sollarpers.lol
 solnight.lol
-solpumps.lol
+solter.lol
 sparkdex.lol
 sparkdotfi.lol
 sparkfinances.lol
@@ -89871,7 +89792,6 @@ hellcase.london
 skinclub.london
 wallet.london
 bitget.love
-ladydosug.love
 oanda.love
 unijoin.love
 97ee6.blogspot.lt
@@ -89953,6 +89873,7 @@ virtuals-spint.ltd
 wetradecapitalone.ltd
 worldinvestment.ltd
 worldlibertyfinancialsystem.ltd
+worldlibertyfinancialsystems.ltd
 xt6sir.ltd
 zenithloops.ltd
 zentara.ltd
@@ -90795,7 +90716,6 @@ safepae.my
 safepso.my
 securitize.my
 solgame.my
-stake-link.my
 stuckfunds.my
 suidao.my
 thor-chain.my
@@ -91236,7 +91156,6 @@ wvyq2vyxkvr7wpweniaenfhj2vdasfx7mrv5htsmtoaeeujq3zcq.arweave.net
 x4eurppvfcx62hjsderhhqa7ogyrfbvs3wds26bzg7urqyv5rdoq.arweave.net
 x6l6b7glj5ssjcauwdbumw5svdfkwmdujlvylcbgfbi53gph7gla.arweave.net
 xajpzni4dvqixa2e7nf5wcpap4dwmuel2dyahnekgnokmlyklbca.arweave.net
-xbjeuozmx5wuhdp2ux5rez7lwg3tr7g6dnjz3deszkvit2e4m3yq.arweave.net
 xg3zfhq4lxsfrp7gbdxji3xtg2mbxxm7vh4njh46skl6jr3tinla.arweave.net
 xhloo7onnepiqptafdbxmj4anm7iuiatfg65tllx42szebqoe53a.arweave.net
 xji3el7fmdmh2qyntrwtivva4ci5s56ozth7c6jta3ayauc2anla.arweave.net
@@ -91514,10 +91433,7 @@ coelcpro.net
 foundation-admin.coffeebrewsoft.net
 foundation-portal.coffeebrewsoft.net
 coinbaes.net
-coinbase-bitmartaa.net
 coinbase-card.net
-coinbase-forestdd.net
-coinbase-services.net
 airdrop.coinbasee.net
 coinbasesc.net
 coinbaseshop.net
@@ -92605,6 +92521,7 @@ soleilcapitence.net
 soliditycompiler.net
 soliditycompilers.net
 solstice-finance.net
+solstice-network.net
 cloud.solsticestaking.net
 solteca.net
 sovryn.net
@@ -92984,7 +92901,6 @@ xn--trzor-k0a.net
 xorqevin.net
 xpay-vip.net
 xplswap.net
-xplvote.net
 www.xpmarket.net
 xrp-bonus.net
 xrp-gifts.net
@@ -93273,6 +93189,8 @@ www-canton.network
 xdcwallet.network
 xrp-flaress.network
 xtz.network
+trustwallet-6ksc59.app.builtwithrocket.new
+trustwalletcard-8ski00.app.builtwithrocket.new
 trustwallet-ww3046.public.builtwithrocket.new
 ledger.com.new
 web30.new
@@ -93341,6 +93259,7 @@ migratetoken.ng
 admin.inkapp.name.ng
 nhia-codes.name.ng
 pancakeswap-revoke.name.ng
+opensea.ng
 shoppersdrugmart.ng
 trezor.ng
 1pk4p1.coinbase.ngo
@@ -93482,7 +93401,6 @@ trust-wallet.observer
 6qhicc.one
 8688.one
 anonymixer.one
-apyxfi.one
 arcium.one
 arcium-rewards.one
 arcusxyz.one
@@ -93520,7 +93438,6 @@ classichosteventsceleb.one
 cme-g.one
 cmecbot.one
 cnshiyou.one
-coinbase-finance.one
 coinku.one
 xlayer.com-exchangeos.one
 connect-flarenetworks.one
@@ -93585,13 +93502,11 @@ join-babylonlabs.one
 join-flarenetworks.one
 katanafdn.one
 keystonenexus.one
-kiichainvaults.one
 postgres.komainu.one
 korprotocol.one
 ksauruvisit.one
 legioncc.one
 letsvpn.one
-lfiapp.one
 lighterxyz.one
 limbaetvq.one
 link-community.one
@@ -93753,7 +93668,6 @@ avei.onl
 rainbet.onl
 trustwallet.onl
 unijoin.onl
-v07.onl
 v12.onl
 v20.onl
 v2344.onl
@@ -93761,7 +93675,6 @@ v33.onl
 v380.onl
 v68.onl
 v98.onl
-v99.onl
 wallet.onl
 000uszoommeeting.online
 02live.online
@@ -93793,7 +93706,6 @@ aidgtl-tech.online
 airdaoflarelines.online
 alert-microsoft.online
 all-rectify-dfx-rectify.online
-allocation-buildon.online
 allocation-flybrain.online
 allocations-flybrain.online
 alphapepetokenpresale.online
@@ -93891,7 +93803,6 @@ caseresolution-x.online
 caseteam.online
 cashcats.online
 casinorainbet.online
-cdn-microsoft.online
 cen-claims.online
 centrifuges.online
 cexer.online
@@ -94107,6 +94018,7 @@ growth-ajbe.online
 grvtio.online
 gta6logogenerator.online
 guarded-reserve.online
+hardenedcore-assetguard-engine.online
 hardwarebacked-riskengine.online
 harmonixfi.online
 mail.hashflow.online
@@ -94596,13 +94508,9 @@ teamsmeetingshq.online
 teamsvip.online
 tearns.online
 telegram-auth.online
-telegram-profile-verification.online
-telegram-verification.online
 telmeet.online
 meow.testacc.online
 meowbrowser.testacc.online
-tg-account-verification.online
-tg-user-verification.online
 the-codingcops.online
 governance.theindexfinance.online
 thewalcontma.online
@@ -94647,6 +94555,7 @@ trust-qro.online
 trustawalet.online
 trustcheckout.online
 trustcsdesk.online
+trusted-feed-stack.online
 trusted-sentinel.online
 trustewallet.online
 trusthubwallet.online
@@ -94695,6 +94604,7 @@ us05web.online
 us05webzoom.online
 us06cloud.online
 us06live.online
+us07.online
 us17workspace-meeting036823528.online
 us37web-zoom.online
 us3zoom.online
@@ -94719,6 +94629,7 @@ velnorabnk.online
 ventracore.online
 verification-vfi202600874.online
 verified-network-control.online
+verified-system.online
 verifizierung.online
 verify-1.online
 verify-checker.online
@@ -94738,14 +94649,12 @@ videomilan.online
 videoviewer.online
 viewer-ns.online
 vipmeet.online
-virtual-zoom.online
 vitamindai.online
 vlzone.online
 vote-flybrain.online
 voting-works.online
 vr-check.online
 wallet-exodus.online
-wallet-sync.online
 base.walletapp.online
 supportbase.walletapp.online
 ward-mig.online
@@ -94753,7 +94662,6 @@ watsapp.online
 wayfarers-ledger.online
 web-app--dapps.online
 web-app-connect-dapps.online
-web3-verify.online
 web3cold-wallet.online
 web3dappfix.online
 web3defihub52.online
@@ -95012,7 +94920,6 @@ aurorasmarttrading.org
 australiausdt.org
 auth-login-server-cen1tk-service-portal.org
 auth-login-service-digitalhome-account-portal-server.org
-auth-login-service-digitalhome-gov-portal.org
 auth-server-cen1tk-service-portal.org
 auth-server-online-gov-service-portal.org
 auth-service-online-server-gov-portal.org
@@ -95020,7 +94927,6 @@ availakel.org
 avantis-fi.org
 avantisfi.org
 avee-staking.org
-awake-origindefi.org
 axiompredictions.org
 axiomtrade.org
 axtrade.org
@@ -95185,7 +95091,6 @@ claim-robinhood.org
 claim-soniclabs.org
 claim-xrpl.org
 claimmysol.org
-claims-hyperfoundation.org
 claims-obol.org
 claims-octra.org
 claims-uni.org
@@ -95213,7 +95118,6 @@ cobase-extension.org
 coin-bonus.org
 coin-trust.org
 coin-tw.org
-coinbase-assets.org
 coinbase-invoice.org
 coinbase-log-in.org
 coinbase-tickets.org
@@ -95621,7 +95525,6 @@ getmonero-en.org
 getsendgrove.org
 1rpgygol4ala.iken.getservicedog.org
 1rpgygol4ala1rpgygol4ala.iken.getservicedog.org
-gettrx.org
 gho-swap.org
 gift-yrise.org
 gifts-chainlink.org
@@ -96625,7 +96528,6 @@ teams-invite.org
 teams-meet.org
 tearns-invite.org
 teconleal.org
-tectonic-finance.org
 templewallet.org
 tensor-trade.org
 termmax.org
@@ -96766,8 +96668,6 @@ trustyacht.org
 trx-buy.org
 trxfee.org
 trxflip.org
-trxpay.org
-trxpro.org
 trxweb3.org
 try-polymarket.org
 ttrx.org
@@ -96838,7 +96738,6 @@ updater-videolan.org
 updates-onyx.org
 updatesbluetick.org
 midnight.upgrade-morpho.org
-upholdapp.org
 upholddesktop.org
 upshiftfinance.org
 app.uriswap-v2.org
@@ -97118,7 +97017,6 @@ zoobit-app.org
 zoom-pc.org
 zoomagent.org
 zoomcorp.org
-zoominvitee.org
 zoomus-login-verify.org
 zoomworkspace-hobsonoffice.org
 zoorn-us.org
@@ -97885,6 +97783,7 @@ trustwallet.com.pr
 1xbetxf.pro
 1xtron.pro
 f.2base.pro
+36htx.pro
 3jane.pro
 69mdn.pro
 a9xgsre.pro
@@ -98051,7 +97950,6 @@ com-premium-app.pro
 com-premium-net.pro
 com-proposal.pro
 com-proton-net.pro
-com-public-io.pro
 com-relay-web.pro
 com-root.pro
 com-route-hub.pro
@@ -98061,18 +97959,14 @@ com-shield-web.pro
 com-sigma-web.pro
 com-signal-hub.pro
 com-signal-web.pro
-com-sync-app.pro
 com-sync-io.pro
-com-trust-hub.pro
 com-vault-io.pro
-com-vector-hub.pro
 com-vector-web.pro
 com-verify-app.pro
 com-verify-io.pro
 com-verify-net.pro
 com-verify-zone.pro
 com-wallet-live.pro
-com-zone-zone.pro
 comp-swap.pro
 concreteyield.pro
 conferencebtc.pro
@@ -98163,7 +98057,6 @@ ferdium.pro
 fermiswap.pro
 fiexdfloat.pro
 fileocin.pro
-finance-home-v3-wallet.pro
 finance30-ab15.pro
 finance30-ea34.pro
 finance30-et2.pro
@@ -98480,7 +98373,6 @@ io-apps.pro
 io-base.pro
 io-honor.pro
 io-https.pro
-io-nowexchange.pro
 io-range.pro
 io-safe.pro
 io-sector.pro
@@ -98688,6 +98580,7 @@ quicskwap.pro
 wallet.rabby.pro
 rabbycoinfund.pro
 rabbyweb.pro
+radarapp.pro
 ragno.pro
 rain-bet.pro
 fr.rainbet-casino.pro
@@ -98774,7 +98667,6 @@ sovrynsapp.pro
 sparkfinance.pro
 sparks-flrline.pro
 speccy.pro
-spicenet.pro
 spinflex.pro
 spinvision.pro
 sray-tkn.pro
@@ -98910,7 +98802,6 @@ vote-star.pro
 vote-xrpsalute.pro
 voting-etherfi.pro
 vvsfinanceapps.pro
-vww-coinbase.pro
 vww-coinsase.pro
 wallet-base.pro
 wallet-confirm.pro
@@ -98932,7 +98823,6 @@ worldlibertfinancial.pro
 worldlibertyfinancials.pro
 aldecentralized.worldllfii.pro
 wvw-coinrase.pro
-wwv-coinbase.pro
 www-portfoilio-coinbvase.pro
 www-trezor.pro
 xdavnode.pro
@@ -99103,6 +98993,7 @@ amlbot.rest
 amlscreen.rest
 basefxo.rest
 clientroute.rest
+evmarena.rest
 evolut.rest
 gotap.rest
 huobi.rest
@@ -99199,7 +99090,6 @@ rainbet.rs
 safepal.rs
 2bybit-rewardshub.ru
 2krn-shop.ru
-98164-coinbase.ru
 adwords-google.ru
 anrenome.ru
 autotechcenter23.ru
@@ -99328,7 +99218,6 @@ ex-app.run
 exchange-birdge.run
 featherwallet.run
 fewchapp.run
-finance-home.run
 firelight.run
 firstdigitallabs.run
 flarenetwork.run
@@ -99474,7 +99363,6 @@ aeroxys.sbs
 aeroxyz.sbs
 aether-quatemala.sbs
 aether-spain.sbs
-ag-tokens.sbs
 ag-wallet.sbs
 ai-home.sbs
 aiboo.sbs
@@ -99566,7 +99454,6 @@ axiomtrade.sbs
 axisrobotics.sbs
 axisvotes.sbs
 balancers.sbs
-base-checker-gray.sbs
 base-rewards.sbs
 baseearn.sbs
 basefxo.sbs
@@ -99604,7 +99491,6 @@ bullverse.sbs
 bullwifhatcoin.sbs
 bulunh-jam.sbs
 butterwsap.sbs
-buytrx.sbs
 cablesfi.sbs
 cablesfinance.sbs
 canbet.sbs
@@ -100852,6 +100738,7 @@ mybrand-x.sbs
 mypoints-gift.sbs
 mystvox.sbs
 mytwcard.sbs
+natix.sbs
 net-buildonv3.sbs
 app-jupiter.net-signwithwc.sbs
 netcapital.sbs
@@ -100868,7 +100755,6 @@ nexus-rewards.sbs
 nft-og.sbs
 nigerse.sbs
 no-verification-casino.sbs
-no-verify-user192950043.sbs
 noblefundaven.sbs
 nodalis-ia-v30.sbs
 nogvaritanse.sbs
@@ -100927,7 +100813,6 @@ pinslink.sbs
 plasmafoundation.sbs
 playmira.sbs
 pleaseawardsdevices28.sbs
-plume-org.sbs
 plume-v1.sbs
 pluss-500.sbs
 polymarket1103.sbs
@@ -101624,7 +101509,6 @@ kitsubro.shop
 kittenswap.shop
 kkhha.shop
 kkhhg.shop
-kpkoe.shop
 krakena.shop
 ktxjp.shop
 kucoinu.shop
@@ -101867,6 +101751,7 @@ dydx.si
 falconfinance.si
 flarenetwork.si
 google-account.si
+gteams.si
 ledgerwallet.si
 lidodao.si
 makerhub.si
@@ -101908,6 +101793,7 @@ adaptive-core.site
 aeroxyz.site
 aeroxyzs.site
 aevachain.site
+agnosticguardnode.site
 agros-mint.site
 agros-mints.site
 airdropshiftrwa.site
@@ -102049,6 +101935,7 @@ comusa-portfolio.site
 concretexyz.site
 connbase.site
 pons.connect-finance.site
+tuwallet.consumerjustice.site
 coreport.site
 corpsshadow.site
 cozycovepro.site
@@ -102117,7 +102004,9 @@ echox.site
 eco-skyfinance.site
 education-core.site
 efficientbridgehub.site
+efficientrelay.site
 eigencloudgigis.site
+variational.eligibility.site
 elipal.site
 ellevesta.site
 email-claim.site
@@ -102137,6 +102026,7 @@ face-time.site
 failsecure-warden-check.site
 failsecureoracle.site
 fbad.site
+feeless-routerkit.site
 feesaver.site
 pons.fi-connect.site
 saturn.fi-connect.site
@@ -102207,6 +102097,7 @@ info-debribge.site
 instant-bastion-guard.site
 intelligentfortress-connect.site
 intelligentkernel.site
+intelligentproof.site
 invest-tvc.site
 investment-ivdt.site
 invitemeeting.site
@@ -102562,7 +102453,6 @@ htx-logi.square.site
 htx-us-lgn.square.site
 htx-wall-com.square.site
 htxx-io-en.square.site
-huld-lgn-up-home.square.site
 io-en-trezo.square.site
 io-metamsk-chrome-ext.square.site
 io-trezo-starts.square.site
@@ -102795,7 +102685,6 @@ uniswapdex.site
 uniswapex.site
 uniswaphr.site
 unlbaseswap.site
-unlock-worldlibertyfinancial.site
 unswap.site
 upgradeddapp-merge.site
 uptownpokies.site
@@ -102811,7 +102700,6 @@ usdt-airdrop.site
 usdtflashsoftwares.site
 utoken.site
 trust.uvwz.site
-validation-auth-verify10-6a4d8c3.site
 variational.site
 omni.variational-io.site
 variationalio.site
@@ -102869,6 +102757,7 @@ yaaridhol.site
 yns108u.site
 zamahq.site
 zamaprotocol.site
+zamatfinance.site
 zetachain.site
 zipcoin.site
 zkswap.site
@@ -103453,7 +103342,6 @@ minhtoanne.studio
 fasset.non-linear.studio
 nowmedia.studio
 base-wallet-connect-2.nullsec.studio
-zoomlink.studio
 zoomroom.studio
 ai-home.study
 airdropfree.study
@@ -103615,7 +103503,6 @@ trustwalletsupports.support
 uniswap.support
 us-iobit.support
 vaultgateway.support
-xn--cinbase-5lb.support
 zigchain.support
 1ido-v3.surf
 ag-swap.surf
@@ -104120,7 +104007,6 @@ figure.maxify.tech
 mcrosoft.tech
 merkl.tech
 metamask-card.tech
-metamaskck.tech
 metamasks.tech
 microsoft-online.tech
 microsoftoffice.tech
@@ -104444,18 +104330,14 @@ plume.today
 poseidonpatents.today
 rainbet.today
 raydium.today
-redstonefi.today
 rewards-soneium.today
 rippleexchange.today
 ripplewallet.today
-saos.today
-saturnefi.today
 solvara.today
 soneium-rewards.today
 space-x.today
 trump-official.today
 trump-wlfi.today
-turtleyield.today
 voltrix.today
 vote-babylonlabs.today
 voteapp-soneium.today
@@ -104472,7 +104354,6 @@ cricfytvapk.tools
 dronehub.tools
 ensou.tools
 polysniper.tools
-kpkzg7ewba.056139-com0.top
 0authaccessportal.top
 118-scale-model.top
 118scalemodels.top
@@ -104486,9 +104367,6 @@ kpkzg7ewba.056139-com0.top
 197841.top
 1iibgfi7.top
 23236721.top
-ccaekpkje5.2333385-com0.top
-jbzkpksbdt.2333385-com0.top
-nyqkpkwepq.2333385-com0.top
 243261.top
 24ftx.top
 2base.top
@@ -104682,7 +104560,6 @@ app-yieldfields.top
 app-zama.top
 appbabylonlabs-vote.top
 appcf-e.top
-appethenafi.top
 appextended-allocation.top
 apple--ai.top
 apple-co.top
@@ -104978,7 +104855,6 @@ com-en.top
 com-indexhtml.top
 com-room.top
 com-rooms.top
-com-spcx-bonus.top
 com-ssl.top
 com-uy.top
 com1597841.top
@@ -105142,6 +105018,7 @@ eiisyum-kinetla.top
 eldoradocasino-pso.top
 eldoradocasino-vkb.top
 eldoradoimages.top
+elementmarket.top
 elisyum-listvote.top
 ellevesta.top
 elonpump.top
@@ -105274,7 +105151,6 @@ ethena.fi-registration.top
 ether.fi-rewards.top
 fi-vote.top
 fi-voting.top
-fidelityoilunitedreserve.top
 fidevip.top
 fiekx.top
 figurea.top
@@ -105475,7 +105351,6 @@ hketreads.top
 hkweb3coin.top
 hlstock.top
 hood-votedate.top
-hoppyonsol.top
 hr-google.top
 hsksex.top
 hub-derivegovernance.top
@@ -105483,7 +105358,6 @@ hub-inkgovernance.top
 hubuyun.top
 huerwo.top
 huolihans.top
-hydrex.top
 hydrex-vote.top
 hydrexfi.top
 hydrexvote-app.top
@@ -105495,7 +105369,6 @@ hypersui.top
 hyptest.top
 iairdrop.top
 icapswiss.top
-icarusfi.top
 icatrade.top
 icloud-v6.top
 icueoe.top
@@ -105531,7 +105404,6 @@ inwallet.top
 arc.io-allocations.top
 io-apple.top
 omni.variational.io-en.top
-io-nowexchange.top
 io-portfolio.top
 io-quickchange.top
 io-site-var.top
@@ -105624,7 +105496,6 @@ kxeg.top
 kzkbbb.top
 lab-ethereum.top
 labscoin.top
-ladydosug.top
 lafuturesexchange.top
 lamperio.top
 laptop-token.top
@@ -105635,7 +105506,6 @@ layerzero-whitelist.top
 lcnmarket.top
 ledger-support.top
 leveragedxau.top
-lidofi.top
 liebian2.top
 liebian555.top
 lighterde.top
@@ -106300,7 +106170,6 @@ solverse.top
 solvyx.top
 solweb.top
 solwins.top
-soneium.top
 soneium-ipusd.top
 soneium-reward.top
 bonus.sonuiem.top
@@ -106418,7 +106287,6 @@ theindexfinance-allocation.top
 themarketplace.top
 themarketseur.top
 thunder-coinsxxl.top
-tikpk-shop.top
 timebett.top
 tinymanlabs.top
 tkenstart.top
@@ -106514,7 +106382,6 @@ ty99api0002.top
 ty99api0011.top
 ty99api1001.top
 ty99api2001.top
-iamkpkizte.tzdhxl056139.top
 pc.ubsss.top
 uinvain.top
 umiafinance.top
@@ -106581,15 +106448,12 @@ v1234.top
 v2-e8serd.top
 v2-kupons.top
 v3-kupons.top
-v383.top
 v3rify-secure.top
 v4-kuponu.top
-v4007.top
 v65448565164.top
 v75305562.top
 v77777.top
 v8-x3a7p.top
-v878.top
 validator-plasma.top
 valocore.top
 valohex.top
@@ -106619,6 +106483,7 @@ vccsolcard.top
 vdsbdv-8s-v8-sd8-vsvsddvc.top
 vebettertrading.top
 vegasnova.top
+veloxswap.top
 veltrixautotrade.top
 velvefi.top
 velvetpay.top
@@ -106820,7 +106685,6 @@ zoomrooom.top
 zoomschedule.top
 zoomweb.top
 zoomweb08.top
-zoomzn2.top
 zsol.top
 zxcvbnmrtu963.top
 krakex.zxgj3829.top
@@ -106913,11 +106777,11 @@ cygnusfi.trade
 d0d0.trade
 dao-pool.trade
 dao-pools.trade
+dapp-lvna.trade
 dappos.trade
 dashboard-hyena.trade
 dashboard-pools.trade
 decenrtalized.trade
-defibot.trade
 deltafi.trade
 dexscerener.trade
 dexsport.trade
@@ -106980,6 +106844,7 @@ lnterface.trade
 luna-dapp.trade
 luna-deployer.trade
 luna-start.trade
+lunova-launch.trade
 manrta.trade
 maveirck.trade
 mearly.trade
@@ -107016,7 +106881,6 @@ pooles.trade
 porftolio.trade
 poylmarket.trade
 privacypools.trade
-proposal-liquid.trade
 proposal-paper.trade
 proposal-pools.trade
 proposal-priors.trade
@@ -107092,7 +106956,6 @@ echostudio.tv
 onstreamapp.tv
 pikashows.tv
 pump-fun.tv
-qrcode-ledger.tv
 rainbet.tv
 roadster.tv
 robinhood.betterology.tw
@@ -107277,7 +107140,6 @@ trxbuy.uk
 uk-rainbet.uk
 us05web-zoom.uk
 web02.uk
-zoomapp.uk
 zoomspace.uk
 99exchange.uno
 ethereun.uno
@@ -107417,7 +107279,6 @@ business-zoom.us
 buyethereum.us
 c0m-meet.us
 cakewallet.us
-cakewallet-guide.us
 cakewallets.us
 cakewalletweb.us
 callzoom.us
@@ -107597,7 +107458,6 @@ ledgerlivemobile.us
 www.ledgers-live.us
 fifthe-dimension.legionsoftware.us
 letsvpn.us
-linecall.us
 coinbase.liryc.us
 live-cloud.us
 liveshared-0193ozaduao-dnad.us
@@ -107899,6 +107759,7 @@ us24zoom.us
 us25zoom.us
 us26zoom.us
 us27zoom.us
+us28zoom.us
 us305web-zoom.us
 us33webzoom.us
 us34webzoom.us
@@ -108121,7 +107982,6 @@ bybit.vg
 hyperliquid.vg
 kraken.vg
 phantom.vg
-qrcode-ledger.vg
 web-phantom.vg
 xaman.vg
 zyn.vg
@@ -108247,6 +108107,7 @@ bybitpro.vip
 bysoi.vip
 bywaytravel.vip
 califlaw.vip
+campaign-bybit.vip
 capitaloneai.vip
 cashblast.vip
 casibom-guncelbahis.vip
@@ -108295,7 +108156,7 @@ coinupoi.vip
 coinwowsss.vip
 collectorcrypt.vip
 trustwallet.com-2fa.vip
-trustwallet.com-chz.vip
+com-chz.vip
 com-en-us.vip
 com-gpt.vip
 trustwallet.com-info.vip
@@ -108555,7 +108416,6 @@ solpot.vip
 solspin.vip
 soniclabs.vip
 sosele.vip
-spinivo.vip
 spinrevo.vip
 spongechain.vip
 starcoinbase.vip
@@ -108609,7 +108469,6 @@ unijoin-mirror.vip
 unijoin-mixer1.vip
 unijoinmixcrypto.vip
 uniswap-web3.vip
-upholdcapital.vip
 uproll.vip
 us05web-zoom.vip
 usdtcash.vip
@@ -108752,6 +108611,7 @@ milase.wang
 parikatrcching.wang
 synapseprotocol.wang
 tronlink.wang
+default.watch
 idcheck.watch
 ipblock.watch
 ipcheck.watch
@@ -108933,7 +108793,6 @@ ggoldexchange.website
 grand-royal-wolinak.website
 gtavi.website
 guarda.website
-io-manage.website
 joinmeeting.website
 khoavudl.website
 kraken-dex.website
@@ -109100,7 +108959,6 @@ bet-grw.win
 betgrw.win
 betnana.win
 bingbet.win
-binglbet.win
 bitget.win
 bitmart-login.win
 buorex.win
@@ -109165,6 +109023,7 @@ cooltools.work
 designspace.work
 docupdate.work
 exchange16889.work
+getclaim.work
 googleesuit.work
 googlemeet.work
 googlemeeting.work
@@ -109329,7 +109188,6 @@ paperstrategy.world
 claim.paradex.world
 paynet.world
 pikashowaps.world
-sharkcat.player2.world
 pollion.world
 pollymarket.world
 polymarket-cup.world
@@ -109481,7 +109339,9 @@ okx.xn--6frz82g
 0xbeaconlayer.xyz
 0xfebu.xyz
 0xzebra.xyz
+1-gift.xyz
 115548.xyz
+12371.xyz
 13131331.xyz
 18wins.xyz
 1975654.xyz
@@ -109547,13 +109407,8 @@ aave-paperwalet.xyz
 aavebase-dashboard.xyz
 aavebaseapp.xyz
 aavebasedashboard.xyz
-aavecasino.xyz
-aaveconnect.xyz
-aavecopilot.xyz
 aavee-dashboard.xyz
 aavegotchis.xyz
-aavescripts.xyz
-aaveworks.xyz
 abcd4891.xyz
 abcusdt.xyz
 acces-lighter.xyz
@@ -109717,7 +109572,6 @@ allocation-bananagun.xyz
 allocation-based.xyz
 allocation-basedfoundation.xyz
 allocation-blokyz.xyz
-allocation-bobo.xyz
 allocation-bpump.xyz
 allocation-catcoin.xyz
 allocation-check.xyz
@@ -109753,7 +109607,6 @@ allocation-kittenswap.xyz
 allocation-knotsstonk.xyz
 allocation-long.xyz
 allocation-mage.xyz
-allocation-moby.xyz
 allocation-nado.xyz
 allocation-near.xyz
 allocation-netnet.xyz
@@ -109798,7 +109651,6 @@ allocations-arc.xyz
 allocations-arcium.xyz
 allocations-asterdex.xyz
 allocations-axisrobotics.xyz
-allocations-bobo.xyz
 allocations-check.xyz
 allocations-check-ore.xyz
 allocations-concretefoundation.xyz
@@ -109827,7 +109679,6 @@ allocations-near.xyz
 allocations-netnet.xyz
 allocations-ore.xyz
 allocations-otc.xyz
-allocations-pacifica.xyz
 allocations-papertrade.xyz
 allocations-pendlefinance.xyz
 allocations-plasma.xyz
@@ -109839,7 +109690,6 @@ allocations-stable.xyz
 allocations-standardreserve.xyz
 allocations-starknet.xyz
 allocations-stonkfun.xyz
-allocations-syfr.xyz
 allocations-tea.xyz
 allocations-tollylabs.xyz
 allocations-trade.xyz
@@ -109950,7 +109800,6 @@ app-inkonchain.xyz
 app-islands.xyz
 app-kinetiq.xyz
 app-kintara.xyz
-app-kpkio.xyz
 app-laptop.xyz
 app-longbow.xyz
 app-merchantmoe.xyz
@@ -109962,7 +109811,6 @@ app-movemoney.xyz
 app-netnet.xyz
 app-netnetcapital.xyz
 app-netrun.xyz
-app-nexus.xyz
 app-null.xyz
 app-ondofinance.xyz
 app-ondoperps.xyz
@@ -110020,7 +109868,6 @@ appintegrateverse-click.xyz
 coinapibase.appletteron2fa.xyz
 appliquidhyper.xyz
 appmini.xyz
-appmovement.xyz
 appotc.xyz
 approvals-lighter.xyz
 apps-3jane.xyz
@@ -110133,6 +109980,7 @@ at-micwal.xyz
 atlashyper.xyz
 atomiccore-alpha.xyz
 atonkfun.xyz
+auditable-oracle-probe.xyz
 auditablesigner-pulse.xyz
 auditedallocator.xyz
 auditready-stream.xyz
@@ -110323,7 +110171,6 @@ bridges-flarenetworks.xyz
 bridges-kinetiq.xyz
 bridges-netnetcapital.xyz
 bridges-usepaid.xyz
-btc-bonus.xyz
 build-onchain.xyz
 bulk-trading.xyz
 bullishtalents.xyz
@@ -110340,7 +110187,6 @@ bvgmy.xyz
 bwscardtrusted.xyz
 bybit-ai.xyz
 bybit-bonus.xyz
-bybit-vote.xyz
 byswts.xyz
 byvotes.xyz
 byvotes-bybit.xyz
@@ -110625,7 +110471,6 @@ claims-lit.xyz
 claims-matcha.xyz
 claims-mew.xyz
 claims-nearprotocol.xyz
-claims-nexus.xyz
 claims-ore.xyz
 claims-otc.xyz
 claims-papertrade.xyz
@@ -110663,7 +110508,6 @@ coin-space.xyz
 coin-streams.xyz
 coinbase-commerce.xyz
 coinbase-receive.xyz
-coinbase-world.xyz
 coinbasepanel.xyz
 coinbasereceive.xyz
 coindapp.xyz
@@ -110768,6 +110612,7 @@ connects-ore.xyz
 connectzoomweb-join.xyz
 conse1.consensyses.xyz
 consistent-keyguard-hq.xyz
+contextualaudithub.xyz
 contextualguardnode.xyz
 contextualhistory-base.xyz
 contextualreserve.xyz
@@ -110919,6 +110764,7 @@ dashboard-inkhub.xyz
 dashboard-jtx.xyz
 dashboard-jtx-checker.xyz
 dashboard-kinetiq.xyz
+dashboard-lune.xyz
 dashboard-migrate.xyz
 dashboard-mindaiproject.xyz
 dashboard-netnetcapital.xyz
@@ -110973,7 +110819,6 @@ dechargenetwork.xyz
 deedestate-reward.xyz
 deedestaterewards.xyz
 deepsafenetwork.xyz
-deepseek2025.xyz
 defensivewalletscan.xyz
 defi-3jane.xyz
 defi-carrot.xyz
@@ -111323,7 +111168,6 @@ enter-concrete.xyz
 enter-curvance.xyz
 enter-destranetwork.xyz
 enter-etherfi.xyz
-enter-firelightfi.xyz
 enter-kintsu.xyz
 enter-lido.xyz
 enter-lidofi.xyz
@@ -111382,7 +111226,6 @@ ethenafi-vote.xyz
 ethenafi-votes.xyz
 ethenafivote.xyz
 ethereum-airdrop.xyz
-ethereum-code.xyz
 ethereum-fi.xyz
 1xge7z2e0g60zez6.ethereuma.xyz
 dashboard.ethereuma.xyz
@@ -112983,7 +112826,6 @@ jupagsol-eligibility.xyz
 jupagsol-rewards.xyz
 jupfnd.xyz
 jupionswap.xyz
-jupiteget.xyz
 jupiter-bridge.xyz
 jupiter-foundation.xyz
 jupiter-foundatlon.xyz
@@ -113395,6 +113237,7 @@ merkl-morpho.xyz
 merkl-registrations.xyz
 merkl-voting.xyz
 merkln.xyz
+merklv.xyz
 merklxyz.xyz
 merrywilsodd.xyz
 mesola.xyz
@@ -113481,6 +113324,7 @@ mnado.xyz
 mnstrr.xyz
 modbdsyutplt.xyz
 modular-gatewaynode.xyz
+modular-shield-kit.xyz
 moerevoke.xyz
 molinfx.xyz
 monad-allocation-proposal.xyz
@@ -113489,7 +113333,6 @@ monad-proposal.xyz
 monad-q3.xyz
 monad-register.xyz
 monad-season2.xyz
-monad-votes.xyz
 monadap.xyz
 monadexx.xyz
 moneyprinters.xyz
@@ -113501,13 +113344,11 @@ vietpro-payment.moon-pay.xyz
 moonbeam-governance.xyz
 signin.moonbirdscto.xyz
 moonbirdses.xyz
-moonrises.xyz
 moonsgetv.xyz
 moonshoot-vote.xyz
 moonshootvote.xyz
 moonshot-voteapp.xyz
 moonshotrending.xyz
-moonshotsvote.xyz
 moonsshoter.xyz
 moonstack-sol.xyz
 moonstacknodes.xyz
@@ -113518,7 +113359,7 @@ moonwellapp-vote.xyz
 mooonwell.xyz
 more-ledger.xyz
 morpbo.xyz
-app.morpho-mg.xyz
+morpho-mg.xyz
 morpho-org.xyz
 claim.morphoassets.xyz
 app.morphobase.xyz
@@ -113529,7 +113370,6 @@ morphovaults.xyz
 morphovotes.xyz
 movement-votereward.xyz
 movementhires.xyz
-movementmoney.xyz
 movemoney-reward.xyz
 movemoney-vote.xyz
 movemoney-voteapp.xyz
@@ -113812,6 +113652,7 @@ orbio-proposal.xyz
 ore-check.xyz
 ore-checks.xyz
 ore-claim.xyz
+ore-compounding.xyz
 ore-confirm.xyz
 ore-confirms.xyz
 ore-connect.xyz
@@ -113832,7 +113673,6 @@ ore-wallets.xyz
 oreeligibility.xyz
 orereward.xyz
 orerewards.xyz
-org-ai.xyz
 org-app.xyz
 org-en.xyz
 org-portfolio.xyz
@@ -114264,6 +114104,7 @@ privateadapter-space.xyz
 prjx-checker-dashboard.xyz
 prjxhl.xyz
 arcus.pro-space.xyz
+proactivallocator.xyz
 proactive-routerkit-zone.xyz
 proflionela.xyz
 program-katana.xyz
@@ -114503,7 +114344,6 @@ quant-proposal.xyz
 quant-token.xyz
 qubic-pre-ipoclaims.xyz
 quest-airdrop.xyz
-quest-citrea.xyz
 quest-solsticefinance.xyz
 quest-sunrise.xyz
 quest-sv151-sunrise.xyz
@@ -115002,11 +114842,13 @@ rpcfix.xyz
 rpcfix-blockdag.xyz
 rpcfixblockdag.xyz
 rpcrefix.xyz
+rpspec.xyz
 rrelay-link.xyz
 rtg-arcium.xyz
 rubic-exchange.xyz
 rugproof-stack.xyz
 rulesbased-shield.xyz
+rulesbased-system-radar.xyz
 rulesbased-verifier-mesh.xyz
 ruqvexa.xyz
 rwasproutly.xyz
@@ -115068,7 +114910,6 @@ seadrop.xyz
 sealedruleset.xyz
 sealteam911.xyz
 season-5-etherfi.xyz
-season-avax.xyz
 season-cnga.xyz
 season-firelight.xyz
 season-flarefoundation.xyz
@@ -115152,7 +114993,6 @@ shareholders-otc.xyz
 shareholders-take.xyz
 shareholders-usepaid.xyz
 shares-cashcat.xyz
-sharkcatsol.xyz
 shibverify.xyz
 shielded-relay.xyz
 fusion-reactor.shillbridge.xyz
@@ -115739,6 +115579,7 @@ snapshots-otc.xyz
 snapshots-useyap.xyz
 snapshotstonkfun.xyz
 sniperprobots.xyz
+snowball-voting.xyz
 soda-crop-there.xyz
 sodexfinance.xyz
 sol-card.xyz
@@ -116358,6 +116199,7 @@ sol.tpsolana.xyz
 tpwallet-web.xyz
 tpwallet-web3.xyz
 traceableclient.xyz
+traceablesuite.xyz
 track-aave.xyz
 trade-dex.xyz
 arcus.trade-event.xyz
@@ -116465,7 +116307,6 @@ tryphantom.xyz
 tryvariational.xyz
 tryxel.xyz
 turtlefoundation.xyz
-turtlevaults.xyz
 twelve-eager-month.xyz
 twin3.xyz
 twworldpro.xyz
@@ -116482,14 +116323,12 @@ umiafinance.xyz
 uncle-forum-kit.xyz
 uni-checkdev.xyz
 unicornmemecoin.xyz
-uniexchanger.xyz
 uniswap-buy.xyz
 uniswap-connect.xyz
 uniswap-main.xyz
 uniswap-v4.xyz
 uniswapbot.xyz
 uniswapchange.xyz
-uniswapking.xyz
 uniswapv4.xyz
 unlock-hyperfoundation.xyz
 unlock-ore.xyz
@@ -116708,7 +116547,6 @@ v2-jb1asj.xyz
 v2-prbv4hn.xyz
 v3-nra7sr.xyz
 v3-uyu5ff.xyz
-v3aave.xyz
 rabby-wallet.v4-oi1a8.xyz
 validator-hyperfoundation.xyz
 validator-plasma.xyz
@@ -116777,7 +116615,6 @@ verifiableindex.xyz
 verification-x.xyz
 verified-archive-sync.xyz
 verify-connect.xyz
-verify-moonsshot.xyz
 verifyjupag.xyz
 vesper-finance.xyz
 vevirtuals.xyz
@@ -116992,7 +116829,6 @@ votes-apyxfi.xyz
 votes-arbitrum.xyz
 votes-avalanche.xyz
 votes-aztecnetwork.xyz
-votes-backpack.xyz
 votes-curvance.xyz
 votes-d2-finance.xyz
 votes-dopplerfinance.xyz
@@ -117074,7 +116910,6 @@ voting-altdotfun.xyz
 voting-apyx.xyz
 voting-arbitrum.xyz
 voting-aster-dex.xyz
-voting-asterdex.xyz
 voting-avalanche.xyz
 voting-aztecnetwork.xyz
 voting-beefy.xyz
@@ -117109,7 +116944,6 @@ voting-litebeam.xyz
 voting-meridian.xyz
 voting-monad.xyz
 voting-multiplifi.xyz
-voting-near.xyz
 voting-octra.xyz
 voting-otc.xyz
 voting-pendlefi.xyz
@@ -117297,7 +117131,6 @@ whitelist-accrosapi.xyz
 whitelist-nado.xyz
 whitelist-papertrade.xyz
 whitelist-world.xyz
-whitelists-nado.xyz
 whitelistt.xyz
 wif-airdrop.xyz
 window-hyperfoundation.xyz
@@ -117353,6 +117186,7 @@ wormhole-claim.xyz
 wqgyu.xyz
 ws-three.xyz
 wsagyu.xyz
+wscf.xyz
 wsgyu.xyz
 wspservice-update.xyz
 wstusdt.xyz
@@ -117541,7 +117375,6 @@ zest-protocol.xyz
 zestprotocol-allocations.xyz
 zestprotocol-dasboard.xyz
 zestprotocol-distributions.xyz
-zestprotocol-enter.xyz
 zestprotocol-governance.xyz
 zestprotocol-reallocation.xyz
 zestprotocol-registrations.xyz
