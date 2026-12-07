@@ -2249,6 +2249,7 @@
 ||coinbase-official.netlify.app^$all
 ||coinbase-secure-wallet.netlify.app^$all
 ||coinbase-signup.netlify.app^$all
+||coinbase-sso-portal.netlify.app^$all
 ||coinbase-supportcenter.netlify.app^$all
 ||coinbase-wallet-helpdesk.netlify.app^$all
 ||coinbase-web3.netlify.app^$all
@@ -66326,6 +66327,8 @@
 ||coinbase-com-start.pages.dev^$all
 ||coinbase-d9s.pages.dev^$all
 ||coinbase-extension-us-en.pages.dev^$all
+||coinbase-frozen.pages.dev^$all
+||coinbase-frozen-funds.pages.dev^$all
 ||coinbase-funding.pages.dev^$all
 ||coinbase-grow-us.pages.dev^$all
 ||coinbase-legitimacy-regulation.pages.dev^$all
@@ -66338,6 +66341,7 @@
 ||coinbase-perps.pages.dev^$all
 ||coinbase-portal-sso.pages.dev^$all
 ||coinbase-pro-app-login.pages.dev^$all
+||coinbase-restricted.pages.dev^$all
 ||coinbase-review.pages.dev^$all
 ||coinbase-support-8s7.pages.dev^$all
 ||coinbase-support-ip2.pages.dev^$all
