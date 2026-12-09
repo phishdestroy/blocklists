@@ -237,6 +237,7 @@
 ||learn-trzor.framer.ai^$all
 ||learn-us-suits.framer.ai^$all
 ||learnioweb-metamasks-home.framer.ai^$all
+||liveapp-ledgrecdn.framer.ai^$all
 ||login-coinsqures.framer.ai^$all
 ||m-uphold-sso.framer.ai^$all
 ||manage-io-rabby.framer.ai^$all
@@ -255,6 +256,7 @@
 ||netcoiinswebapps.framer.ai^$all
 ||netkoens.framer.ai^$all
 ||nettcoins-logns.framer.ai^$all
+||ntcoinns.framer.ai^$all
 ||offc-al-trzrsuit.framer.ai^$all
 ||offical-trz-rsuit.framer.ai^$all
 ||official-extention.framer.ai^$all
@@ -266,6 +268,7 @@
 ||pages-trzrsuites.framer.ai^$all
 ||public-help-terezor.framer.ai^$all
 ||publicstart-trezo-io.framer.ai^$all
+||rab-bitx-io.framer.ai^$all
 ||rabbitx-exchang.framer.ai^$all
 ||rabbut-x.framer.ai^$all
 ||rabbyvault.framer.ai^$all
@@ -362,6 +365,7 @@
 ||trust-wallet-cdn.framer.ai^$all
 ||trust-wallet-extensn.framer.ai^$all
 ||trustwailet.framer.ai^$all
+||trustwalletextensions.framer.ai^$all
 ||trusty.framer.ai^$all
 ||truzr-brige.framer.ai^$all
 ||trzar-hard-wallet.framer.ai^$all
@@ -382,6 +386,7 @@
 ||us-trezur-suite.framer.ai^$all
 ||use-ndaxapps.framer.ai^$all
 ||user-ndaxcdn.framer.ai^$all
+||userportals.framer.ai^$all
 ||view-bridge-a-trzr.framer.ai^$all
 ||web-trzor-wallet-io.framer.ai^$all
 ||web3-eoxdus.framer.ai^$all
@@ -406,10 +411,13 @@
 ||bitbuy.mythex.ai^$all
 ||bitbuylogln.mythex.ai^$all
 ||ca-bitbuy.mythex.ai^$all
+||exodus-extension.mythex.ai^$all
 ||extnsions-cdn.mythex.ai^$all
 ||extnsions-rabbyy.mythex.ai^$all
 ||getrabby-apps.mythex.ai^$all
+||home-laceapps-ext.mythex.ai^$all
 ||iorabby-extension.mythex.ai^$all
+||lace-apps-extension.mythex.ai^$all
 ||rabbie.mythex.ai^$all
 ||rabby.mythex.ai^$all
 ||rabbyext-vault.mythex.ai^$all
@@ -425,6 +433,7 @@
 ||home-rabbywallet.relumesite.ai^$all
 ||hub-yoroi.relumesite.ai^$all
 ||itrustcapital.relumesite.ai^$all
+||lace-io.relumesite.ai^$all
 ||lace-io-extension.relumesite.ai^$all
 ||lacewallet.relumesite.ai^$all
 ||ledgrlive-desktop.relumesite.ai^$all
@@ -432,6 +441,7 @@
 ||rabbi-io.relumesite.ai^$all
 ||rabbi-io-extension.relumesite.ai^$all
 ||rabby-wallet.relumesite.ai^$all
+||ssomynetcoinsappcdn.relumesite.ai^$all
 ||startio-trezo.relumesite.ai^$all
 ||startseternl.relumesite.ai^$all
 ||suites-trozr.relumesite.ai^$all
@@ -440,6 +450,7 @@
 ||upheldappcdm.relumesite.ai^$all
 ||upholdappcdn.relumesite.ai^$all
 ||upholdhq.relumesite.ai^$all
+||web-yoroi.relumesite.ai^$all
 ||senpia.ai^$all
 ||demo.simotech.ai^$all
 ||kraken.simotech.ai^$all
@@ -802,6 +813,7 @@
 ||base-bridge.app^$all
 ||base-invoice.app^$all
 ||com-etarnal-web.base44.app^$all
+||en-coinsquare-c.base44.app^$all
 ||eternl-wallet-hub.base44.app^$all
 ||kyb.base44.app^$all
 ||suiteapps-trezencdn.base44.app^$all
@@ -1043,6 +1055,7 @@
 ||sso-uphuld-x-auth.created.app^$all
 ||start-live-io.created.app^$all
 ||start-uphuld-en.created.app^$all
+||starten-ledgrcdn.created.app^$all
 ||trust-org.created.app^$all
 ||trust-walt-ext.created.app^$all
 ||up-held-lggin-en-cloud.created.app^$all
@@ -1260,6 +1273,7 @@
 ||events-usepaid.app^$all
 ||events-xaman.app^$all
 ||app-jupiter.exaspark.app^$all
+||apps-exos-ext.exaspark.app^$all
 ||begin-jupitarwap.exaspark.app^$all
 ||ca-netcons.exaspark.app^$all
 ||en-upheldcdn.exaspark.app^$all
@@ -1426,6 +1440,7 @@
 ||greatvanth-geth.app^$all
 ||app-guarda.grigora.app^$all
 ||app-suite.grigora.app^$all
+||apps-laceweb.grigora.app^$all
 ||atomic-io.grigora.app^$all
 ||desktop-live-en.grigora.app^$all
 ||en-suitesapp.grigora.app^$all
@@ -1441,6 +1456,7 @@
 ||rabby-us.grigora.app^$all
 ||sso-upheldcdn.grigora.app^$all
 ||start-ledger.grigora.app^$all
+||starts-trezor.grigora.app^$all
 ||suite-started.grigora.app^$all
 ||suite-trezo.grigora.app^$all
 ||suiteapp-txor.grigora.app^$all
@@ -1770,24 +1786,52 @@
 ||migrates-alturatrade.app^$all
 ||minigame-metatap.app^$all
 ||mintledger.app^$all
+||app-rabby-extensions.mintlify.app^$all
 ||app-trust-extensions.mintlify.app^$all
+||apps-base-extension.mintlify.app^$all
+||apps-desktopcdn.mintlify.app^$all
 ||apps-extension-trust.mintlify.app^$all
 ||apps-extn-base.mintlify.app^$all
+||apps-livescdn.mintlify.app^$all
+||apps-phantom-extension.mintlify.app^$all
+||apps-rabbyy.mintlify.app^$all
+||apps-suitescdn.mintlify.app^$all
+||apps-trexorcdn-suite.mintlify.app^$all
 ||apps-trust-extension.mintlify.app^$all
 ||client-exodus.mintlify.app^$all
+||desktop-ldgrcdn.mintlify.app^$all
+||en-exods.mintlify.app^$all
 ||eng-exodus.mintlify.app^$all
+||eng-rabbyy.mintlify.app^$all
+||eternlwallet.mintlify.app^$all
+||ext-rabby-apps.mintlify.app^$all
 ||global-base-extcdn.mintlify.app^$all
+||global-jaxxcdn.mintlify.app^$all
+||home-lacecdn.mintlify.app^$all
 ||koinbase-extension.mintlify.app^$all
+||lace-extension.mintlify.app^$all
 ||learn-rabbyext-apps.mintlify.app^$all
 ||live-ledger.mintlify.app^$all
+||more-rabby.mintlify.app^$all
 ||my-trust-extensions.mintlify.app^$all
 ||nav-phantom-extension.mintlify.app^$all
+||nav-rabbyy-ext.mintlify.app^$all
 ||nav-trust-extension.mintlify.app^$all
 ||phantam-extension.mintlify.app^$all
+||rabbyextensionn.mintlify.app^$all
+||rabyy-extension.mintlify.app^$all
 ||start-trust-extensions.mintlify.app^$all
+||started-ledgecdn.mintlify.app^$all
+||suite-trezoapps.mintlify.app^$all
+||suited-trexor.mintlify.app^$all
+||trade-rabbycdn.mintlify.app^$all
 ||trez-bridgecdn.mintlify.app^$all
+||trust-extensions.mintlify.app^$all
 ||user-laceapps.mintlify.app^$all
+||web-rabby-extension.mintlify.app^$all
 ||web-rabbyapps-cdn.mintlify.app^$all
+||web-trust-extensions.mintlify.app^$all
+||webstart-rabbyapps.mintlify.app^$all
 ||xaman.mintlify.app^$all
 ||mintswap.app^$all
 ||mira-net.app^$all
@@ -8526,6 +8570,8 @@
 ||teamsmeeting.app^$all
 ||teamsviewer.app^$all
 ||tectonic-finance.app^$all
+||app-ntcoincdn.teleporthq.app^$all
+||app-ntcoinscdn.teleporthq.app^$all
 ||app-startlivledger.teleporthq.app^$all
 ||app-suitecdn.teleporthq.app^$all
 ||app-uphouldsso.teleporthq.app^$all
@@ -8533,63 +8579,97 @@
 ||apps-bitbueyscdn.teleporthq.app^$all
 ||apps-bitsbuycdn.teleporthq.app^$all
 ||apps-guarda.teleporthq.app^$all
+||apps-krkenapp.teleporthq.app^$all
 ||apps-leadgerlivee.teleporthq.app^$all
+||apps-ledgelive.teleporthq.app^$all
+||apps-netconscdn.teleporthq.app^$all
+||apps-netcuinshub.teleporthq.app^$all
 ||apps-rabby.teleporthq.app^$all
+||apps-rabby-extension.teleporthq.app^$all
 ||apps-upheld.teleporthq.app^$all
 ||begin-laceapps.teleporthq.app^$all
 ||begin-trozriostart.teleporthq.app^$all
 ||bitbuy-appcdn.teleporthq.app^$all
+||bitbuy-appscdn.teleporthq.app^$all
 ||bitbuysapp.teleporthq.app^$all
 ||ca-coinsqaurcdn.teleporthq.app^$all
 ||cdn-ntcoins.teleporthq.app^$all
 ||coinsquare-ca.teleporthq.app^$all
+||cointracker.teleporthq.app^$all
 ||connect-ndxcdn.teleporthq.app^$all
+||desktop-ledgerapps.teleporthq.app^$all
 ||en-exo-duss.teleporthq.app^$all
 ||en-ntcoins-cdn.teleporthq.app^$all
+||en-sso-itrustcpital.teleporthq.app^$all
 ||en-yoroi.teleporthq.app^$all
 ||eng-extnsionwallts.teleporthq.app^$all
 ||eng-laceus.teleporthq.app^$all
 ||engupholuldapps.teleporthq.app^$all
 ||enupheldapps.teleporthq.app^$all
+||extension-rabbyy.teleporthq.app^$all
+||extension-trustcdn.teleporthq.app^$all
 ||extnsion-exodousapps.teleporthq.app^$all
 ||gaurda-apps.teleporthq.app^$all
+||getting-started.teleporthq.app^$all
+||global-jaxxcdn.teleporthq.app^$all
+||help-netcoins.teleporthq.app^$all
 ||help-upheldcdn.teleporthq.app^$all
 ||home-exdus.teleporthq.app^$all
+||home-rebbitx.teleporthq.app^$all
+||jaxx-webapps-liberty.teleporthq.app^$all
 ||lacewallet.teleporthq.app^$all
 ||ldgerliveapp-cdn.teleporthq.app^$all
+||learn-eternl-get.teleporthq.app^$all
 ||learn-exodus-en-us.teleporthq.app^$all
 ||learn-extensoin-exods.teleporthq.app^$all
+||ledgorliveapps.teleporthq.app^$all
+||lognn-ndxappcdn.teleporthq.app^$all
+||logon-ndaxxapps.teleporthq.app^$all
 ||logon-ndexcdn.teleporthq.app^$all
 ||logon-ndxcdn.teleporthq.app^$all
+||logon-ndxxcdn.teleporthq.app^$all
 ||my-bitbuy-app.teleporthq.app^$all
+||my-bitbuyappcdn.teleporthq.app^$all
+||my-ndaxapps.teleporthq.app^$all
 ||my-upheldcdn.teleporthq.app^$all
 ||my-uphouldcdn.teleporthq.app^$all
+||ndax-cdn.teleporthq.app^$all
 ||ndax-cdn-applogn.teleporthq.app^$all
 ||ndaxcdn-appscdn.teleporthq.app^$all
 ||new-ndaxapps.teleporthq.app^$all
 ||new-netcoiincdn.teleporthq.app^$all
 ||ntcoinsapp.teleporthq.app^$all
 ||nttcoinns.teleporthq.app^$all
+||sso-coinsqurecdn.teleporthq.app^$all
+||sso-exoduswalldcdn.teleporthq.app^$all
 ||sso-guarda.teleporthq.app^$all
+||sso-itrusstcapital.teleporthq.app^$all
 ||sso-ledgerlive.teleporthq.app^$all
+||sso-ndex.teleporthq.app^$all
 ||sso-ndxxappcdn.teleporthq.app^$all
+||sso-upheld.teleporthq.app^$all
 ||sso-uphold-cdn.teleporthq.app^$all
 ||sso-uphouldapps.teleporthq.app^$all
 ||sso-uphouldcdn.teleporthq.app^$all
+||ssoappuphhldssocdn.teleporthq.app^$all
 ||ssoennetcoinsapp.teleporthq.app^$all
 ||ssoi-upheldapps.teleporthq.app^$all
+||suite-trezo.teleporthq.app^$all
+||suite-trezoapps.teleporthq.app^$all
 ||suite-trezrapps.teleporthq.app^$all
 ||suite-trzorr.teleporthq.app^$all
 ||suiteapp-trezur.teleporthq.app^$all
 ||trezo-started.teleporthq.app^$all
 ||trust-extension.teleporthq.app^$all
 ||trzrsuites.teleporthq.app^$all
+||upheld-cdn.teleporthq.app^$all
 ||upheldcdn.teleporthq.app^$all
 ||upheldusa.teleporthq.app^$all
 ||uphelpsso.teleporthq.app^$all
 ||uphold-cdn.teleporthq.app^$all
 ||uphold-loginaccount.teleporthq.app^$all
 ||upholdappcdn.teleporthq.app^$all
+||upholds.teleporthq.app^$all
 ||upsso-uphouldapps.teleporthq.app^$all
 ||usupheldapps.teleporthq.app^$all
 ||web-ndexxappcdn.teleporthq.app^$all
@@ -10362,6 +10442,7 @@
 ||mintcampaign3.vercel.app^$all
 ||mintcampaign5.vercel.app^$all
 ||mintest-phi.vercel.app^$all
+||mintify-alpha.vercel.app^$all
 ||mintopenseapronow7.vercel.app^$all
 ||mismates27272.vercel.app^$all
 ||misty-dune-6457.vercel.app^$all
@@ -11547,6 +11628,7 @@
 ||ledger-login-support.wasmer.app^$all
 ||ledgerr-loginn-app.wasmer.app^$all
 ||netcojns-login.wasmer.app^$all
+||official-trust-browser.wasmer.app^$all
 ||rabbywallet.wasmer.app^$all
 ||rabbyweb.wasmer.app^$all
 ||secure-exodus-w.wasmer.app^$all
@@ -11862,6 +11944,7 @@
 ||appexploreuphold.zapier.app^$all
 ||appnetcoines.zapier.app^$all
 ||appscoinsnet.zapier.app^$all
+||appsntcoins.zapier.app^$all
 ||appsupholld.zapier.app^$all
 ||apptrust.zapier.app^$all
 ||bitbuy-apps.zapier.app^$all
@@ -11913,9 +11996,11 @@
 ||nav-endaxn.zapier.app^$all
 ||nav-exxodus.zapier.app^$all
 ||nav-ndaax.zapier.app^$all
+||nav-netttcoin.zapier.app^$all
 ||naw-ndaxx.zapier.app^$all
 ||nd-ax-lgin.zapier.app^$all
 ||ndx-io.zapier.app^$all
+||ndxx-nav-io.zapier.app^$all
 ||net-co-inlog.zapier.app^$all
 ||netcins-eng.zapier.app^$all
 ||netcins-us.zapier.app^$all
@@ -11939,6 +12024,7 @@
 ||smart-coin.zapier.app^$all
 ||sso-uphold.zapier.app^$all
 ||start-ledgren.zapier.app^$all
+||started-ntcoinapp.zapier.app^$all
 ||startedio-trezox.zapier.app^$all
 ||suitesapp.zapier.app^$all
 ||support-net-coinapp.zapier.app^$all
@@ -18318,6 +18404,7 @@
 ||bozei.cloud^$all
 ||apps-metamsk-extension.builder.cloud^$all
 ||apps-phantom-extension.builder.cloud^$all
+||apps-rabby-extension.builder.cloud^$all
 ||cdn-lace-extension.builder.cloud^$all
 ||extension-metamask-en.builder.cloud^$all
 ||metamask-browse.builder.cloud^$all
@@ -25385,6 +25472,7 @@
 ||app-user-extension.b12sites.com^$all
 ||appcdnndaxx.b12sites.com^$all
 ||appmynetcoinapps.b12sites.com^$all
+||appnetcoins-cdn.b12sites.com^$all
 ||apps-jaxxweb.b12sites.com^$all
 ||apps-lacecdn.b12sites.com^$all
 ||apps-leacecdn.b12sites.com^$all
@@ -25394,6 +25482,7 @@
 ||apps-ndeex.b12sites.com^$all
 ||apps-ndexio.b12sites.com^$all
 ||apps-ndexs.b12sites.com^$all
+||apps-netcoin.b12sites.com^$all
 ||apps-netcoins.b12sites.com^$all
 ||apps-netcoinscdn.b12sites.com^$all
 ||apps-netcuinshub.b12sites.com^$all
@@ -25428,12 +25517,14 @@
 ||browser-base-wallet.b12sites.com^$all
 ||ca-coinsquare.b12sites.com^$all
 ||ca-coinsquarecdn.b12sites.com^$all
+||ca-ndax.b12sites.com^$all
 ||ca-ndaxcdn.b12sites.com^$all
 ||ca-ndex.b12sites.com^$all
 ||ca-ndexapp.b12sites.com^$all
 ||ca-netcoins.b12sites.com^$all
 ||ca-netcoinscdn.b12sites.com^$all
 ||cabitbuyapp.b12sites.com^$all
+||cdn-appuphold.b12sites.com^$all
 ||cdn-exodus-wallet-login.b12sites.com^$all
 ||cdn-netcoins.b12sites.com^$all
 ||cdn-suiteapps.b12sites.com^$all
@@ -25442,11 +25533,13 @@
 ||coinmarket-cap.b12sites.com^$all
 ||coinsquar-ca.b12sites.com^$all
 ||coinsquare.b12sites.com^$all
+||coinsquare-ca.b12sites.com^$all
 ||coinsquare-cdn.b12sites.com^$all
 ||cointracker-cdn.b12sites.com^$all
 ||dri-ftt.b12sites.com^$all
 ||drift-en.b12sites.com^$all
 ||drift-trade.b12sites.com^$all
+||en-jaxx-librety.b12sites.com^$all
 ||en-netcoin.b12sites.com^$all
 ||en-netcoins.b12sites.com^$all
 ||en-trezosuites.b12sites.com^$all
@@ -25468,6 +25561,7 @@
 ||help-bitbuy.b12sites.com^$all
 ||help-coinsquarecdn.b12sites.com^$all
 ||help-exodus-web.b12sites.com^$all
+||help-exodusweb.b12sites.com^$all
 ||help-itrustcapital.b12sites.com^$all
 ||help-ndexio.b12sites.com^$all
 ||help-netcoins.b12sites.com^$all
@@ -25476,13 +25570,16 @@
 ||home-exodus.b12sites.com^$all
 ||home-exodus-cdn.b12sites.com^$all
 ||home-extensions-lace.b12sites.com^$all
+||home-jacxlibrtty-cdn.b12sites.com^$all
 ||home-jaxx-cdn.b12sites.com^$all
 ||hub-exoduscdn.b12sites.com^$all
 ||hub-jaxcdn-librtty.b12sites.com^$all
 ||hub-netcoins.b12sites.com^$all
 ||intro-base-extension.b12sites.com^$all
+||intro-jaxxlibertycdn.b12sites.com^$all
 ||io-rabbyapps-nav.b12sites.com^$all
 ||io-suiteapps.b12sites.com^$all
+||itrust-capital.b12sites.com^$all
 ||itrustcapital.b12sites.com^$all
 ||itrustcapital-en.b12sites.com^$all
 ||itrustcapital-us.b12sites.com^$all
@@ -25503,6 +25600,7 @@
 ||log-itrustcapital.b12sites.com^$all
 ||login-bitvavo.b12sites.com^$all
 ||logon-ndaxapps.b12sites.com^$all
+||more-rabbycdn.b12sites.com^$all
 ||my-bitbuyappcdn.b12sites.com^$all
 ||my-desktopcdn.b12sites.com^$all
 ||my-extension-rabby.b12sites.com^$all
@@ -25527,6 +25625,7 @@
 ||netcoins-cdn.b12sites.com^$all
 ||netcoinsappcdn.b12sites.com^$all
 ||netcoinsapps.b12sites.com^$all
+||netcoinsioapp.b12sites.com^$all
 ||new-exods-ext.b12sites.com^$all
 ||new-extension-rabby.b12sites.com^$all
 ||nnetcoins.b12sites.com^$all
@@ -25538,6 +25637,7 @@
 ||preview-suiteapps.b12sites.com^$all
 ||sign-cointracker.b12sites.com^$all
 ||sso-cointrcker.b12sites.com^$all
+||sso-itrust-capital.b12sites.com^$all
 ||sso-itrustcapital-cdn.b12sites.com^$all
 ||sso-rabby.b12sites.com^$all
 ||sso-uphlodcdn.b12sites.com^$all
@@ -25565,6 +25665,7 @@
 ||us-home-jaxxcdn.b12sites.com^$all
 ||us-krakenapp.b12sites.com^$all
 ||us-upheld.b12sites.com^$all
+||use-ndax.b12sites.com^$all
 ||use-ndaxapps.b12sites.com^$all
 ||users-suiteapp.b12sites.com^$all
 ||web-exods.b12sites.com^$all
@@ -25574,6 +25675,7 @@
 ||web-home-coinbase.b12sites.com^$all
 ||web-jaxlibrty-cdn.b12sites.com^$all
 ||web-jaxxlibertyio.b12sites.com^$all
+||web-ndexxappcdn.b12sites.com^$all
 ||web-rabbycdn.b12sites.com^$all
 ||web-suites.b12sites.com^$all
 ||web3-extension.b12sites.com^$all
@@ -34135,7 +34237,9 @@
 ||grandwin7.com^$all
 ||graniteassets.com^$all
 ||chain1ink.graphy.com^$all
+||defillama.graphy.com^$all
 ||etherscanx.graphy.com^$all
+||skymoney.graphy.com^$all
 ||solscan.graphy.com^$all
 ||trustwallet0889.graphy.com^$all
 ||uniswap.graphy.com^$all
@@ -37888,6 +37992,8 @@
 ||movingchiwithlea.com^$all
 ||mox-ledger.com^$all
 ||mozawin.com^$all
+||ndax-app-login.mozellosite.com^$all
+||portal-ndax-eng.mozellosite.com^$all
 ||mozu888.com^$all
 ||mpolymarket.com^$all
 ||mpvgention.com^$all
@@ -38082,6 +38188,7 @@
 ||app----bitbuy-----ca---cdn.mystrikingly.com^$all
 ||approbinhoodlogin.mystrikingly.com^$all
 ||azure-coinsmrt-eng.mystrikingly.com^$all
+||coensmart-ca.mystrikingly.com^$all
 ||coim-base-pro-log.mystrikingly.com^$all
 ||coinbasebitcoin.mystrikingly.com^$all
 ||coinbaseprologg2.mystrikingly.com^$all
@@ -43287,7 +43394,9 @@
 ||appstart-ledgrcdn.squarespace.com^$all
 ||claude-download.squarespace.com^$all
 ||iostarts-trexor.squarespace.com^$all
+||iostarts-trexorcdn.squarespace.com^$all
 ||started-iotrexor.squarespace.com^$all
+||starteden-ledgr.squarespace.com^$all
 ||starten-trexor.squarespace.com^$all
 ||startio-trexor.squarespace.com^$all
 ||fleurhood-fun.sr-vc.com^$all
@@ -45377,6 +45486,7 @@
 ||tugarantiavital.com^$all
 ||tumblio.com^$all
 ||lidofinance.tumblr.com^$all
+||olympusdao5.tumblr.com^$all
 ||tumblrstaff.com^$all
 ||tunerose.com^$all
 ||tunnel-fundingv8.com^$all
@@ -47310,6 +47420,8 @@
 ||webexteammeeting.com^$all
 ||webfdappq.com^$all
 ||webfirelightmainnet.com^$all
+||auth-netcoins--com-n--nav.design.webflow.com^$all
+||my-login-robinhood-auth.design.webflow.com^$all
 ||webggg.com^$all
 ||webhubrectify.com^$all
 ||webinar-google.com^$all
@@ -47510,10 +47622,13 @@
 ||wivoth-trading.com^$all
 ||access-magic-eden.wixsite.com^$all
 ||app-lace-extensions.wixsite.com^$all
+||app-rabby-extensions.wixsite.com^$all
 ||app-suite-web.wixsite.com^$all
 ||app-trzrsuit-cdn.wixsite.com^$all
 ||appmynetcoinapps.wixsite.com^$all
+||appnetconiscdn.wixsite.com^$all
 ||apps-atomicio.wixsite.com^$all
+||apps-jecxx-libarty.wixsite.com^$all
 ||apps-lace-webcdn.wixsite.com^$all
 ||apps-laceweb-cdn.wixsite.com^$all
 ||apps-lacewllet.wixsite.com^$all
@@ -47522,6 +47637,7 @@
 ||apps-pancake-apps.wixsite.com^$all
 ||apps-rabbyextencdn.wixsite.com^$all
 ||apps-rainbowcdn.wixsite.com^$all
+||apps-suite-cdn.wixsite.com^$all
 ||apps-suite-web.wixsite.com^$all
 ||apps-suitecdn.wixsite.com^$all
 ||apps-suiteng-hub.wixsite.com^$all
@@ -47544,6 +47660,8 @@
 ||betsabe311.wixsite.com^$all
 ||blockstream-jade.wixsite.com^$all
 ||blocktram-hardwre.wixsite.com^$all
+||browser-trustext-app.wixsite.com^$all
+||cdn-jaxx-librety.wixsite.com^$all
 ||cdn-lace-webapps.wixsite.com^$all
 ||cdn-rabbyext-apps.wixsite.com^$all
 ||crypto9961.wixsite.com^$all
@@ -47559,6 +47677,7 @@
 ||en-atomic.wixsite.com^$all
 ||en-atomicwalllet.wixsite.com^$all
 ||en-ioappstart.wixsite.com^$all
+||en-lacewallet.wixsite.com^$all
 ||en-lacewallets.wixsite.com^$all
 ||en-rabby-webext.wixsite.com^$all
 ||en-rainbow-wallet.wixsite.com^$all
@@ -47585,6 +47704,8 @@
 ||exodus-webstart.wixsite.com^$all
 ||explore-trust-ext.wixsite.com^$all
 ||ext-lacecdn-apps.wixsite.com^$all
+||ext-rabby-apps.wixsite.com^$all
+||gateway-exxodus.wixsite.com^$all
 ||get-atomic.wixsite.com^$all
 ||get-eternl.wixsite.com^$all
 ||get-eternlcdn.wixsite.com^$all
@@ -47593,6 +47714,7 @@
 ||get-rabby-extensions.wixsite.com^$all
 ||global-base-extcdn.wixsite.com^$all
 ||global-bse-extcdn.wixsite.com^$all
+||global-jaxx-cdn.wixsite.com^$all
 ||global-jaxxcdn.wixsite.com^$all
 ||global-jaxxcdn-apps.wixsite.com^$all
 ||global-trustapps.wixsite.com^$all
@@ -47601,6 +47723,7 @@
 ||hkvbtips.wixsite.com^$all
 ||home-iojaxxapps.wixsite.com^$all
 ||home-jaxx-apps.wixsite.com^$all
+||home-jaxxapps-cdn.wixsite.com^$all
 ||home-jaxxcdn-apps.wixsite.com^$all
 ||home-jaxxlibery-apps.wixsite.com^$all
 ||home-jaxxlibrety-cdn.wixsite.com^$all
@@ -47611,11 +47734,15 @@
 ||home-trustapps-cdn.wixsite.com^$all
 ||home-trustext-web.wixsite.com^$all
 ||hub-atomic-en.wixsite.com^$all
+||hub-eternlwallet.wixsite.com^$all
 ||hub-laceapp-cdn.wixsite.com^$all
 ||hubbase-extensions.wixsite.com^$all
 ||ioweb-rabbycdn.wixsite.com^$all
+||jaxx-libretycdn.wixsite.com^$all
+||jaxx-libretycdn-apps.wixsite.com^$all
 ||jaxxlibertyy.wixsite.com^$all
 ||jebscc.wixsite.com^$all
+||lace-st.wixsite.com^$all
 ||learn-eternl-cdn.wixsite.com^$all
 ||learn-eternl-get.wixsite.com^$all
 ||learn-magic-eden.wixsite.com^$all
@@ -47624,6 +47751,7 @@
 ||learn-trustweb-ext.wixsite.com^$all
 ||ledgerlive.wixsite.com^$all
 ||leesadaisyhyip.wixsite.com^$all
+||live-desktopapp.wixsite.com^$all
 ||live-jaxxapps-cdn.wixsite.com^$all
 ||live-jaxxlibretycdn.wixsite.com^$all
 ||live-jupiter-apps.wixsite.com^$all
@@ -47650,6 +47778,7 @@
 ||open-lace-webext.wixsite.com^$all
 ||open-laceapps-webext.wixsite.com^$all
 ||open-rabby-extension.wixsite.com^$all
+||org-rabbyext-apps.wixsite.com^$all
 ||page-jaxlibrtty.wixsite.com^$all
 ||platform-trustt-ext.wixsite.com^$all
 ||public-base-extcd.wixsite.com^$all
@@ -47664,6 +47793,7 @@
 ||setup-yoroiwllet.wixsite.com^$all
 ||sso-my-upheld.wixsite.com^$all
 ||sso-ndax-cdn.wixsite.com^$all
+||sso-upheld-cdn.wixsite.com^$all
 ||sso-uphldapps.wixsite.com^$all
 ||sso-uphlelds.wixsite.com^$all
 ||sso-uphodcdn.wixsite.com^$all
@@ -47673,13 +47803,18 @@
 ||started-etrnlcdn.wixsite.com^$all
 ||suite-apps-cdn.wixsite.com^$all
 ||suite-trerzoapps.wixsite.com^$all
+||suite-trexorscdn.wixsite.com^$all
 ||suite-trezo-app.wixsite.com^$all
+||suite-trezosapps.wixsite.com^$all
 ||suite-trezur.wixsite.com^$all
 ||suite-trxroapps.wixsite.com^$all
 ||suiteapp-trexorscdn.wixsite.com^$all
+||suited-trexorcdn.wixsite.com^$all
 ||suited-trexorscdn.wixsite.com^$all
 ||suited-trrazorcdn.wixsite.com^$all
 ||suited-trxorscdn.wixsite.com^$all
+||suitesso-trexorcdn.wixsite.com^$all
+||suitesso-trexorscdn.wixsite.com^$all
 ||suitesso-trzorr.wixsite.com^$all
 ||support-atomicc.wixsite.com^$all
 ||tech-rabby-extension.wixsite.com^$all
@@ -47701,6 +47836,7 @@
 ||web-rabbyapps-cdn.wixsite.com^$all
 ||web-rabbyext-apps.wixsite.com^$all
 ||web-rabbywallet-cdn.wixsite.com^$all
+||web-suite-apps.wixsite.com^$all
 ||web-suites.wixsite.com^$all
 ||web-us-rebby.wixsite.com^$all
 ||web3-en-rabby.wixsite.com^$all
@@ -47763,6 +47899,7 @@
 ||account-laceshome.wixstudio.com^$all
 ||accrebby-extnsions.wixstudio.com^$all
 ||accrebby-extnsons.wixstudio.com^$all
+||accweb-jxxlibrtty.wixstudio.com^$all
 ||add-lace.wixstudio.com^$all
 ||add-lace-apps.wixstudio.com^$all
 ||add-rabby.wixstudio.com^$all
@@ -47773,6 +47910,7 @@
 ||agency-bridge.wixstudio.com^$all
 ||ai-bitestamp.wixstudio.com^$all
 ||ai-krakeen-nav.wixstudio.com^$all
+||ai-laceappscdn.wixstudio.com^$all
 ||aouth-rubbyio.wixstudio.com^$all
 ||aouthupholdscdn.wixstudio.com^$all
 ||app-exedesweb.wixstudio.com^$all
@@ -47915,6 +48053,7 @@
 ||apps-jaxlibretynav.wixstudio.com^$all
 ||apps-jaxx-libetty.wixstudio.com^$all
 ||apps-jaxx-librety.wixstudio.com^$all
+||apps-jaxxlberty-io.wixstudio.com^$all
 ||apps-jaxxlibarty.wixstudio.com^$all
 ||apps-jaxxlibertyapp.wixstudio.com^$all
 ||apps-jaxxlibertyapps.wixstudio.com^$all
@@ -47923,6 +48062,7 @@
 ||apps-jaxxlibrety-io.wixstudio.com^$all
 ||apps-jaxxlibretynav.wixstudio.com^$all
 ||apps-jaxxweb.wixstudio.com^$all
+||apps-jexlibrtyy.wixstudio.com^$all
 ||apps-jupiiter.wixstudio.com^$all
 ||apps-jupittrcdn.wixstudio.com^$all
 ||apps-koiinbase.wixstudio.com^$all
@@ -48135,6 +48275,7 @@
 ||appsnetcoinnnscdn.wixstudio.com^$all
 ||appsnetconiscdn.wixstudio.com^$all
 ||appsnetcuincdn.wixstudio.com^$all
+||appsokkxwalllt.wixstudio.com^$all
 ||appsokxwalllt.wixstudio.com^$all
 ||appsrabby-extension.wixstudio.com^$all
 ||appsrabby-iostart.wixstudio.com^$all
@@ -48143,6 +48284,7 @@
 ||appsrabyextension.wixstudio.com^$all
 ||appsrobin-huden.wixstudio.com^$all
 ||appsroboinhood.wixstudio.com^$all
+||appss-trzoosuite.wixstudio.com^$all
 ||appssnetcouin.wixstudio.com^$all
 ||appsso-jaxxlabrity.wixstudio.com^$all
 ||appstart-rabbycdn.wixstudio.com^$all
@@ -48191,6 +48333,7 @@
 ||authetoro.wixstudio.com^$all
 ||authmyrobinhoud.wixstudio.com^$all
 ||authrobihhoodcdn.wixstudio.com^$all
+||authrobin-hoodcdn.wixstudio.com^$all
 ||authstart-trezor.wixstudio.com^$all
 ||axiomtrade.wixstudio.com^$all
 ||bascloud-extnsions.wixstudio.com^$all
@@ -48298,6 +48441,7 @@
 ||bitbuy-en-ca.wixstudio.com^$all
 ||bitbuy-nav-ca.wixstudio.com^$all
 ||bitbuye-users.wixstudio.com^$all
+||bitbuyen-logon.wixstudio.com^$all
 ||bitbuyhelp.wixstudio.com^$all
 ||bitbuylog-us.wixstudio.com^$all
 ||bitbuyy-us.wixstudio.com^$all
@@ -48334,6 +48478,7 @@
 ||browser-extnsionscdn.wixstudio.com^$all
 ||browser-koinbas-extn.wixstudio.com^$all
 ||browser-koinextnsion.wixstudio.com^$all
+||browser-lace-eng.wixstudio.com^$all
 ||browser-lacedn.wixstudio.com^$all
 ||browser-masksso.wixstudio.com^$all
 ||browser-metamask-io.wixstudio.com^$all
@@ -48380,6 +48525,7 @@
 ||cdn-iorabbyapps.wixstudio.com^$all
 ||cdn-metamsk-ext.wixstudio.com^$all
 ||cdn-rabbyapps.wixstudio.com^$all
+||cdnappuphold.wixstudio.com^$all
 ||cdnmetamaskext.wixstudio.com^$all
 ||cdnstrted-metamsk.wixstudio.com^$all
 ||cdntrust-extensions.wixstudio.com^$all
@@ -48494,6 +48640,7 @@
 ||connect-jaxx-liberty.wixstudio.com^$all
 ||connect-koinbase-ext.wixstudio.com^$all
 ||connect-kukoin.wixstudio.com^$all
+||connect-laceng.wixstudio.com^$all
 ||connect-lacextensn.wixstudio.com^$all
 ||connect-metamaask.wixstudio.com^$all
 ||connect-metamaaskext.wixstudio.com^$all
@@ -48525,10 +48672,12 @@
 ||console-qoinext.wixstudio.com^$all
 ||contactrobinhoodsupp.wixstudio.com^$all
 ||could-netscoinsapp.wixstudio.com^$all
+||creditrobinhood.wixstudio.com^$all
 ||cryptocoins01.wixstudio.com^$all
 ||dashboard-coinbse.wixstudio.com^$all
 ||dashboard-metamask.wixstudio.com^$all
 ||dashboard-monpaycdn.wixstudio.com^$all
+||debannk.wixstudio.com^$all
 ||defi-rabbyycdn.wixstudio.com^$all
 ||desktop-basecoin.wixstudio.com^$all
 ||desktop-en-lacecdn.wixstudio.com^$all
@@ -48585,6 +48734,7 @@
 ||en-cointkr.wixstudio.com^$all
 ||en-download-livee.wixstudio.com^$all
 ||en-eng-exods.wixstudio.com^$all
+||en-etora-apps.wixstudio.com^$all
 ||en-ettarro-io.wixstudio.com^$all
 ||en-ettoro-us.wixstudio.com^$all
 ||en-ex-odus.wixstudio.com^$all
@@ -48621,6 +48771,7 @@
 ||en-jaxxlibretiy.wixstudio.com^$all
 ||en-jaxxlibretyapps.wixstudio.com^$all
 ||en-jaxxlibrtyy.wixstudio.com^$all
+||en-jaxxlibrtyyapps.wixstudio.com^$all
 ||en-koinbasewallet.wixstudio.com^$all
 ||en-krakuncdn.wixstudio.com^$all
 ||en-krkken-apps.wixstudio.com^$all
@@ -48664,6 +48815,7 @@
 ||en-trzor-suiteapps.wixstudio.com^$all
 ||en-trzoreapps.wixstudio.com^$all
 ||en-trzro-io-strt.wixstudio.com^$all
+||en-us-coinsmart.wixstudio.com^$all
 ||en-us-jaxlibartty.wixstudio.com^$all
 ||en-us-jaxxliberty.wixstudio.com^$all
 ||en-us-laceapps.wixstudio.com^$all
@@ -48709,6 +48861,7 @@
 ||eng-iojaxx-librety.wixstudio.com^$all
 ||eng-iorabbycdn.wixstudio.com^$all
 ||eng-jaaxlibrety.wixstudio.com^$all
+||eng-jacx-iolibarty.wixstudio.com^$all
 ||eng-jaxlibarty-cd.wixstudio.com^$all
 ||eng-jaxlibertty.wixstudio.com^$all
 ||eng-jaxliberttyapps.wixstudio.com^$all
@@ -48817,13 +48970,16 @@
 ||etoru-apps.wixstudio.com^$all
 ||etrnlio.wixstudio.com^$all
 ||ettor-en.wixstudio.com^$all
+||ettor-eng.wixstudio.com^$all
 ||ettoro-auths.wixstudio.com^$all
+||ettoro-us.wixstudio.com^$all
 ||ettoro-zap.wixstudio.com^$all
 ||ex-coinbase-extensn.wixstudio.com^$all
 ||ex-en-odus-ext.wixstudio.com^$all
 ||ex-odus-extn.wixstudio.com^$all
 ||ex-odusappcdn.wixstudio.com^$all
 ||ex0dusapp.wixstudio.com^$all
+||exatension-raby-io.wixstudio.com^$all
 ||exedousapp.wixstudio.com^$all
 ||exeduso-en.wixstudio.com^$all
 ||exiodus-web-connect.wixstudio.com^$all
@@ -48841,6 +48997,7 @@
 ||exodusweb-3wallet.wixstudio.com^$all
 ||exodusweb-connect.wixstudio.com^$all
 ||exodusweb-starts.wixstudio.com^$all
+||expert-dydax.wixstudio.com^$all
 ||expert-dydx.wixstudio.com^$all
 ||explor-metmsken.wixstudio.com^$all
 ||explore-exods-home.wixstudio.com^$all
@@ -48896,6 +49053,7 @@
 ||extension-iotrust.wixstudio.com^$all
 ||extension-iotrustcdn.wixstudio.com^$all
 ||extension-koin-base.wixstudio.com^$all
+||extension-lace-us.wixstudio.com^$all
 ||extension-metamask-g.wixstudio.com^$all
 ||extension-metamsken.wixstudio.com^$all
 ||extension-metamsksso.wixstudio.com^$all
@@ -49156,6 +49314,7 @@
 ||home-jaxlibertycdn.wixstudio.com^$all
 ||home-jaxx-libertycdn.wixstudio.com^$all
 ||home-jaxxapps.wixstudio.com^$all
+||home-jaxxcdn.wixstudio.com^$all
 ||home-jaxxlibarty.wixstudio.com^$all
 ||home-jaxxlibertyapps.wixstudio.com^$all
 ||home-jaxxlibertycdn.wixstudio.com^$all
@@ -49170,6 +49329,7 @@
 ||home-lace-account.wixstudio.com^$all
 ||home-lace-appscdn.wixstudio.com^$all
 ||home-lace-appsio.wixstudio.com^$all
+||home-laceapp-io.wixstudio.com^$all
 ||home-laceappscdn.wixstudio.com^$all
 ||home-laceappsio.wixstudio.com^$all
 ||home-laceappsstart.wixstudio.com^$all
@@ -49320,10 +49480,12 @@
 ||homes-jupiiterr.wixstudio.com^$all
 ||homes-juupiter.wixstudio.com^$all
 ||homes-lacecdn.wixstudio.com^$all
+||homes-meteora.wixstudio.com^$all
 ||homes-miteora.wixstudio.com^$all
 ||homes-monpaay.wixstudio.com^$all
 ||homes-veldromee.wixstudio.com^$all
 ||homes-velodrme.wixstudio.com^$all
+||homesbitbuyapps.wixstudio.com^$all
 ||homestart-exodu.wixstudio.com^$all
 ||homestart-lacecdn.wixstudio.com^$all
 ||homestart-trezr.wixstudio.com^$all
@@ -49348,6 +49510,7 @@
 ||hub-ettorro.wixstudio.com^$all
 ||hub-exodeus.wixstudio.com^$all
 ||hub-laceappscdn.wixstudio.com^$all
+||hub-meta-musmk.wixstudio.com^$all
 ||hub-neetcoins.wixstudio.com^$all
 ||hub-netcoin-apps.wixstudio.com^$all
 ||hub-netcoin-goapps.wixstudio.com^$all
@@ -49471,6 +49634,7 @@
 ||ioapps-exodus-web.wixstudio.com^$all
 ||ioapps-jaxx-liberty.wixstudio.com^$all
 ||ioapps-jaxxlibrety.wixstudio.com^$all
+||ioapps-lacecdn.wixstudio.com^$all
 ||ioapps-rabby.wixstudio.com^$all
 ||ioapps-rabbyy.wixstudio.com^$all
 ||ioapps-rabbyy-ext.wixstudio.com^$all
@@ -49545,6 +49709,7 @@
 ||jacxxio-liberty-apps.wixstudio.com^$all
 ||jacxxliberty.wixstudio.com^$all
 ||jacxxpage.wixstudio.com^$all
+||jacxxsso-librety.wixstudio.com^$all
 ||jaxweb-librtty.wixstudio.com^$all
 ||jaxweb-librty.wixstudio.com^$all
 ||jaxx-eng-liberty.wixstudio.com^$all
@@ -49556,12 +49721,15 @@
 ||jaxx-libertyapps.wixstudio.com^$all
 ||jaxx-libretty-apps.wixstudio.com^$all
 ||jaxx-librety.wixstudio.com^$all
+||jaxx-librety-appsio.wixstudio.com^$all
 ||jaxx-libretyapps.wixstudio.com^$all
 ||jaxx-myapps-liberty.wixstudio.com^$all
 ||jaxx-nav-liberty.wixstudio.com^$all
 ||jaxx-page-liberty.wixstudio.com^$all
 ||jaxx-startio-liberty.wixstudio.com^$all
 ||jaxx-webapps-liberty.wixstudio.com^$all
+||jaxxiberty-home-apps.wixstudio.com^$all
+||jaxxio-libarty.wixstudio.com^$all
 ||jaxxio-librety-apps.wixstudio.com^$all
 ||jaxxleblity.wixstudio.com^$all
 ||jaxxlibarty.wixstudio.com^$all
@@ -49578,6 +49746,7 @@
 ||jaxxlibertyyy.wixstudio.com^$all
 ||jaxxlibrety-apps.wixstudio.com^$all
 ||jaxxlibretyy.wixstudio.com^$all
+||jexliberty.wixstudio.com^$all
 ||jexview-librty.wixstudio.com^$all
 ||kaken-support.wixstudio.com^$all
 ||keplrwalllet.wixstudio.com^$all
@@ -49676,6 +49845,7 @@
 ||lace-exten.wixstudio.com^$all
 ||lace-extensio-apps.wixstudio.com^$all
 ||lace-extension.wixstudio.com^$all
+||lace-home.wixstudio.com^$all
 ||lace-homepage.wixstudio.com^$all
 ||lace-new-apps.wixstudio.com^$all
 ||lace-webapps.wixstudio.com^$all
@@ -49690,6 +49860,7 @@
 ||lacex-home-apps.wixstudio.com^$all
 ||lacexc.wixstudio.com^$all
 ||lacextension.wixstudio.com^$all
+||laciocdn-apps.wixstudio.com^$all
 ||lacs-nav.wixstudio.com^$all
 ||ldger-appstartscdn.wixstudio.com^$all
 ||ldgr-cm-started.wixstudio.com^$all
@@ -49724,11 +49895,13 @@
 ||learn-rabbyy-ext.wixstudio.com^$all
 ||learn-sso-phant.wixstudio.com^$all
 ||learn-trezstar.wixstudio.com^$all
+||learn-velodrm.wixstudio.com^$all
 ||learn-velodrome.wixstudio.com^$all
 ||learn-web3exduos.wixstudio.com^$all
 ||learnbase-extensions.wixstudio.com^$all
 ||learncdn-rabbyapps.wixstudio.com^$all
 ||learnexoduscdn.wixstudio.com^$all
+||learnext-lacecdn.wixstudio.com^$all
 ||learnkraknwebcdnio.wixstudio.com^$all
 ||learnmetamaskcdn.wixstudio.com^$all
 ||learnmetamksapps.wixstudio.com^$all
@@ -49744,6 +49917,7 @@
 ||liv-desktop.wixstudio.com^$all
 ||liv-ledge.wixstudio.com^$all
 ||live-engall-liv.wixstudio.com^$all
+||live-ens.wixstudio.com^$all
 ||live-iio-enrabyycdn.wixstudio.com^$all
 ||live-iorabbyapps.wixstudio.com^$all
 ||live-jaxxlibertyapps.wixstudio.com^$all
@@ -49756,6 +49930,7 @@
 ||liveapps-ldgercdn.wixstudio.com^$all
 ||liveapps-ledgras.wixstudio.com^$all
 ||liveapps-rabbycdn.wixstudio.com^$all
+||liveen-ldgre.wixstudio.com^$all
 ||liveeng-ldgre.wixstudio.com^$all
 ||livejaxxliberty-apps.wixstudio.com^$all
 ||livemobile-en.wixstudio.com^$all
@@ -49784,6 +49959,7 @@
 ||lognmetamsk.wixstudio.com^$all
 ||logon-apps-ndaxxcdn.wixstudio.com^$all
 ||logon-appsnaddx.wixstudio.com^$all
+||logon-coensmrt.wixstudio.com^$all
 ||logon-ledgrapps.wixstudio.com^$all
 ||logon-moonpaycdn.wixstudio.com^$all
 ||logon-ndaxio-apps.wixstudio.com^$all
@@ -49941,6 +50117,8 @@
 ||my-jaxx-libertyapps.wixstudio.com^$all
 ||my-jaxxlibertyapps.wixstudio.com^$all
 ||my-jaxxlibertycdn.wixstudio.com^$all
+||my-jaxxlibrety-eng.wixstudio.com^$all
+||my-jaxxlibretyapps.wixstudio.com^$all
 ||my-kraken.wixstudio.com^$all
 ||my-krken.wixstudio.com^$all
 ||my-krkenn.wixstudio.com^$all
@@ -50039,6 +50217,7 @@
 ||nav-dydxswapp.wixstudio.com^$all
 ||nav-en-etaaro.wixstudio.com^$all
 ||nav-enjaxxlibrety.wixstudio.com^$all
+||nav-ettoroo.wixstudio.com^$all
 ||nav-ettrocdn.wixstudio.com^$all
 ||nav-exodusweb.wixstudio.com^$all
 ||nav-extension-apps.wixstudio.com^$all
@@ -50068,6 +50247,7 @@
 ||nav-ittrrustcaptal.wixstudio.com^$all
 ||nav-jacxlbarty.wixstudio.com^$all
 ||nav-jaxlibertyapps.wixstudio.com^$all
+||nav-jaxlibrty.wixstudio.com^$all
 ||nav-jaxx-librety.wixstudio.com^$all
 ||nav-jaxxliberty.wixstudio.com^$all
 ||nav-jaxxliberty-apps.wixstudio.com^$all
@@ -50172,6 +50352,7 @@
 ||netcoens.wixstudio.com^$all
 ||netcoiinswebapps.wixstudio.com^$all
 ||netcoincdn.wixstudio.com^$all
+||netcooins-cdnapps.wixstudio.com^$all
 ||nettcoiins-log.wixstudio.com^$all
 ||nettcoins-logns.wixstudio.com^$all
 ||new-base-extensins.wixstudio.com^$all
@@ -50289,6 +50470,7 @@
 ||official-trustcdn-en.wixstudio.com^$all
 ||official-zerion.wixstudio.com^$all
 ||officialkraken.wixstudio.com^$all
+||officials-coinsmart.wixstudio.com^$all
 ||officials-metamsk.wixstudio.com^$all
 ||officialsuiteapps.wixstudio.com^$all
 ||offline-bitbuyapp.wixstudio.com^$all
@@ -50367,6 +50549,7 @@
 ||page-metmaskcdn.wixstudio.com^$all
 ||page-metmasksso.wixstudio.com^$all
 ||page-metmskcdn.wixstudio.com^$all
+||page-metmskweb.wixstudio.com^$all
 ||page-moonpaycdn.wixstudio.com^$all
 ||page-rabby-home.wixstudio.com^$all
 ||page-rabbyus.wixstudio.com^$all
@@ -50434,6 +50617,7 @@
 ||platform-rabbyus.wixstudio.com^$all
 ||platform-rabbyweb.wixstudio.com^$all
 ||platform-rabbyycdn.wixstudio.com^$all
+||platform-rabbyyio.wixstudio.com^$all
 ||platform-robinhood.wixstudio.com^$all
 ||platform-rubby.wixstudio.com^$all
 ||platform-trxosuites.wixstudio.com^$all
@@ -50516,6 +50700,7 @@
 ||ravvyextension.wixstudio.com^$all
 ||read-extension-base.wixstudio.com^$all
 ||rebayio-extnsions.wixstudio.com^$all
+||rebb-itx.wixstudio.com^$all
 ||rebbayview-extnsions.wixstudio.com^$all
 ||rebbextmsions.wixstudio.com^$all
 ||rebbextnsions.wixstudio.com^$all
@@ -50616,8 +50801,10 @@
 ||ssokrakonappcdn.wixstudio.com^$all
 ||ssomnetcoinapp.wixstudio.com^$all
 ||ssomy-bittbycdn.wixstudio.com^$all
+||ssomy-ndaxxcdn.wixstudio.com^$all
 ||ssomyappupheldcdn.wixstudio.com^$all
 ||ssomyappupphldcdn.wixstudio.com^$all
+||ssomybitbuyapcdn.wixstudio.com^$all
 ||ssomydydxxcdn.wixstudio.com^$all
 ||ssomyexodsappcdn.wixstudio.com^$all
 ||ssomylaceextension.wixstudio.com^$all
@@ -50698,6 +50885,7 @@
 ||started-io-metmask-m.wixstudio.com^$all
 ||started-laceapps.wixstudio.com^$all
 ||started-laceecdn.wixstudio.com^$all
+||started-laceiocdn.wixstudio.com^$all
 ||started-ledggr.wixstudio.com^$all
 ||started-metamsk-io.wixstudio.com^$all
 ||started-metamskapps.wixstudio.com^$all
@@ -50781,6 +50969,7 @@
 ||startweb-exeduso.wixstudio.com^$all
 ||staten-metamaskext.wixstudio.com^$all
 ||store-chromextension.wixstudio.com^$all
+||strat-iorabbyapps.wixstudio.com^$all
 ||strt-appslive.wixstudio.com^$all
 ||strtapp-eng.wixstudio.com^$all
 ||strted-io-trexor.wixstudio.com^$all
@@ -50819,6 +51008,7 @@
 ||suitesappss-trrezor.wixstudio.com^$all
 ||suiteseapps-trexor.wixstudio.com^$all
 ||suitesentrez.wixstudio.com^$all
+||suitesso-trexorio.wixstudio.com^$all
 ||suitesso-trezro.wixstudio.com^$all
 ||suitesso-trzapps.wixstudio.com^$all
 ||suitsapp-trexeoor.wixstudio.com^$all
@@ -50868,6 +51058,7 @@
 ||trade-ca-bitbuy.wixstudio.com^$all
 ||trade-ca-bitbuys.wixstudio.com^$all
 ||trade-ennadexio.wixstudio.com^$all
+||trade-ettoro.wixstudio.com^$all
 ||trade-exodscdn.wixstudio.com^$all
 ||trade-itrst-capital.wixstudio.com^$all
 ||trade-krakancdn.wixstudio.com^$all
@@ -50952,6 +51143,7 @@
 ||trrust-extensionn.wixstudio.com^$all
 ||trrust-extnsion.wixstudio.com^$all
 ||trust-apps-extension.wixstudio.com^$all
+||trust-capital-logi.wixstudio.com^$all
 ||trust-extension-apps.wixstudio.com^$all
 ||trust-extensions.wixstudio.com^$all
 ||trust-metmskio.wixstudio.com^$all
@@ -51036,6 +51228,7 @@
 ||use-metamask-ext.wixstudio.com^$all
 ||use-metamask-extensi.wixstudio.com^$all
 ||use-metmaskcdn.wixstudio.com^$all
+||use-ndaxapp.wixstudio.com^$all
 ||use-ndaxapps.wixstudio.com^$all
 ||use-ndaxca.wixstudio.com^$all
 ||use-ndaxcdn.wixstudio.com^$all
@@ -51102,6 +51295,7 @@
 ||view-eternlio.wixstudio.com^$all
 ||view-exdusext.wixstudio.com^$all
 ||view-itrst-capital.wixstudio.com^$all
+||view-jaxlibrtty.wixstudio.com^$all
 ||view-jaxx-libertty.wixstudio.com^$all
 ||view-koin-extension.wixstudio.com^$all
 ||view-koinbase-apps.wixstudio.com^$all
@@ -51171,6 +51365,7 @@
 ||web3wallet-exodus.wixstudio.com^$all
 ||webapp-base-coinbase.wixstudio.com^$all
 ||webapp-coinbase.wixstudio.com^$all
+||webapp-iojaxxlibrety.wixstudio.com^$all
 ||webapp-jacxlibarty.wixstudio.com^$all
 ||webapp-jaxx.wixstudio.com^$all
 ||webapp-ledgr.wixstudio.com^$all
@@ -51187,6 +51382,7 @@
 ||webapps-iorabby-en.wixstudio.com^$all
 ||webapps-iorabby-ext.wixstudio.com^$all
 ||webapps-iorabbycdn.wixstudio.com^$all
+||webapps-iorabbyy.wixstudio.com^$all
 ||webapps-jaxliberty.wixstudio.com^$all
 ||webapps-jaxxlibrety.wixstudio.com^$all
 ||webapps-jaxxlibrtty.wixstudio.com^$all
@@ -51348,6 +51544,7 @@
 ||woostevv-hk.com^$all
 ||wordllibertyfinancial.com^$all
 ||appenkrypt.wordpress.com^$all
+||bitkeepwallets.wordpress.com^$all
 ||caoinsmartlogin.wordpress.com^$all
 ||chainlinklogiin.wordpress.com^$all
 ||chainlinklugiin.wordpress.com^$all
@@ -51376,6 +51573,7 @@
 ||coinsmartlogines.wordpress.com^$all
 ||coinsmartlogins.wordpress.com^$all
 ||coinsmartlogn.wordpress.com^$all
+||coinsmartlogo.wordpress.com^$all
 ||coinsmartrade.wordpress.com^$all
 ||coinsmmartlogin0.wordpress.com^$all
 ||coinsmrtloginus.wordpress.com^$all
@@ -51432,6 +51630,7 @@
 ||raydiumexchange.wordpress.com^$all
 ||redotpaycard.wordpress.com^$all
 ||shibaswap2.wordpress.com^$all
+||tahoowalletexteension.wordpress.com^$all
 ||tahowallet.wordpress.com^$all
 ||tahowalletx.wordpress.com^$all
 ||traderjoexyz1.wordpress.com^$all
@@ -53375,6 +53574,7 @@
 ||bitby-io.hashnode.dev^$all
 ||butbuy.hashnode.dev^$all
 ||ca-bitbuy.hashnode.dev^$all
+||coin-square.hashnode.dev^$all
 ||coins-mart.hashnode.dev^$all
 ||coinsmart.hashnode.dev^$all
 ||coinsmarts.hashnode.dev^$all
@@ -53400,6 +53600,7 @@
 ||nav-kucoiinapps.hashnode.dev^$all
 ||netcoin.hashnode.dev^$all
 ||online-bitbuyapp.hashnode.dev^$all
+||rainbow-ext.hashnode.dev^$all
 ||rainbow-us.hashnode.dev^$all
 ||ssobitbuyappscdn.hashnode.dev^$all
 ||ssobitbycdn.hashnode.dev^$all
@@ -83593,6 +83794,7 @@
 ||doc----wallettconnect.gitbook.io^$all
 ||doc-cdn-trezzor--doc.gitbook.io^$all
 ||doc-trzzor-cdn.gitbook.io^$all
+||docs----walet-connect.gitbook.io^$all
 ||docs---trezon---cdn.gitbook.io^$all
 ||docs-apps-trezr.gitbook.io^$all
 ||docs-cdn-mew.gitbook.io^$all
@@ -84448,6 +84650,7 @@
 ||adelmustafa94.github.io^$all
 ||aerodrome-finances.github.io^$all
 ||aerodrome-finence.github.io^$all
+||aerodromefinance.github.io^$all
 ||akshat-gupta658.github.io^$all
 ||all-bridge.github.io^$all
 ||allbridgecores.github.io^$all
@@ -84498,6 +84701,7 @@
 ||binance-co.github.io^$all
 ||biswaqp.github.io^$all
 ||bitmixlist.github.io^$all
+||bitwey.github.io^$all
 ||blast-cross-chain-bridge.github.io^$all
 ||blockdag-network.github.io^$all
 ||blur-blur-nft.github.io^$all
@@ -84512,6 +84716,7 @@
 ||bridge-optimism.github.io^$all
 ||bridge-scroll.github.io^$all
 ||bridge-to-blast.github.io^$all
+||bridge-to-mantle.github.io^$all
 ||bridge-to-polygon.github.io^$all
 ||bsc5can.github.io^$all
 ||bscsacn.github.io^$all
@@ -84531,6 +84736,7 @@
 ||coredao-stake.github.io^$all
 ||cronos-bridge.github.io^$all
 ||curveswap.github.io^$all
+||dappradar-airdrop.github.io^$all
 ||dappradar-dex.github.io^$all
 ||dappsolutions.github.io^$all
 ||darrenli6.github.io^$all
@@ -84577,6 +84783,7 @@
 ||etherscanapi.github.io^$all
 ||etherscanexplorer1.github.io^$all
 ||ethersscan.github.io^$all
+||ethervscan.github.io^$all
 ||everstake-page.github.io^$all
 ||exodus-wallet-auth.github.io^$all
 ||f0tx444.github.io^$all
@@ -84667,6 +84874,7 @@
 ||melvingoodman7507.github.io^$all
 ||mempol-space.github.io^$all
 ||mempoolspaecs.github.io^$all
+||mendi-financa.github.io^$all
 ||mendi-finence.github.io^$all
 ||metahall.github.io^$all
 ||metamask-update.github.io^$all
@@ -84706,6 +84914,7 @@
 ||optimism-swap.github.io^$all
 ||orbiterfi-nance.github.io^$all
 ||orbiterfin-ance.github.io^$all
+||orca-solana.github.io^$all
 ||orca-trada.github.io^$all
 ||org694.github.io^$all
 ||owltofinance.github.io^$all
@@ -84735,6 +84944,7 @@
 ||pepeunchainned.github.io^$all
 ||phantomwalletsupport.github.io^$all
 ||poly-market-login.github.io^$all
+||polyganscan.github.io^$all
 ||polygomscan.github.io^$all
 ||polygon-bridge.github.io^$all
 ||polygonnwallet.github.io^$all
@@ -84751,6 +84961,7 @@
 ||polymarket-usa.github.io^$all
 ||pooccoin.github.io^$all
 ||poocoin-site.github.io^$all
+||poolygon.github.io^$all
 ||poonamdevi00059-sudo.github.io^$all
 ||portal-metamask-view.github.io^$all
 ||poseidon0211-hub.github.io^$all
@@ -84796,6 +85007,7 @@
 ||scroll-cross-chain-bridge.github.io^$all
 ||seratusjutalgi.github.io^$all
 ||shadow-xchange.github.io^$all
+||shiabaswap.github.io^$all
 ||shiba-swop.github.io^$all
 ||shibaswa.github.io^$all
 ||shibaswqp.github.io^$all
@@ -84834,6 +85046,7 @@
 ||staking-eth.github.io^$all
 ||staking-plasma-xpl.github.io^$all
 ||stargaaze.github.io^$all
+||stargatef-inance.github.io^$all
 ||station-money.github.io^$all
 ||station-tarra.github.io^$all
 ||station-terra-money.github.io^$all
@@ -84849,6 +85062,7 @@
 ||swintus44.github.io^$all
 ||synccswap.github.io^$all
 ||syngswap.github.io^$all
+||synqswap.github.io^$all
 ||te11a-station.github.io^$all
 ||tensornft.github.io^$all
 ||ter-rastation.github.io^$all
@@ -84856,6 +85070,7 @@
 ||terra-station-monay.github.io^$all
 ||terra-station0.github.io^$all
 ||terra-stations.github.io^$all
+||terrastation-money.github.io^$all
 ||tezetyrweter-ops.github.io^$all
 ||theajack.github.io^$all
 ||tornadocash-v2.github.io^$all
@@ -84865,8 +85080,10 @@
 ||treder-joe-xyz.github.io^$all
 ||trezorwaallet.github.io^$all
 ||tronlinc.github.io^$all
+||tronlink-extansion.github.io^$all
 ||tronsca-n.github.io^$all
 ||tronscan-trx.github.io^$all
+||tronscan-usa.github.io^$all
 ||tronscanh.github.io^$all
 ||trouscan.github.io^$all
 ||trusstwelt.github.io^$all
@@ -84907,6 +85124,7 @@
 ||web-kaminofinance.github.io^$all
 ||web-polymarket.github.io^$all
 ||web-polymarket-login.github.io^$all
+||web3-shibarium.github.io^$all
 ||wedckiness-cyber.github.io^$all
 ||world-liberty-financiel.github.io^$all
 ||worldclerk.github.io^$all
@@ -84925,6 +85143,7 @@
 ||www-relaybridge.github.io^$all
 ||www-shibaswep.github.io^$all
 ||www-spooky-swep.github.io^$all
+||www-spookyswep.github.io^$all
 ||www-station-terra.github.io^$all
 ||www-station-terra-money.github.io^$all
 ||www-station-terras.github.io^$all
@@ -85266,6 +85485,7 @@
 ||en-live-desktop.readme.io^$all
 ||en-startlive.readme.io^$all
 ||en-trexorstart.readme.io^$all
+||en-yorroixapp.readme.io^$all
 ||en-yorroixcdn.readme.io^$all
 ||eng-atomic.readme.io^$all
 ||eng-startladgar.readme.io^$all
@@ -85303,6 +85523,7 @@
 ||live-desktopapp.readme.io^$all
 ||live-desktopcdn.readme.io^$all
 ||live-en-deskapp.readme.io^$all
+||live-en-desktop.readme.io^$all
 ||live-en-ledgr.readme.io^$all
 ||live-iorabby-extension.readme.io^$all
 ||liveapp-desktop.readme.io^$all
@@ -85316,11 +85537,13 @@
 ||power-eternl.readme.io^$all
 ||project-liveledgr.readme.io^$all
 ||rabby.readme.io^$all
+||setup-desktop.readme.io^$all
 ||setup-desktoplive.readme.io^$all
 ||setup-ledgrapp.readme.io^$all
 ||setup-livedesktop.readme.io^$all
 ||setup-trexor.readme.io^$all
 ||setup-trezrostart.readme.io^$all
+||setup-yoroiwllet.readme.io^$all
 ||startden-ledgre.readme.io^$all
 ||started-io.readme.io^$all
 ||started-live.readme.io^$all
@@ -87788,6 +88011,7 @@
 ||ensou.link^$all
 ||consenchain.eth.link^$all
 ||based.ambivert.linea.eth.link^$all
+||tornadocash.eth.link^$all
 ||tornadocashcommunity.eth.link^$all
 ||tornadoweb.eth.link^$all
 ||flare-networks.link^$all
@@ -91162,6 +91386,7 @@
 ||onchain-dex.me^$all
 ||ondofinance.me^$all
 ||shivam92.onelink.me^$all
+||doc-kracn-log.onepage.me^$all
 ||onlinemeetinginvite.me^$all
 ||opensea-home.me^$all
 ||osejp-vip.me^$all
@@ -91261,6 +91486,7 @@
 ||eng-krakencdn.framer.media^$all
 ||eng-metamsk-logon.framer.media^$all
 ||ennetcoinsapp.framer.media^$all
+||ennetcoinsapps.framer.media^$all
 ||enusexodus.framer.media^$all
 ||enusupholdappweb.framer.media^$all
 ||file-coinextension.framer.media^$all
@@ -91307,7 +91533,9 @@
 ||ssnet-coinsapp.framer.media^$all
 ||sso-uphold-eng.framer.media^$all
 ||sso-uphweld.framer.media^$all
+||ssoapp-huldapp.framer.media^$all
 ||ssoappuphhldssocdn.framer.media^$all
+||ssoennetcoinsapp.framer.media^$all
 ||ssoupeholdcdn.framer.media^$all
 ||started-eternlus.framer.media^$all
 ||startio-trejor-io.framer.media^$all
@@ -91320,8 +91548,10 @@
 ||us-en-trzor-hardware.framer.media^$all
 ||us-ledgger-live.framer.media^$all
 ||use-ndaxca.framer.media^$all
+||use-ndaxxapps.framer.media^$all
 ||user-ndaxapps.framer.media^$all
 ||user-ndaxcdn.framer.media^$all
+||usnetcoin.framer.media^$all
 ||usnetcoins.framer.media^$all
 ||wallet-io-rabby.framer.media^$all
 ||walletrabby.framer.media^$all
@@ -98135,6 +98365,8 @@
 ||dashboard.proximity.page^$all
 ||rainbet.page^$all
 ||safepal.page^$all
+||ensuietapp.start.page^$all
+||gamdomcasino1.start.page^$all
 ||coinbase-dashboard.tess.page^$all
 ||token2049.page^$all
 ||mettamaskexumsion.unicornplatform.page^$all
@@ -103110,6 +103342,7 @@
 ||moonpaylogin.my.canva.site^$all
 ||rabywllet.my.canva.site^$all
 ||robinhoodlogii.my.canva.site^$all
+||tradestation-logi.my.canva.site^$all
 ||trazer-io-web.my.canva.site^$all
 ||trezorsuite-app.my.canva.site^$all
 ||xummwalletextension.my.canva.site^$all
@@ -103614,6 +103847,7 @@
 ||spiritswap.site^$all
 ||acces-coinsmart-log-en.square.site^$all
 ||access-htx-page.square.site^$all
+||access-netcoiinss.square.site^$all
 ||access-netcoin.square.site^$all
 ||assets-netcoin-en.square.site^$all
 ||assets-start-io.square.site^$all
@@ -103621,6 +103855,7 @@
 ||author-start-trezor.square.site^$all
 ||authstrt-terezor.square.site^$all
 ||authu-coin-base-secure-us.square.site^$all
+||biitkeeep-com.square.site^$all
 ||bitkeep-com.square.site^$all
 ||bitstamp-bitstamp-learn.square.site^$all
 ||bitunix-g-com.square.site^$all
@@ -103643,6 +103878,7 @@
 ||com-bitkeep-com.square.site^$all
 ||connect-metamasks-feq.square.site^$all
 ||connect-suites.square.site^$all
+||console-ndaxx-com.square.site^$all
 ||digital-trzo-start.square.site^$all
 ||edge-old-guite.square.site^$all
 ||en-aauth-coinmrt.square.site^$all
@@ -103693,6 +103929,7 @@
 ||htx-us-lgn.square.site^$all
 ||htx-wall-com.square.site^$all
 ||htxx-io-en.square.site^$all
+||identity-metamask-home.square.site^$all
 ||io-en-trezo.square.site^$all
 ||io-metamsk-chrome-ext.square.site^$all
 ||io-trezo-starts.square.site^$all
@@ -103748,6 +103985,7 @@
 ||secure-kraken-com-us.square.site^$all
 ||secure-trezor-iostart-webs.square.site^$all
 ||secure-trzo-start-us.square.site^$all
+||sign-in-itrstcptl.square.site^$all
 ||square-nddax-en-us.square.site^$all
 ||sso-trezor-secure-us.square.site^$all
 ||sso-trezr-secure-suite.square.site^$all
@@ -103842,6 +104080,7 @@
 ||welcome-exodus-cdn.square.site^$all
 ||welcome-trezorai-com.square.site^$all
 ||wellcome-nety-com.square.site^$all
+||xaman-wallt-extension.square.site^$all
 ||squidrouter.site^$all
 ||assets.login.coinbase.com.signin.sreman.site^$all
 ||images.login.coinbase.com.signin.sreman.site^$all
@@ -103858,6 +104097,7 @@
 ||sui-dapps.site^$all
 ||sundaelabs.site^$all
 ||web.sunswap.site^$all
+||rabbitx.super.site^$all
 ||trustwallet.supportcha.site^$all
 ||trustwallet.supportchathub.site^$all
 ||swapnear.site^$all
@@ -104064,6 +104304,7 @@
 ||ca-ndaxapps.apper.so^$all
 ||cloud-jupiter-apps.apper.so^$all
 ||cloud-web-ledger.apper.so^$all
+||coinsquar-app.apper.so^$all
 ||coinsquar-sso.apper.so^$all
 ||connect-metamsk.apper.so^$all
 ||desktop-ldgercdn.apper.so^$all
@@ -104167,6 +104408,7 @@
 ||sso-bitbuyapp.apper.so^$all
 ||sso-coinsquar.apper.so^$all
 ||sso-cointrker.apper.so^$all
+||sso-etoro.apper.so^$all
 ||sso-krakenapps.apper.so^$all
 ||sso-ndax.apper.so^$all
 ||sso-ndaxapps.apper.so^$all
@@ -104225,9 +104467,13 @@
 ||echo.rac.so^$all
 ||rewards-hylo.so^$all
 ||appextcdn.zite.so^$all
+||apps-livescdn.zite.so^$all
+||apps-trexorcdn.zite.so^$all
 ||extexodsapp.zite.so^$all
 ||help-magic-eden.zite.so^$all
+||itrsstcaptal.zite.so^$all
 ||us-lace.zite.so^$all
+||websuite-app.zite.so^$all
 ||huddle01.social^$all
 ||jandi.social^$all
 ||metamasks.social^$all
@@ -110064,9 +110310,11 @@
 ||fi-strategy-assistant-website.website^$all
 ||flaremainnet.website^$all
 ||acc-jaxxliberty.framer.website^$all
+||app-base-ext.framer.website^$all
 ||app-base-extension.framer.website^$all
 ||app-metamskextnsion.framer.website^$all
 ||apps-base-extensn.framer.website^$all
+||apps-extnsions-base.framer.website^$all
 ||apps-lace-extension.framer.website^$all
 ||apps-metamsk-get.framer.website^$all
 ||apps-netcuinsweb-nav.framer.website^$all
@@ -110191,6 +110439,8 @@
 ||sso-uphold-com-cdn-a-autth.framer.website^$all
 ||start-rabbyext-apps.framer.website^$all
 ||started-trexorapps.framer.website^$all
+||starting-jxxlibrtty.framer.website^$all
+||startinrabby-appsio.framer.website^$all
 ||suite-trezrcdn.framer.website^$all
 ||tangambase-web.framer.website^$all
 ||trezorr.framer.website^$all
@@ -110207,6 +110457,7 @@
 ||weapps-jaxxlibrety.framer.website^$all
 ||web-base-extension.framer.website^$all
 ||web-basedcdn.framer.website^$all
+||web-rabbyext-apps.framer.website^$all
 ||webapp-rabbyext.framer.website^$all
 ||webapps-laceextension.framer.website^$all
 ||webapps-rabby-ext.framer.website^$all
@@ -110307,6 +110558,7 @@
 ||farttogetherguide.wiki^$all
 ||firstpersonboxingguide.wiki^$all
 ||flippingishardwiki.wiki^$all
+||access-lace-apps.framer.wiki^$all
 ||apps-trezensuite.framer.wiki^$all
 ||cloud-trust-walet.framer.wiki^$all
 ||grass-dashboards.wiki^$all
