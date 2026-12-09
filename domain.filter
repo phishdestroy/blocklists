@@ -1403,6 +1403,7 @@
 ||get-flarenetworks.app^$all
 ||get-trustcard.app^$all
 ||get-usepaid.app^$all
+||get-zksync.app^$all
 ||getidentt.app^$all
 ||getmask.app^$all
 ||getpikashow.app^$all
@@ -1442,6 +1443,7 @@
 ||governance-zebec.app^$all
 ||governances-hyperfoundation.app^$all
 ||governances-xaman.app^$all
+||gowasabi.app^$all
 ||grandslamtoken.app^$all
 ||grassfoundation-vote.app^$all
 ||greatvanth-geth.app^$all
@@ -12579,6 +12581,7 @@
 ||trezor-us.at^$all
 ||trezorsuiteapp.at^$all
 ||tron-link.at^$all
+||tronlink-app.at^$all
 ||trustwallet-eng.at^$all
 ||trustwallet-us.at^$all
 ||trustwalletextension.at^$all
@@ -13065,6 +13068,7 @@
 ||5517.bet^$all
 ||airdrops.bet^$all
 ||back-pack.bet^$all
+||bc-game-india.bet^$all
 ||beastgames.bet^$all
 ||beastwin.bet^$all
 ||ogs.binanceapi.bet^$all
@@ -14445,6 +14449,7 @@
 ||river-vip.cam^$all
 ||river-we.cam^$all
 ||robin-bonus.cam^$all
+||rollbit.cam^$all
 ||rwa-btc.cam^$all
 ||rwa-eth.cam^$all
 ||rwa-xau.cam^$all
@@ -14576,6 +14581,7 @@
 ||birfost.casa^$all
 ||trustwallet.bitapp.casa^$all
 ||blacksbullsol.casa^$all
+||blockinspector.casa^$all
 ||bonsaidao.casa^$all
 ||btimex.casa^$all
 ||btirnex.casa^$all
@@ -14588,8 +14594,10 @@
 ||cygnusfinance.casa^$all
 ||d-yieldnest.casa^$all
 ||dao-app.casa^$all
+||defiobserver.casa^$all
 ||devwatchaudit.casa^$all
 ||dexcsreener-portfolio.casa^$all
+||dexinspector.casa^$all
 ||dydx-swap.casa^$all
 ||dyxd.casa^$all
 ||easytrust.casa^$all
@@ -14645,6 +14653,7 @@
 ||polyx.casa^$all
 ||portallogonapp.casa^$all
 ||potokcash.casa^$all
+||protocolradar.casa^$all
 ||qorpoworld.casa^$all
 ||rainbet.casa^$all
 ||rayduim-v4.casa^$all
@@ -14654,8 +14663,10 @@
 ||ssov.casa^$all
 ||ssv-v2.casa^$all
 ||ssv-v4-swap.casa^$all
+||stakinginspector.casa^$all
 ||sushiwsap.casa^$all
 ||swap-dodo.casa^$all
+||tokeninspector.casa^$all
 ||tonkeeper.casa^$all
 ||tronlink.casa^$all
 ||upheavalfi.casa^$all
@@ -14663,6 +14674,7 @@
 ||app.variational.casa^$all
 ||dashboard.variational.casa^$all
 ||vaultka-v4.casa^$all
+||vaultverdict.casa^$all
 ||velo-v2.casa^$all
 ||wigowsap.casa^$all
 ||wolinak-online.casa^$all
@@ -15419,6 +15431,7 @@
 ||icatrade.cc^$all
 ||m.igasiav.cc^$all
 ||imagsss.cc^$all
+||imtokem.cc^$all
 ||imtokenwallet.cc^$all
 ||infinitowallet.cc^$all
 ||inmate.cc^$all
@@ -16133,6 +16146,7 @@
 ||werkmate.cc^$all
 ||werknest.cc^$all
 ||whdgauiv.cc^$all
+||whir.cc^$all
 ||app.whitestake.cc^$all
 ||claim.whitestake.cc^$all
 ||ink-airdrop.whitestake.cc^$all
@@ -17299,6 +17313,7 @@
 ||zoomsystems.cfd^$all
 ||zoomus.cfd^$all
 ||3agmail.ch^$all
+||aavech.ch^$all
 ||analyticaltechnological.ch^$all
 ||app-hyperliquid.ch^$all
 ||bc-game.ch^$all
@@ -17319,6 +17334,7 @@
 ||nlaun.ch^$all
 ||dev-analytics.ori-ledger.ch^$all
 ||dev-sys.ori-ledger.ch^$all
+||pancakeswap.ch^$all
 ||polymarket-ch.ch^$all
 ||polymarketschweiz.ch^$all
 ||polymarketsuisse.ch^$all
@@ -19639,7 +19655,9 @@
 ||how-okx.com.cn^$all
 ||href-okx.com.cn^$all
 ||htx-hb.com.cn^$all
+||htx-official.com.cn^$all
 ||htx-ouyi.com.cn^$all
+||htx-pro.com.cn^$all
 ||huanying-phantom.com.cn^$all
 ||huo-bqd-whatssapp.com.cn^$all
 ||huo-huobi.com.cn^$all
@@ -19672,6 +19690,7 @@
 ||imtokengf.com.cn^$all
 ||imtokenhk.com.cn^$all
 ||imtokeni-application.com.cn^$all
+||imtokeni-internet.com.cn^$all
 ||imtokeni-web.com.cn^$all
 ||imtokens.com.cn^$all
 ||imtonken.com.cn^$all
@@ -19741,9 +19760,12 @@
 ||leqiutiyu-yahoo.com.cn^$all
 ||lets-okx.com.cn^$all
 ||letsc.com.cn^$all
+||letsipvpn.com.cn^$all
 ||letsm.com.cn^$all
+||letssevpn.com.cn^$all
 ||letsvpngw.com.cn^$all
 ||letsvpnklr.com.cn^$all
+||letsvpnns.com.cn^$all
 ||letszglseo.com.cn^$all
 ||lewan-google.com.cn^$all
 ||lewan-yahoo.com.cn^$all
@@ -21081,6 +21103,7 @@
 ||ledger-com-us.co^$all
 ||ledgermlatam.co^$all
 ||legder.co^$all
+||letsvpn-cn.co^$all
 ||pay.lidofinancesystems.co^$all
 ||liquidcell.co^$all
 ||live-pumpfun.co^$all
@@ -24853,6 +24876,7 @@
 ||aml-binance-check.com^$all
 ||aml-bit-scan.com^$all
 ||aml-botscanner.com^$all
+||aml-check-app.com^$all
 ||aml-check-free.com^$all
 ||aml-check24.com^$all
 ||aml-checker-bot.com^$all
@@ -24882,10 +24906,12 @@
 ||amlcryptoguard.com^$all
 ||amlcrystal.com^$all
 ||amlexplorer-service.com^$all
+||amlonce.com^$all
 ||amlonline-check.com^$all
 ||amlprobot.com^$all
 ||amlrevoke.com^$all
 ||amlripple.com^$all
+||amlriskbot.com^$all
 ||amlsbot.com^$all
 ||amlscancheck.com^$all
 ||amlscanner.com^$all
@@ -25961,6 +25987,7 @@
 ||bbqrepairoc.com^$all
 ||bbttbz.com^$all
 ||bbtzs8.com^$all
+||bc-game-italia.com^$all
 ||bc-game61.com^$all
 ||bcb-xau.com^$all
 ||bcb-xautelth.com^$all
@@ -25979,10 +26006,12 @@
 ||bceincheck.com^$all
 ||bcgame-airdrop.com^$all
 ||bcgame-casinos-india.com^$all
+||bcgame-gr.com^$all
 ||bcgame-mx.com^$all
 ||bcgame-pl.com^$all
 ||bcgame-s.com^$all
 ||bcgame-sport.com^$all
+||bcgame-uk.com^$all
 ||bcgame1-online-in.com^$all
 ||bcgameaussie.com^$all
 ||bcgamebrasil.com^$all
@@ -26417,6 +26446,7 @@
 ||bitpiecpb.com^$all
 ||bitpienc.com^$all
 ||bitpieon.com^$all
+||bitpiepe.com^$all
 ||bitpiepie.com^$all
 ||bitpieqa.com^$all
 ||bitpiewallettrade.com^$all
@@ -28104,6 +28134,7 @@
 ||cmoueh.com^$all
 ||cmpnd-apps.com^$all
 ||cmta-trade.com^$all
+||cn-coinw.com^$all
 ||cn-thinkmarkets.com^$all
 ||cn-trustwallet.com^$all
 ||blokchain.cn.com^$all
@@ -28704,6 +28735,7 @@
 ||coinomireviewpolicy.com^$all
 ||coinomize-mixer.com^$all
 ||coinomize1.com^$all
+||coinomizebtc.com^$all
 ||coinomizebtcmix.com^$all
 ||coinomizemixer.com^$all
 ||coinomy-security.com^$all
@@ -31444,6 +31476,7 @@
 ||donotreply-google.com^$all
 ||dooar-dex.com^$all
 ||doom-sol.com^$all
+||doomagic.com^$all
 ||dooosde.com^$all
 ||dooosen.com^$all
 ||dooriex.com^$all
@@ -35141,6 +35174,7 @@
 ||hyprlquid.com^$all
 ||hyps3.com^$all
 ||hyps4.com^$all
+||hypurfi.com^$all
 ||hypurrfl.com^$all
 ||hypurrsliquids.com^$all
 ||hyrperlend.com^$all
@@ -35639,6 +35673,7 @@
 ||iopcob.com^$all
 ||ios-bitpie.com^$all
 ||iotadesktopwallet.com^$all
+||iotastorage.com^$all
 ||iowuruoowoowtuurit.com^$all
 ||ipo-xstocksfi.com^$all
 ||ipoxstocksfi.com^$all
@@ -35744,6 +35779,7 @@
 ||itokenscan.com^$all
 ||itokentrade.com^$all
 ||itosuitcase.com^$all
+||itroobet.com^$all
 ||itservices-curvefinancial.com^$all
 ||itupa.com^$all
 ||iupsnetworks.com^$all
@@ -35894,6 +35930,7 @@
 ||joinmeetingsinvites.com^$all
 ||joinmeetlive.com^$all
 ||joinmeetrue.com^$all
+||joinoin-whatsapp.com^$all
 ||joinonline-meeting.com^$all
 ||joinpumpfun.com^$all
 ||joinsmeetinginvites.com^$all
@@ -36773,6 +36810,7 @@
 ||letsbonk-fun.com^$all
 ||letsmeetus.com^$all
 ||letsvpn-ai.com^$all
+||letsvpn-zh-cn.com^$all
 ||letsvpnen.com^$all
 ||letsvpnofficial.com^$all
 ||levelup-digitala.com^$all
@@ -39815,6 +39853,7 @@
 ||phase2flare.com^$all
 ||phatom-apps.com^$all
 ||phceo.com^$all
+||pheasant-network.com^$all
 ||philanthropy-making.com^$all
 ||phntom-apps.com^$all
 ||phoenixdexjt.com^$all
@@ -41621,6 +41660,7 @@
 ||raynbet.com^$all
 ||rayprosecure.com^$all
 ||forum.raytracerchallenge.com^$all
+||razer-synapse.com^$all
 ||rbc-montreal.com^$all
 ||rbc2faonlineregistration.com^$all
 ||rbc889.com^$all
@@ -42358,10 +42398,12 @@
 ||roobet-eng.com^$all
 ||roobet-england.com^$all
 ||roobet-inr.com^$all
+||roobet-italia.com^$all
 ||roobet-play.com^$all
 ||roobet-review.com^$all
 ||roobet-romania.com^$all
 ||roobet-us.com^$all
+||roobetcasinoitalia.com^$all
 ||roobetofficials.com^$all
 ||roobetting.com^$all
 ||roobetuk.com^$all
@@ -43166,6 +43208,7 @@
 ||slotocash-casino.com^$all
 ||slotocash-online.com^$all
 ||slotocashbonuscodes.com^$all
+||slotocashcasino-ca.com^$all
 ||slotocashmobile.com^$all
 ||slotoroplay.com^$all
 ||slotscome.com^$all
@@ -43272,6 +43315,7 @@
 ||sol-bonus-site.com^$all
 ||sol-canada.com^$all
 ||sol-casinocanada.com^$all
+||sol-casinos-germany.com^$all
 ||sol-coincomms.com^$all
 ||sol-communities.com^$all
 ||sol-connect-center.com^$all
@@ -43582,6 +43626,7 @@
 ||ssksigortasorgulama.com^$all
 ||sso-enrollment.com^$all
 ||ssozoomevents.com^$all
+||ssushia.com^$all
 ||ssusshi.com^$all
 ||ssvvapp.com^$all
 ||sswapuz.com^$all
@@ -43593,6 +43638,7 @@
 ||stack-deckcoin.com^$all
 ||stack-trust.com^$all
 ||stack-tw.com^$all
+||stacking-dao.com^$all
 ||stackvionretail.com^$all
 ||stader-labs.com^$all
 ||staff-google.com^$all
@@ -44224,6 +44270,7 @@
 ||metac.talentlinkpro-at.com^$all
 ||talk04eu.com^$all
 ||talk05eu.com^$all
+||talkin-whatsapp.com^$all
 ||talkonbase.com^$all
 ||tallercreativotenerife.com^$all
 ||tampercheck-ledger.com^$all
@@ -44232,6 +44279,7 @@
 ||tangem-app.com^$all
 ||tangem-debug.com^$all
 ||tangem-login.com^$all
+||tangemassist.com^$all
 ||tangemcover.com^$all
 ||tangemfix-webdapp.com^$all
 ||tangemscan.com^$all
@@ -52076,6 +52124,7 @@
 ||wwv-binance.com^$all
 ||wwvv-laedger.com^$all
 ||wwvv-lladgar-app.com^$all
+||www-app-whatsapp.com^$all
 ||www-cakewallet.com^$all
 ||www-changenow.com^$all
 ||www-ellipal.com^$all
@@ -53631,6 +53680,7 @@
 ||morphomarkets.com.de^$all
 ||onmicrosoft.com.de^$all
 ||onstream.com.de^$all
+||pino.com.de^$all
 ||polymarketdeutschland.com.de^$all
 ||polymarkt.com.de^$all
 ||rain-bet.com.de^$all
@@ -53652,6 +53702,7 @@
 ||roobetonline.com.de^$all
 ||roobets.com.de^$all
 ||roobetting.com.de^$all
+||sol-casino.com.de^$all
 ||tangem.com.de^$all
 ||xaman.com.de^$all
 ||kraken.commodis.de^$all
@@ -53754,11 +53805,14 @@
 ||rime-amazon.de^$all
 ||rollbit-casino.de^$all
 ||rollbitcasino.de^$all
+||roobet-de.de^$all
 ||sauletradevotrade.de^$all
 ||sg.schwaebischhall.de^$all
 ||screenlaicepslvitee.de^$all
 ||coinbase.soa.de^$all
+||solcasino-deutsch.de^$all
 ||solpot.de^$all
+||solscasino.de^$all
 ||speclaprlmevnlltve.de^$all
 ||support-coinbase.de^$all
 ||git.trezor-wallet.de^$all
@@ -77355,6 +77409,7 @@
 ||flashcrypto.exchange^$all
 ||flips.exchange^$all
 ||fluidswap.exchange^$all
+||gango.exchange^$all
 ||get-extended.exchange^$all
 ||gtcfx.exchange^$all
 ||habibicex.exchange^$all
@@ -77388,6 +77443,7 @@
 ||rainbet.exchange^$all
 ||ranggo.exchange^$all
 ||rangk.exchange^$all
+||rangl.exchange^$all
 ||rango-portal.exchange^$all
 ||ranho.exchange^$all
 ||rcketx.exchange^$all
@@ -78428,6 +78484,7 @@
 ||worldlibertyfinance.foundation^$all
 ||xrpdesk.foundation^$all
 ||xrpldesk.foundation^$all
+||a-ave.fr^$all
 ||adblock.fr^$all
 ||kuda-business-banking-app.apkcafe.fr^$all
 ||aresgalaxy.fr^$all
@@ -78500,6 +78557,7 @@
 ||base.via-internet.fr^$all
 ||wallet-scanner.fr^$all
 ||coinsmart.com.free^$all
+||upheld.com.free^$all
 ||streamyard.free^$all
 ||tw-card.free^$all
 ||0pump.fun^$all
@@ -81933,6 +81991,7 @@
 ||cricfyttv.in^$all
 ||cricfytvapp.in^$all
 ||cricfytvv.in^$all
+||criicfy.in^$all
 ||dapp-telco.in^$all
 ||discoverhow.in^$all
 ||docsend.in^$all
@@ -83409,6 +83468,7 @@
 ||leapwallet.ink^$all
 ||liodo.ink^$all
 ||liof.ink^$all
+||liquidhyp.ink^$all
 ||lnterface.ink^$all
 ||login-info.ink^$all
 ||lp-dao.ink^$all
@@ -86177,6 +86237,7 @@
 ||thelastdwarfs.io^$all
 ||thinkmarket.io^$all
 ||toboro.io^$all
+||tonwallet.io^$all
 ||tormixer.io^$all
 ||toswap.io^$all
 ||tr3nty.io^$all
@@ -87538,6 +87599,7 @@
 ||kuda-business-banking-app.apkcafe.it^$all
 ||audacity.it^$all
 ||near.vallesi.bazweb.it^$all
+||bc-game-online.it^$all
 ||97ee6.blogspot.it^$all
 ||contact-metamask-support.blogspot.it^$all
 ||metamaskchrme.blogspot.it^$all
@@ -87597,6 +87659,9 @@
 ||rainbetonline.it^$all
 ||rainbets.it^$all
 ||robetcasino.it^$all
+||roo-bet.it^$all
+||roobet-it.it^$all
+||roobet-italia.it^$all
 ||roobetitaly.it^$all
 ||sailorwear.it^$all
 ||scribus.it^$all
@@ -87620,6 +87685,7 @@
 ||vip.bitgetwalletapp.jp^$all
 ||coinbaseextenlogon.blogspot.jp^$all
 ||metamaskextensuon.blogspot.jp^$all
+||casino-stake.jp^$all
 ||mountroyal.co.jp^$all
 ||formlyx.jp^$all
 ||thinklab.gljz.jp^$all
@@ -90245,6 +90311,7 @@
 ||savefi-update.live^$all
 ||sayasolana.live^$all
 ||scanqrcode.live^$all
+||sceptreupdate.live^$all
 ||schedule-ms-invite.live^$all
 ||scottyaichain.live^$all
 ||sddaxszccszxf.live^$all
@@ -91250,6 +91317,7 @@
 ||shisushi.lol^$all
 ||sitepreview.lol^$all
 ||sixseveencas.lol^$all
+||skinclub.lol^$all
 ||skival.lol^$all
 ||sky99exchange.lol^$all
 ||skyexchange.lol^$all
@@ -92985,6 +93053,7 @@
 ||casedetails-bitstamp.net^$all
 ||casino-gamdom.net^$all
 ||casino-rainbet.net^$all
+||casino-stake.net^$all
 ||casinorainbet.net^$all
 ||casinorainbet-ca.net^$all
 ||casinorainbet-canada.net^$all
@@ -94098,6 +94167,7 @@
 ||saxo-jp.net^$all
 ||saxo-vip.net^$all
 ||sdlm4iw2o36a79m22r80zp.net^$all
+||roobet.se.net^$all
 ||seamless-protocol.net^$all
 ||search-aml.net^$all
 ||secure-btcmarkets.net^$all
@@ -94657,6 +94727,7 @@
 ||crawinets.network^$all
 ||crawlnets.network^$all
 ||connect.cryptosafe.network^$all
+||curv.network^$all
 ||dashboard-realio.network^$all
 ||docupdate.network^$all
 ||dreamcash.network^$all
@@ -94842,6 +94913,7 @@
 ||voting-quant.network^$all
 ||voting-realio.network^$all
 ||wallet-plus.network^$all
+||wallet-xdc.network^$all
 ||whuf-ethos.network^$all
 ||worldliberty-financial.network^$all
 ||www-canton.network^$all
@@ -96162,6 +96234,7 @@
 ||skymoneyfintech.online^$all
 ||skyrocketfxt.online^$all
 ||slotocash.online^$all
+||slotocashsouthafrica.online^$all
 ||sohayaa.online^$all
 ||sol-incinerator.online^$all
 ||solapoint.online^$all
@@ -96677,6 +96750,8 @@
 ||unichain.batakan.org^$all
 ||metamask.backup.bau-sv.org^$all
 ||metamask.bau-sv.org^$all
+||bcgames-in.org^$all
+||bcgames-ind.org^$all
 ||beaconlayer.org^$all
 ||beastwin.org^$all
 ||becupcake.org^$all
@@ -97135,6 +97210,7 @@
 ||ethsetup.org^$all
 ||ethtransactionfee.org^$all
 ||ethtransactionprice.org^$all
+||eu-hyperliquid.org^$all
 ||eu-rainbet.org^$all
 ||eu-trustwallet.org^$all
 ||xyo-tokens-officials.glfts-networks-app.eu.org^$all
@@ -97499,6 +97575,8 @@
 ||ledger-win.org^$all
 ||ledger-wnd.org^$all
 ||ledgerblockchain.org^$all
+||ledgersas.org^$all
+||ledgerswalllet.org^$all
 ||ledgerswap.org^$all
 ||ledgertrade.org^$all
 ||ledgeslive.org^$all
@@ -97840,6 +97918,7 @@
 ||pcc-badas.org^$all
 ||pcconfigure.org^$all
 ||pcfixs.org^$all
+||peakaml.org^$all
 ||pengu-allocations.org^$all
 ||pentecotedelafoi.org^$all
 ||pepe-dashboard.org^$all
@@ -97863,6 +97942,7 @@
 ||pjrx.org^$all
 ||plasma-entry.org^$all
 ||play-coolbet.org^$all
+||play-galacasino.org^$all
 ||play-olympia.org^$all
 ||play-rainbet.org^$all
 ||play-rollbit.org^$all
@@ -99604,6 +99684,7 @@
 ||rainbetcasino.net.pl^$all
 ||solcasino.net.pl^$all
 ||oceny-google.pl^$all
+||gamdom-casino.org.pl^$all
 ||rainbet.org.pl^$all
 ||rainbet-casino.org.pl^$all
 ||rainbetcasino.org.pl^$all
@@ -99647,6 +99728,7 @@
 ||solcasino-official.pl^$all
 ||solcasino-pl.pl^$all
 ||solcasinos.pl^$all
+||solpot.pl^$all
 ||support-google.pl^$all
 ||twtholders.trustwallet.tufficioclienti.pl^$all
 ||ukrainska.pl^$all
@@ -103529,6 +103611,7 @@
 ||osejp.shop^$all
 ||outmexc.shop^$all
 ||pahanahapan.shop^$all
+||pancake-v1.shop^$all
 ||paynetcrypto.shop^$all
 ||pendlefi.shop^$all
 ||account.petraproducts.shop^$all
@@ -105285,6 +105368,7 @@
 ||67568.st^$all
 ||68932.st^$all
 ||app-ledger.st^$all
+||app-tronlink.st^$all
 ||app-trustwallet.st^$all
 ||app-uniswap.st^$all
 ||asterdex.st^$all
@@ -105304,6 +105388,7 @@
 ||en-changelly.st^$all
 ||en-trustwallet.st^$all
 ||eu-trustwallet.st^$all
+||ff-io.st^$all
 ||gero.st^$all
 ||io-ff.st^$all
 ||io-simpleswap.st^$all
@@ -109262,6 +109347,7 @@
 ||rollbit-uk.co.uk^$all
 ||rollbitcasino-uk.co.uk^$all
 ||roo-bet.co.uk^$all
+||skinclubb.co.uk^$all
 ||solfare.co.uk^$all
 ||acs.tensorai.co.uk^$all
 ||agent.tensorai.co.uk^$all
@@ -109322,6 +109408,7 @@
 ||rainbett.uk^$all
 ||rollbit-casino.uk^$all
 ||control.shelbycompany.uk^$all
+||slotocash.uk^$all
 ||solflip.uk^$all
 ||stakewise.uk^$all
 ||starlingsupport.uk^$all
@@ -111068,6 +111155,7 @@
 ||bitbuy.skywork.website^$all
 ||snprovn.website^$all
 ||solcard.website^$all
+||solcasino-de.website^$all
 ||solspin.website^$all
 ||stakecasino.website^$all
 ||rayls.staking.website^$all
@@ -111388,6 +111476,7 @@
 ||gameshiba.world^$all
 ||goldsquare.world^$all
 ||gov-argus.world^$all
+||hanlebrake.world^$all
 ||hellcase.world^$all
 ||hellopixel.world^$all
 ||hhnft.world^$all
