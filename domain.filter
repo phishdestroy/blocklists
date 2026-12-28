@@ -1452,11 +1452,14 @@
 ||integration-ledger.app^$all
 ||interest-hydrex.app^$all
 ||invitation-teams.app^$all
+||io-apps.app^$all
 ||io-bridge-suite.app^$all
 ||io-bridge-v5.app^$all
 ||io-connect.app^$all
+||io-help.app^$all
 ||io-home.app^$all
 ||io-qr.app^$all
+||io-recovery.app^$all
 ||io-start.app^$all
 ||io-start-suile.app^$all
 ||io-start-suite.app^$all
@@ -1468,6 +1471,7 @@
 ||io-suites-bridge.app^$all
 ||io-suites-connect.app^$all
 ||io-v3-start-suite.app^$all
+||io-web.app^$all
 ||iost-maps.app^$all
 ||iotadesktop.app^$all
 ||isepaid.app^$all
@@ -15863,6 +15867,7 @@
 ||com-sid.cfd^$all
 ||com-ugnx.cfd^$all
 ||com-ugqf.cfd^$all
+||com-verify.cfd^$all
 ||com-wbm.cfd^$all
 ||com-xfyv.cfd^$all
 ||com-xjues.cfd^$all
@@ -35119,6 +35124,7 @@
 ||io-in-y01-omni.com^$all
 ||io-in-z01-omni.com^$all
 ||io-intel.com^$all
+||io-login.com^$all
 ||io-loginwalletrecheck.com^$all
 ||io-perp.com^$all
 ||io-raydium.com^$all
